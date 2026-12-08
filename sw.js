@@ -1,6 +1,6 @@
 // Minimal service worker: caches the app shell so it opens instantly and can be installed.
 // Market data is always fetched live from Binance (never cached).
-const CACHE = "tpp-v6";
+const CACHE = "tpp-v7";
 const SHELL = ["./", "index.html", "manifest.json", "icon.svg",
   "https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"];
 

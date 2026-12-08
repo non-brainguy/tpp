@@ -578,10 +578,13 @@ function drawChart(){
   fastLine.setData(line(I.eF)); trendLine.setData(line(I.eT));
   stopSeries.setData(hasTpp ? line(R.stopLine) : []); tgtSeries.setData(hasTpp ? line(R.tgtLine) : []);
   // price-scale labels only while a trade is open (otherwise they would show an old trade's levels)
-  stopSeries.applyOptions({lastValueVisible: hasTpp && !!R.pos});
-  tgtSeries.applyOptions({lastValueVisible: hasTpp && !!(R.pos && !isNaN(R.pos.tgt))});
+  const sOn = hasTpp && !!R.pos, tOn = hasTpp && !!(R.pos && !isNaN(R.pos.tgt));
+  stopSeries.applyOptions({lastValueVisible:sOn, title: sOn ? "stop" : ""});
+  tgtSeries.applyOptions({lastValueVisible:tOn, title: tOn ? "target" : ""});
   for (const k in extraStops){ const r=RS.find(x=>x.setup.key===k);
-    extraStops[k].setData(r ? line(r.stopLine) : []); extraStops[k].applyOptions({lastValueVisible: !!(r && r.pos)}); }
+    const on = !!(r && r.pos);
+    // old trades' stop lines stay visible on the chart, but the price-scale label (value + name) only while a trade is open
+    extraStops[k].setData(r ? line(r.stopLine) : []); extraStops[k].applyOptions({lastValueVisible:on, title: on ? "stop "+SETUPS[k].tag : ""}); }
   const mk=[];
   for (const r of RS){ const tag=r.setup.tag ? " "+r.setup.tag : "";
     for (const e of r.entries){ const t=closed[e.i].t;
