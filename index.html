@@ -96,6 +96,8 @@ td.num,th.num{text-align:right;font-family:var(--mono)}
 .pane table{table-layout:auto}
 td b{font-family:var(--display);font-weight:600;letter-spacing:.2px}
 tr.grp td{color:var(--accent);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:16px 8px 6px;border-bottom:0;opacity:.85}
+tr.why td{white-space:normal;font-size:12px;color:var(--muted);padding:2px 8px 10px;border-bottom:1px solid var(--line);line-height:1.45}
+#jrBody tr:not(.why) td{border-bottom:0}
 tr.click{cursor:pointer}
 tr.click td:first-child{border-left:3px solid transparent}
 tr.click:hover td{background:rgba(56,225,198,.05)}
@@ -435,6 +437,13 @@ function indicators(B, tf){
 }
 
 /** Runs the strategy over CLOSED bars. P = paramsFor(market). */
+/** Conditions at the signal candle, used to explain the result later. */
+function ctxAt(I, B, i, d){
+  const a=I.atr[i];
+  return { adx: I.adx[i], ext: (I.c[i]-I.eT[i])/a*d,               // distance from the 200 EMA in ATRs (in trade direction)
+    run: i>=6 ? (I.c[i]-I.c[i-6])/a*d : 0,                          // move over the last 6 candles in ATRs
+    htf: d>0 ? I.hBull[i] : I.hBear[i] };                           // daily trend agrees?
+}
 function runStrategy(B, tf, P, opt){
   const O = Object.assign({riskPct:1, maxPos:95, startT:0}, opt||{});
   const I = indicators(B, tf), n=B.length;
@@ -455,16 +464,18 @@ function runStrategy(B, tf, P, opt){
     for (let k=Math.max(0,i-RULES.swingLen); k<=i; k++) x = d>0 ? Math.max(x,B[k].h) : Math.min(x,B[k].l);
     return (x - B[i].c)*d >= risk ? x : NaN;
   };
-  let eq=10000, peak=10000, maxDD=0, dir=0, units=[], stop=NaN, risk=0, riskCash=0, pk=NaN, pend=null, entry0=0, added=false, realized=0, entI=0, tgt=NaN;
+  let eq=10000, peak=10000, maxDD=0, dir=0, units=[], stop=NaN, risk=0, riskCash=0, pk=NaN, pend=null, entry0=0, added=false, realized=0, entI=0, tgt=NaN, mfe=0, ctx=null;
   const trades=[], stopLine=new Array(n).fill(null), tgtLine=new Array(n).fill(null), equity=[], entries=[];
   const closeAll=(px,i,why)=>{ let pnl=0; for(const u of units) pnl+=(px-u.e)*u.q*dir - P.cost*u.q*(u.e+px);
-    eq+=pnl; realized+=pnl; trades.push({dir, entI, exitI:i, entry:entry0, exit:px, R:realized/riskCash, pnlPct:realized/(eq-realized)*100, units:units.length, why}); units=[]; dir=0; };
+    eq+=pnl; realized+=pnl;
+    const kind = why!=="Stop" ? why : (dir>0 ? stop>entry0+1e-12 : stop<entry0-1e-12) ? "Trailing stop" : Math.abs(stop-entry0)<1e-12 ? "Breakeven" : "Stop";
+    trades.push({dir, entI, exitI:i, entry:entry0, exit:px, R:realized/riskCash, pnlPct:realized/(eq-realized)*100, units:units.length, why, kind, mfe, bars:i-entI, ctx, added}); units=[]; dir=0; };
   for (let i=1;i<n;i++){
     const b=B[i];
-    if (pend){ dir=pend.dir; units=[{q:pend.q, e:b.o}]; stop=pend.stop; risk=pend.risk; riskCash=pend.q*pend.risk; pk=b.o; entry0=b.o; added=false; realized=0; entI=i; tgt=pend.tgt;
+    if (pend){ dir=pend.dir; units=[{q:pend.q, e:b.o}]; stop=pend.stop; risk=pend.risk; riskCash=pend.q*pend.risk; pk=b.o; entry0=b.o; added=false; realized=0; entI=i; tgt=pend.tgt; mfe=0; ctx=pend.ctx;
       entries.push({i, dir, entry:b.o, stop}); pend=null; }
     if (dir!==0){
-      const L=dir>0;
+      const L=dir>0; mfe=Math.max(mfe, (L? b.h-entry0 : entry0-b.l)/risk);
       if (L? b.o<=stop : b.o>=stop) closeAll(b.o,i,"Stop");
       else if (!isNaN(tgt) && (L? b.o>=tgt : b.o<=tgt)) closeAll(b.o,i,"Target");
       else {
@@ -490,7 +501,7 @@ function runStrategy(B, tf, P, opt){
     if (dir!==0){ stopLine[i]=stop; if (!isNaN(tgt)) tgtLine[i]=tgt; }
     if (dir===0 && rawSig[i]!==0 && b.t>=O.startT){
       const d=rawSig[i], sp=b.c-d*I.atr[i]*P.sl, r=Math.abs(b.c-sp), q=Math.min(eq*O.riskPct/100/r, eq*O.maxPos/100/b.c);
-      pend={dir:d, q, stop:sp, risk:r, tgt:targetFor(i,d,r), atEnd: i===n-1};   // filled at the next bar's open
+      pend={dir:d, q, stop:sp, risk:r, tgt:targetFor(i,d,r), atEnd: i===n-1, ctx:ctxAt(I,B,i,d)};   // filled at the next bar's open
     }
   }
   const w=trades.filter(t=>t.R>0), lo=trades.filter(t=>t.R<=0);
@@ -534,16 +545,17 @@ function channels(B, I){
 function runSimple(B, I, SU, cost, opt, shorts){
   const O = Object.assign({riskPct:1, startT:0}, opt||{}), n=B.length;
   channels(B, I);
-  let eq=10000, peak=10000, maxDD=0, dir=0, e=0, stop=0, risk=0, q=0, pk=0, entI=0, pend=null;
+  let eq=10000, peak=10000, maxDD=0, dir=0, e=0, stop=0, risk=0, q=0, pk=0, entI=0, pend=null, mfe=0, ctx=null;
   const trades=[], entries=[], stopLine=new Array(n).fill(null), equity=[];
   for (let i=1;i<n;i++){
     const b=B[i];
-    if (pend && !dir){ dir=pend.dir; e=b.o; stop=pend.stop; risk=pend.risk; q=pend.q; pk=b.o; entI=i; entries.push({i, dir, entry:b.o, stop}); pend=null; }
+    if (pend && !dir){ dir=pend.dir; e=b.o; stop=pend.stop; risk=pend.risk; q=pend.q; pk=b.o; entI=i; mfe=0; ctx=pend.ctx; entries.push({i, dir, entry:b.o, stop}); pend=null; }
     if (dir){
-      const L=dir>0; let ex=null, why="Stop";
+      const L=dir>0; let ex=null, why="Stop"; mfe=Math.max(mfe, (L? b.h-e : e-b.l)/risk);
       if (L? b.o<=stop : b.o>=stop) ex=b.o; else if (L? b.l<=stop : b.h>=stop) ex=stop; else if (SU.exit && SU.exit(I,B,i,dir)){ ex=b.c; why="Exit"; }
       if (ex!==null){ const pnl=(ex-e)*q*dir - cost*q*(e+ex); eq+=pnl;
-        trades.push({dir, entI, exitI:i, entry:e, exit:ex, R:pnl/(q*risk), pnlPct:pnl/(eq-pnl)*100, units:1, why}); dir=0; }
+        const kind = why==="Exit" ? "Exit rule" : (L? stop>e+1e-12 : stop<e-1e-12) ? "Trailing stop" : Math.abs(stop-e)<1e-12 ? "Breakeven" : "Stop";
+        trades.push({dir, entI, exitI:i, entry:e, exit:ex, R:pnl/(q*risk), pnlPct:pnl/(eq-pnl)*100, units:1, why, kind, mfe, bars:i-entI, ctx}); dir=0; }
       else { pk= L? Math.max(pk,b.h) : Math.min(pk,b.l);
         if (SU.be && (L? b.h>=e+risk*SU.be : b.l<=e-risk*SU.be)) stop= L? Math.max(stop,e) : Math.min(stop,e);
         if (SU.trail) stop= L? Math.max(stop, pk-I.atr[i]*SU.trail) : Math.min(stop, pk+I.atr[i]*SU.trail); }
@@ -553,7 +565,7 @@ function runSimple(B, I, SU, cost, opt, shorts){
     if (!dir && !pend && b.t>=O.startT && !isNaN(I.eT[i]) && I.atr[i]>0){
       const d = SU.entry(I,B,i);
       if (d>0 || (d<0 && shorts)){ const sp=b.c-d*I.atr[i]*SU.sl, r=Math.abs(b.c-sp);
-        pend={dir:d, stop:sp, risk:r, q:Math.min(eq*O.riskPct/100/r, eq*0.95/b.c), tgt:NaN, atEnd:i===n-1}; }
+        pend={dir:d, stop:sp, risk:r, q:Math.min(eq*O.riskPct/100/r, eq*0.95/b.c), tgt:NaN, atEnd:i===n-1, ctx:ctxAt(I,B,i,d)}; }
     }
   }
   return {setup:SU, I, trades, entries, stopLine, tgtLine:new Array(n).fill(null), equity, stats:statsOf(trades, eq, maxDD),
@@ -594,7 +606,8 @@ function marketStatus(m, Ball, tf){
   for (const r of RS){
     for (const e of r.entries){ if (e.add || B[e.i].t < since) continue;
       const tr = r.trades.find(t=>t.entI===e.i);
-      log.push({m, t:B[e.i].t, dir:e.dir, entry:e.entry, R: tr ? tr.R : null, why: tr ? tr.why : null, tag:r.setup.tag}); }
+      log.push({m, t:B[e.i].t, dir:e.dir, entry:e.entry, stop:e.stop, R: tr ? tr.R : null, why: tr ? tr.why : null, tag:r.setup.tag,
+        kind: tr ? tr.kind : null, mfe: tr ? tr.mfe : null, bars: tr ? tr.bars : null, ctx: tr ? tr.ctx : null, exit: tr ? tr.exit : null, key:r.setup.key}); }
     if (r.pendingSignal) log.push({m, t:last.end, dir:r.pendingSignal.dir, entry:last.c, R:null, why:"new", tag:r.setup.tag});
   }
   return {m, status, price: live.c, lastClosed:last, log};
@@ -731,9 +744,46 @@ function jrMerge(list){
   const J=jrLoad(); let changed=false;
   for (const x of list){ if (x.why==="new") continue;   // the signal is saved once its candle has an entry
     const k = x.m.id+"|"+(x.tag||"TPP")+"|"+x.t, o=J[k];
-    if (!o){ J[k]={k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, R:x.R, why:x.why, taken:false}; changed=true; }
-    else if (o.R==null && x.R!=null){ o.R=x.R; o.why=x.why; changed=true; } }
+    const done = x.R!=null ? {R:x.R, why:x.why, kind:x.kind, mfe:x.mfe, bars:x.bars, ctx:x.ctx, exit:x.exit, key:x.key, stop:x.stop, tf:cur.tf} : null;
+    if (!o){ J[k]=Object.assign({k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, stop:x.stop, R:null, why:null, taken:false}, done||{}); changed=true; }
+    else if (o.R==null && done){ Object.assign(o, done); changed=true; } }
   if (changed) jrSave(J);
+}
+/** Plain-language reason for a closed signal's result. */
+const RULE_TXT = {brk:"price closed below the 10-candle low", cross:"the 20 EMA crossed back under the 50"};
+const RULE_TXT_S = {brk:"price closed above the 10-candle high", cross:"the 20 EMA crossed back over the 50"};
+function explain(x){
+  if (x.R==null) return "";
+  if (x.mfe==null) return `${x.R>0?"Won":"Lost"} ${x.R>0?"+":""}${x.R.toFixed(1)}R (${x.why||"closed"}). Saved before the analysis update, so no details.`;
+  const r=x.R, m=x.mfe!=null? x.mfe : NaN, hrs = x.bars!=null ? x.bars*(tfSec(x.tf||"4h")/3600) : NaN;
+  const dur = isNaN(hrs) ? "" : hrs<48 ? ` after ${Math.round(hrs)}h` : ` after ${(hrs/24).toFixed(1)} days`;
+  const rule = (x.dir>0?RULE_TXT:RULE_TXT_S)[x.key] || "the exit rule triggered";
+  let main;
+  if (r>0){
+    if (x.kind==="Target") main=`Won: reached the take-profit (+${r.toFixed(1)}R)${dur}.`;
+    else if (x.kind==="Trailing stop") main=`Won: the trend carried it to +${m.toFixed(1)}R at best; the trailing stop locked in +${r.toFixed(1)}R${dur}.`;
+    else if (x.kind==="Exit rule") main=`Won: exited +${r.toFixed(1)}R when ${rule}${dur} (best was +${m.toFixed(1)}R).`;
+    else main=`Won +${r.toFixed(1)}R${dur}.`;
+    if (!isNaN(m) && m>=2*Math.max(r,0.5)) main+=` It gave back a lot from its peak.`;
+  } else {
+    if (x.kind==="Breakeven" || (Math.abs(r)<0.15 && x.kind!=="Stop")) main=`Breakeven: went +${m.toFixed(1)}R in favour, the stop moved to entry, then price came back — only costs lost${dur}.`;
+    else if (x.kind==="Exit rule") main=`Lost: ${rule}${dur} before the move got going (best was +${m.toFixed(1)}R).`;
+    else if (!isNaN(m) && m<0.3) main=`Lost: went against the trade straight away (never more than +${Math.max(m,0).toFixed(1)}R in favour) and hit the stop${dur} — a false start.`;
+    else if (!isNaN(m) && m<1) main=`Lost: was up +${m.toFixed(1)}R but reversed before reaching breakeven (+1R) and hit the stop${dur}.`;
+    else main=`Lost ${r.toFixed(1)}R${dur}.`;
+  }
+  const c=x.ctx, warn=[], help=[];
+  if (c){
+    if (c.ext>5) warn.push(`entry was stretched (${c.ext.toFixed(1)} ATR from the 200 EMA)`);
+    if (c.run>3) warn.push(`price had already run ${c.run.toFixed(1)} ATR in the 6 candles before`);
+    if (c.adx<20) warn.push(`trend was weak (ADX ${c.adx.toFixed(0)})`);
+    if (c.htf===false) warn.push(`the daily trend did not agree`);
+    if (c.adx>=30) help.push(`strong trend at entry (ADX ${c.adx.toFixed(0)})`);
+    if (c.htf===true) help.push(`the daily trend agreed`);
+  }
+  if (r>0){ if (help.length) main += " Helped: " + help.join("; ") + "."; if (warn.length) main += " Won despite: " + warn.join("; ") + "."; }
+  else main += warn.length ? " Warning signs at entry: " + warn.join("; ") + "." : " No warning signs at entry — a normal loss for a trend system (about 6 in 10 trades lose).";
+  return main;
 }
 function jrStats(L){ const d=L.filter(x=>x.R!=null), w=d.filter(x=>x.R>0), gp=w.reduce((a,x)=>a+x.R,0), gl=-d.filter(x=>x.R<=0).reduce((a,x)=>a+x.R,0);
   let st=0, mst=0; for (const x of d.slice().sort((a,b)=>a.t-b.t)){ if (x.R>0) st=0; else { st++; mst=Math.max(mst,st); } }
@@ -751,11 +801,13 @@ function renderJournal(){
   $("jrBody").innerHTML = L.slice(0,300).map(x=>`<tr><td>${new Date(x.t*1000).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"})}</td>
     <td><b>${esc(x.name)}</b></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"} · ${esc(x.tag)}</span></td><td class="num">${fmtPx(x.entry)}</td>
     <td class="num">${x.R==null?'<span class="muted">open</span>':`<span style="color:${x.R>0?"var(--green)":"var(--muted)"}">${x.R>0?"+":""}${x.R.toFixed(1)}R</span>`}</td>
-    <td><input type="checkbox" data-k="${esc(x.k)}" ${x.taken?"checked":""}></td></tr>`).join("") || `<tr><td colspan="6" class="muted">No signals saved yet — they appear here as the scanner finds them.</td></tr>`;
+    <td><input type="checkbox" data-k="${esc(x.k)}" ${x.taken?"checked":""}></td></tr>`
+    + (x.R!=null ? `<tr class="why"><td colspan="6">${esc(explain(x))}</td></tr>` : "")).join("") || `<tr><td colspan="6" class="muted">No signals saved yet — they appear here as the scanner finds them.</td></tr>`;
   [...$("jrBody").querySelectorAll("input[type=checkbox]")].forEach(cb=>cb.onchange=()=>{ const J=jrLoad(); if (J[cb.dataset.k]){ J[cb.dataset.k].taken=cb.checked; jrSave(J); renderJournal(); } });
 }
 function jrCsv(){ const L=Object.values(jrLoad()).sort((a,b)=>a.t-b.t);
-  const rows=[["time","market","direction","setup","entry","result_R","exit_reason","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, x.dir>0?"BUY":"SELL", x.tag, x.entry, x.R==null?"":x.R.toFixed(3), x.why||"", x.taken?"yes":"no"]));
+  const q = v => '"'+String(v).replace(/"/g,'""')+'"';
+  const rows=[["time","market","direction","setup","entry","stop","result_R","exit","best_R","analysis","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, x.dir>0?"BUY":"SELL", x.tag, x.entry, x.stop??"", x.R==null?"":x.R.toFixed(3), x.kind||x.why||"", x.mfe==null?"":x.mfe.toFixed(2), q(explain(x)), x.taken?"yes":"no"]));
   const blob=new Blob([rows.map(r=>r.join(",")).join("\n")], {type:"text/csv"}), a=document.createElement("a");
   a.href=URL.createObjectURL(blob); a.download="tpp_journal.csv"; a.click(); }
 function renderScanner(){
@@ -799,6 +851,9 @@ const SYS_HELP = m => (m.setups||[]).map(k=>({
   dip50:"Dip to 50 EMA: uptrend candle dips to the 50 EMA and closes green above it; stop 2.5× ATR, breakeven at 1R, trail 5×."})[k]).join(" ");
 const exitTxt = (k, d) => k==="cross" ? `none — exit when the 20 EMA crosses back ${d>0?"under":"over"} the 50`
   : k==="brk" ? `none — exit on a close ${d>0?"below the 10-candle low":"above the 10-candle high"}` : "none — trailing stop";
+// Profit milestones (reference only — the system itself has no fixed take-profit)
+const TP_NOTE = `No fixed take-profit: the trailing stop / exit rule is the take-profit. Tested on the 9 coins 2021–2026: half of the trades reach +1R, 30% reach +2R, 20% reach +3R and 11% reach +5R — and most of the profit comes from those few long runs. Closing everything at +2R cut total profit by about 75%; closing a third at +2R cut it by about 30%. If you still take partial profit by hand, +2R or +3R are the levels to use.`;
+const milestones = (entry, dir, risk) => `<div>+2R level</div><div>${fmtPx(entry+dir*2*risk)}</div><div>+3R level</div><div>${fmtPx(entry+dir*3*risk)}</div>`;
 function renderTrade(){
   const RS=cur.all, el=$("pane-trade"), m=curM(); if (!RS || !RS.length){ el.innerHTML=""; return; }
   const B=closedBars(), last=B[B.length-1], unit=esc(m.name), now=cur.bars[cur.bars.length-1].c;
@@ -813,6 +868,7 @@ function renderTrade(){
         <div>Stop</div><div>${fmtPx(p.stop)}</div>
         <div>Target</div><div>${isNaN(p.tgt)?exitTxt(R.setup.key, dir):fmtPx(p.tgt)}</div>
         ${isTpp||R.setup.be?`<div>Move stop to breakeven at</div><div>${fmtPx(be)}</div>`:""}
+        ${isNaN(p.tgt)?milestones(entry, dir, p.risk):""}
         ${isTpp?`<div>Add second position at</div><div>${fmtPx(add)}</div>`:""}
         <div>Size (${S.risk}% of ${S.acct})</div><div>${qtyTxt(sz.qty)} ${unit}</div>
         <div>Position value</div><div>${sz.value.toFixed(2)}</div>
@@ -826,10 +882,12 @@ function renderTrade(){
         <div>Target</div><div>${isNaN(p.tgt)?exitTxt(R.setup.key, p.dir):fmtPx(p.tgt)}</div>
         ${isNaN(p.be)?"":`<div>Breakeven trigger</div><div>${fmtPx(p.be)}</div>`}
         ${p.noAdd?"":`<div>Add-on</div><div>${p.added?"done":fmtPx(p.addAt)}</div>`}
+        ${isNaN(p.tgt)?milestones(p.entry, p.dir, p.risk):""}
         <div>Price now</div><div>${fmtPx(now)}</div>
         <div>Open profit</div><div>${(((now-p.entry)*p.dir)/p.risk).toFixed(2)} R</div></div>
         <div class="note">Keep your stop at the current stop. It updates after every closed candle.</div></div>`; }
   }
+  if (html) html += `<div class="note">${TP_NOTE}</div>`;
   if (!html){ const s=RS.base.setup[RS.base.setup.length-1];
     html+=`<div class="card"><h3>No trade right now</h3><div class="muted">${s>0?"Uptrend: waiting for a pullback or an EMA cross.":s<0?"Downtrend: waiting.":"No clear trend — this strategy stays out."}</div></div>`; }
   const P=paramsFor(m);
