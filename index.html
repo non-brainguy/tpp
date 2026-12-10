@@ -92,10 +92,12 @@ th{color:var(--dim);font-weight:600;font-size:11px;text-transform:uppercase;lett
 td{padding:9px 8px;border-bottom:1px solid rgba(31,39,51,.7);white-space:nowrap}
 td.num,th.num{text-align:right;font-family:var(--mono)}
 #scanBody td:nth-child(2){white-space:normal}
+#scanBody .pill{white-space:nowrap;font-size:11.5px;padding:2px 8px}
 #scanBody td{padding:9px 6px} #scanBody td.num{font-size:12px}
 .pane table{table-layout:auto}
 td b{font-family:var(--display);font-weight:600;letter-spacing:.2px}
 tr.grp td{color:var(--accent);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:16px 8px 6px;border-bottom:0;opacity:.85}
+.tfb{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--accent2);border:1px solid rgba(124,140,255,.35);border-radius:5px;padding:0 4px;margin-left:4px;vertical-align:1px}
 tr.why td{white-space:normal;font-size:12px;color:var(--muted);padding:2px 8px 10px;border-bottom:1px solid var(--line);line-height:1.45}
 #jrBody tr:not(.why) td{border-bottom:0}
 tr.click{cursor:pointer}
@@ -239,9 +241,12 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
     <h3 style="margin:4px 0 6px">Settings</h3>
     <label>Account size (USD)</label><input type="number" id="sAcct" min="1" step="1">
     <label>Risk per trade (%)</label><input type="number" id="sRisk" min="0.1" max="10" step="0.05">
-    <div class="note">0.25% recommended. Tested on 9 coins 2021–2026: up to 26 trades were open at the same time, so at 1% per trade the worst drawdown was about 90% of the account. At 0.25% it is about 22%, with the same signals.</div>
+    <div class="note">0.15% recommended with both systems on (0.25% with one). Tested on 9 coins 2021–2026: up to 43 trades were open at the same time with both systems; at 1% per trade that would have meant drawdowns far beyond the account.</div>
     <label>Sells (only BTC and ETH — every other market is buys only, because sells lost money there in testing)</label>
     <div class="seg" id="sShort"><button type="button" data-v="on">Allowed</button><button type="button" data-v="off">Longs only</button></div>
+    <label>Scan both crypto systems (4H and 1H) at the same time</label>
+    <div class="seg" id="sDual"><button type="button" data-v="on">Both</button><button type="button" data-v="off">Only the chart's timeframe</button></div>
+    <div class="note">Both systems together: about 3 signals a day instead of 1.5. Tested 2021–2026 at 0.15% risk per trade: worst drawdown about 31%. Use 0.15% risk with both on, 0.25% with only one.</div>
     <label>Take-profit (crypto, silver, stocks — gold always uses the Gold system)</label>
     <div class="seg" id="sTp"><button type="button" data-v="off">Off (trailing stop only)</button><button type="button" data-v="swing">Previous high/low</button></div>
     <div class="note">Tested: crypto did best with take-profit off.</div>
@@ -297,7 +302,7 @@ const DEFAULT_ON = Object.values(MK).filter(m=>!m.extra).map(m=>m.id);
 const GROUPS = ["Metals","Crypto","Stocks"];
 
 const RULES = {fast:20, slow:50, trend:200, di:14, adxS:14, htfLen:50, atrLen:14, beR:1, addR:1.5, swingLen:40};
-const DEF = {acct:200, risk:0.25, shorts:true, tp:"off", recent:3, markets:DEFAULT_ON.slice(), custom:[], tf:"4h", sel:"XAU", alerts:false};
+const DEF = {acct:200, risk:0.15, dual:true, shorts:true, tp:"off", recent:3, markets:DEFAULT_ON.slice(), custom:[], tf:"4h", sel:"XAU", alerts:false};
 function loadSettings(){ try{ return Object.assign({}, DEF, JSON.parse(localStorage.getItem("tpp2_settings")||"{}")); }catch(e){ return Object.assign({}, DEF); } }
 function saveSettings(){ try{ localStorage.setItem("tpp2_settings", JSON.stringify(S)); }catch(e){} }
 let S = loadSettings();
@@ -305,6 +310,7 @@ if ((S.v||0) < 5 && S.risk === 1){ S.risk = 0.25; }   // v5: portfolio-safe defa
 if ((S.v||0) < 4){ const off=new Set(Object.keys(NOT_RECOMMENDED));
   S.markets = [...new Set(S.markets.filter(id=>!off.has(id)).concat(DEFAULT_ON))]; S.v=4; saveSettings(); }
 if ((S.v||0) < 5){ S.v=5; saveSettings(); }
+if ((S.v||0) < 6){ if (S.risk===0.25) S.risk=0.15; if (S.dual===undefined) S.dual=true; S.v=6; saveSettings(); }   // v6: 1H system scanned too → lower risk per trade
 function addCustom(id){
   if (MK[id]) return true;
   const by = /^BYBIT:([A-Z0-9]{2,20}USDT)$/.exec(id);
@@ -317,7 +323,14 @@ S.markets = S.markets.filter(id=>MK[id]);
 if (!MK[S.sel]) S.sel = S.markets[0] || "BTCUSDT";
 
 /** Strategy parameters per market — gold settings tested best on gold 4H 2021–2026. */
-function paramsFor(m){
+/* 1H system (crypto only): the 4H rules slowed down ×4 — EMA 80/200/800, breakout of the last 80 candles, exit on a 40-candle low/high.
+   Tested on the 9 coins, 1H 2021–2026 with costs: Breakout PF 1.40–1.51, EMA cross PF 1.80–1.89 (2024–2026, not used for choosing: 1.47–2.02).
+   TPP and Dip50 did not work on 1H. The normal 20/50/200 settings on 1H had no edge after costs. */
+const RULES_1H = {fast:80, slow:200, trend:800, ch:80, chx:40};
+const is1hSys = (m, tf) => tf==="1h" && m.group==="Crypto";
+function rulesFor(m, tf){ return is1hSys(m, tf) ? Object.assign({}, RULES, RULES_1H) : Object.assign({}, RULES, {ch:20, chx:10}); }
+function paramsFor(m, tf){ const P = paramsFor0(m); P.rules = rulesFor(m, tf||"4h"); return P; }
+function paramsFor0(m){
   // Gold & silver: buys only (gold SELLs lost money over 2021–2026). Stocks: buys only. Crypto: user setting.
   if (m.gold) return {sl:2.5, trail:5, adxMin:10, tp:"swing", shorts:false, cost:m.cost};
   return {sl:2, trail:4, adxMin:15, tp:S.tp, shorts: m.group==="Crypto" ? (S.shorts && m.shorts!==false) : false, cost:m.cost};
@@ -376,6 +389,11 @@ async function klines(m, tf, limit=1000){
   return bars.map(b=>Object.assign(b, {end:b.t+s}));
 }
 /** All candles since startMs (or as far back as the source has). */
+/** Candles for the chart / scanner: the 1H crypto system needs more history (800 EMA) than one request gives. */
+async function loadBars(m, tf){
+  if (tf==="1h" && m.src==="binance") return klinesAll(m, "1h", Date.now() - 140*86400*1000);
+  return klines(m, tf, 1000);
+}
 async function klinesAll(m, tf, startMs, onProgress){
   const s = tfSec(tf); let out=[];
   if (m.src==="binance"){
@@ -416,14 +434,15 @@ function smooth(src, len, a){
 const ema = (s,L) => smooth(s,L,2/(L+1));
 const rma = (s,L) => smooth(s,L,1/L);
 
-function indicators(B, tf){
+function indicators(B, tf, R){
+  R = R || Object.assign({}, RULES, {ch:20, chx:10});
   const n=B.length, c=B.map(b=>b.c);
   const tr=B.map((b,i)=> i? Math.max(b.h-b.l, Math.abs(b.h-B[i-1].c), Math.abs(b.l-B[i-1].c)) : b.h-b.l);
   const up=B.map((b,i)=> i? b.h-B[i-1].h : 0), dn=B.map((b,i)=> i? B[i-1].l-b.l : 0);
   const pdm=up.map((u,i)=> u>dn[i]&&u>0? u:0), mdm=dn.map((d,i)=> d>up[i]&&d>0? d:0);
   const trr=rma(tr,RULES.di), pdi=rma(pdm,RULES.di).map((x,i)=>100*x/trr[i]), mdi=rma(mdm,RULES.di).map((x,i)=>100*x/trr[i]);
   const adx=rma(pdi.map((p,i)=>{const s=p+mdi[i]; return isNaN(s)?NaN:Math.abs(p-mdi[i])/(s===0?1:s);}), RULES.adxS).map(x=>100*x);
-  const eF=ema(c,RULES.fast), eS=ema(c,RULES.slow), eT=ema(c,RULES.trend), atr=rma(tr,RULES.atrLen);
+  const eF=ema(c,R.fast), eS=ema(c,R.slow), eT=ema(c,R.trend), atr=rma(tr,RULES.atrLen);
   // Daily trend from COMPLETED days only (below 1D)
   const useHtf = tfSec(tf) < 86400;
   const hBull=new Array(n).fill(!useHtf), hBear=new Array(n).fill(!useHtf);
@@ -433,7 +452,7 @@ function indicators(B, tf){
     const dE=ema(dCl, RULES.htfLen);
     for (let i=0;i<n;i++){ const k=dayOf[i]-1; if (k>=0 && !isNaN(dE[k])){ hBull[i]=dCl[k]>dE[k]; hBear[i]=dCl[k]<dE[k]; } }
   }
-  return {c,eF,eS,eT,atr,adx,hBull,hBear};
+  return {c,eF,eS,eT,atr,adx,hBull,hBear, chN:R.ch||20, chX:R.chx||10};
 }
 
 /** Runs the strategy over CLOSED bars. P = paramsFor(market). */
@@ -446,7 +465,7 @@ function ctxAt(I, B, i, d){
 }
 function runStrategy(B, tf, P, opt){
   const O = Object.assign({riskPct:1, maxPos:95, startT:0}, opt||{});
-  const I = indicators(B, tf), n=B.length;
+  const I = indicators(B, tf, P.rules), n=B.length;
   const rawSig = new Array(n).fill(0), setup = new Array(n).fill(0);
   for (let i=1;i<n;i++){
     if (isNaN(I.eT[i])||isNaN(I.adx[i])||!(I.atr[i]>0)) continue;
@@ -539,7 +558,8 @@ function statsOf(trades, eqEnd, maxDD){
 function channels(B, I){
   if (I.hh20) return;
   const roll=(L,hi)=>{ const o=new Array(B.length).fill(NaN); for (let i=L;i<B.length;i++){ let m=hi?-Infinity:Infinity; for (let j=i-L;j<i;j++) m=hi?Math.max(m,B[j].h):Math.min(m,B[j].l); o[i]=m; } return o; };
-  I.hh20=roll(20,true); I.ll20=roll(20,false); I.hh10=roll(10,true); I.ll10=roll(10,false);
+  const N=I.chN||20, X=I.chX||10;   // names kept from the 4H version: hh20 = entry channel, hh10 = exit channel
+  I.hh20=roll(N,true); I.ll20=roll(N,false); I.hh10=roll(X,true); I.ll10=roll(X,false);
 }
 /** Engine for the extra setups (buys, and sells where allowed); returns the same shape as runStrategy. */
 function runSimple(B, I, SU, cost, opt, shorts){
@@ -574,8 +594,8 @@ function runSimple(B, I, SU, cost, opt, shorts){
 }
 /** All setups of a market: TPP first, then the extra ones (gold only). */
 function runAll(B, tf, m, opt){
-  const P=paramsFor(m), R=runStrategy(B, tf, P, opt); R.setup=SETUPS.tpp;
-  const keys = m.setups || ["tpp"];
+  const P=paramsFor(m, tf), R=runStrategy(B, tf, P, opt); R.setup=SETUPS.tpp;
+  const keys = tf==="1h" ? (is1hSys(m, tf) ? ["brk","cross"] : []) : (m.setups || ["tpp"]);
   const out = keys.includes("tpp") ? [R] : [];
   for (const k of keys) if (k!=="tpp") out.push(runSimple(B, R.I, SETUPS[k], P.cost, opt, P.shorts));
   out.base = R;   // TPP run: indicators, trend status, recent-signal check
@@ -589,7 +609,8 @@ const tagOf = R => R.setup && R.setup.tag ? " · "+R.setup.tag : "";
 function marketStatus(m, Ball, tf){
   const nowS = Date.now()/1000;
   const B = Ball.filter(b => b.end <= nowS);
-  if (B.length < 260) return {m, err:"not enough history yet"};
+  if (B.length < rulesFor(m, tf).trend + 60) return {m, err:"not enough history yet"};
+  if (tf==="1h" && !is1hSys(m, tf)) return {m, err:"no tested 1H system for this market — use 4H"};
   const RS = runAll(B, tf, m), R = RS.base;
   const n=B.length, last=B[n-1];
   let fresh=null;
@@ -599,7 +620,7 @@ function marketStatus(m, Ball, tf){
   let status;
   if (sig) status={kind:"signal", dir:sig.pendingSignal.dir, entry:last.c, stop:sig.pendingSignal.stop, risk:sig.pendingSignal.risk, tgt:sig.pendingSignal.tgt, label:sig.setup.tag||"TPP", setupKey:sig.setup.key};
   else if (open.length) { const o=open[0]; status={kind:"intrade", dir:o.pos.dir, entry:o.pos.entry, stop:o.pos.stop, added:o.pos.added && !o.pos.noAdd, tgt:o.pos.tgt, count:open.length, label:open.map(r=>r.setup.tag||"TPP").join("+")}; }
-  else if (fresh){ const i=fresh.i, P=paramsFor(m), sp=B[i].c - fresh.dir*R.I.atr[i]*P.sl; status={kind:"recent", dir:fresh.dir, age:fresh.age, entry:B[i].c, stop:sp}; }
+  else if (fresh){ const i=fresh.i, P=paramsFor(m, tf), sp=B[i].c - fresh.dir*R.I.atr[i]*P.sl; status={kind:"recent", dir:fresh.dir, age:fresh.age, entry:B[i].c, stop:sp}; }
   else status={kind:"setup", dir:R.setup[n-1]};
   // Signals of the last 7 days with their outcome (for the signal log)
   const since = nowS - 7*86400, log=[];
@@ -607,8 +628,8 @@ function marketStatus(m, Ball, tf){
     for (const e of r.entries){ if (e.add || B[e.i].t < since) continue;
       const tr = r.trades.find(t=>t.entI===e.i);
       log.push({m, t:B[e.i].t, dir:e.dir, entry:e.entry, stop:e.stop, R: tr ? tr.R : null, why: tr ? tr.why : null, tag:r.setup.tag,
-        kind: tr ? tr.kind : null, mfe: tr ? tr.mfe : null, bars: tr ? tr.bars : null, ctx: tr ? tr.ctx : null, exit: tr ? tr.exit : null, key:r.setup.key}); }
-    if (r.pendingSignal) log.push({m, t:last.end, dir:r.pendingSignal.dir, entry:last.c, R:null, why:"new", tag:r.setup.tag});
+        kind: tr ? tr.kind : null, mfe: tr ? tr.mfe : null, bars: tr ? tr.bars : null, ctx: tr ? tr.ctx : null, exit: tr ? tr.exit : null, key:r.setup.key, tf}); }
+    if (r.pendingSignal) log.push({m, t:last.end, dir:r.pendingSignal.dir, entry:last.c, R:null, why:"new", tag:r.setup.tag, tf});
   }
   return {m, status, price: live.c, lastClosed:last, log};
 }
@@ -677,9 +698,12 @@ function updateQuote(){
   $("qSym").textContent = m.name + " · " + cur.tf.toUpperCase();
   $("qPx").textContent = fmtPx(last.c);
   const ch=(last.c/dayAgo.o-1)*100; const el=$("qChg"); el.textContent=(ch>=0?"+":"")+ch.toFixed(2)+"% 24h"; el.className="chg "+(ch>=0?"up":"dn");
-  $("qBadge").innerHTML = m.gold ? `<span class="badge gold" title="Gold system: TPP + EMA cross + Dip to 50 EMA · buys only">Gold system</span>`
+  const no1h = cur.tf==="1h" && !is1hSys(m, cur.tf);
+  $("qBadge").innerHTML = no1h ? `<span class="badge">4H only</span>` : m.gold ? `<span class="badge gold" title="Gold system: TPP + EMA cross + Dip to 50 EMA · buys only">Gold system</span>`
+    : is1hSys(m, cur.tf) ? `<span class="badge gold" title="Breakout 80 + EMA cross 80/200 (800 EMA filter)">1H system</span>`
     : m.sys ? `<span class="badge gold" title="${esc(sysTitle(m))}">${esc(m.name)} system</span>` : `<span class="badge">${esc(m.group)}</span>`;
   const st=$("qStatus"), RS=cur.all;
+  if (no1h){ st.textContent="No tested 1H system for "+m.name+" — switch to 4H"; st.className="status"; return; }
   if (!RS || !RS.length){ st.textContent="—"; st.className="status"; return; }
   const sig=RS.find(r=>r.pendingSignal), open=RS.filter(r=>r.pos);
   if (sig){ const p=sig.pendingSignal; st.textContent=(p.dir>0?"BUY":"SELL")+tagOf(sig)+" signal — enter near the current price"; st.className="status "+(p.dir>0?"buy":"sell"); }
@@ -691,7 +715,7 @@ async function loadChart(id, tf){
   const seq=++loadSeq;
   cur.id=id; cur.tf=tf; cur.res=null; S.sel=id; S.tf=tf; saveSettings();
   $("qStatus").textContent="Loading…"; $("qStatus").className="status"; $("qSym").textContent=MK[id].name+" · "+tf.toUpperCase();
-  try{ const bars = await klines(MK[id], tf, 1000); if (seq!==loadSeq) return; cur.bars=bars; drawChart(); chart.timeScale().scrollToRealTime(); }
+  try{ const bars = await loadBars(MK[id], tf); if (seq!==loadSeq) return; cur.bars=bars; drawChart(); chart.timeScale().scrollToRealTime(); }
   catch(e){ if (seq===loadSeq) $("qStatus").textContent="Could not load data ("+e.message+")"; }
   openSockets();
 }
@@ -710,31 +734,43 @@ async function runScanner(){
   for (let i=0;i<ids.length;i+=6){
     await Promise.all(ids.slice(i,i+6).map(async id=>{
       const m=MK[id];
-      try{ const B = id===cur.id && cur.bars.length>=500 ? cur.bars : await klines(m, tf, 1000); scan[id+"|"+tf] = marketStatus(m, B, tf); }
+      try{ const B = id===cur.id && cur.bars.length>=500 ? cur.bars : await loadBars(m, tf); scan[id+"|"+tf] = marketStatus(m, B, tf); }
       catch(e){ scan[id+"|"+tf] = {m, err:e.message}; }
     }));
+    renderScanner();
+  }
+  // second system: when looking at 4H also scan the 1H crypto system (and the other way round)
+  const other = otherTf(tf);
+  if (other){ const ids2 = ids.filter(id=>MK[id].group==="Crypto");
+    $("scanInfo").textContent="Scanning the "+other.toUpperCase()+" system…";
+    for (let i=0;i<ids2.length;i+=3){
+      await Promise.all(ids2.slice(i,i+3).map(async id=>{ const m=MK[id];
+        try{ scan[id+"|"+other] = marketStatus(m, await loadBars(m, other), other); } catch(e){ scan[id+"|"+other] = {m, err:e.message}; } }));
+    }
     renderScanner();
   }
   checkAlerts();
   $("scanInfo").textContent="Updated "+new Date().toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"})+" · "+tf.toUpperCase()+" · next candle closes "+nextCloseText(tf);
   scanning=false;
 }
+const otherTf = tf => S.dual===false ? null : tf==="4h" ? "1h" : tf==="1h" ? "4h" : null;
+const scanTfs = () => [cur.tf].concat(otherTf(cur.tf) ? [otherTf(cur.tf)] : []);
 function nextCloseText(tf){ const s=tfSec(tf), now=Date.now()/1000, next=Math.ceil(now/s)*s; return new Date(next*1000).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"}); }
 function rank(x){ if(!x||x.err) return -1; const s=x.status; return s.kind==="signal"?1000 : s.kind==="recent"?500-s.age : s.kind==="intrade"?200 : s.dir!==0?100 : 0; }
 function renderLog(){
-  const all = S.markets.map(id=>scan[id+"|"+cur.tf]).filter(x=>x && !x.err && x.log).flatMap(x=>x.log).sort((a,b)=>b.t-a.t);
+  const all = scanTfs().flatMap(tf=>S.markets.map(id=>scan[id+"|"+tf])).filter(x=>x && !x.err && x.log).flatMap(x=>x.log).sort((a,b)=>b.t-a.t);
   const done = all.filter(x=>x.R!=null), wins = done.filter(x=>x.R>0), sumR = done.reduce((a,x)=>a+x.R,0);
   jrMerge(all); renderJournal();
-  const openN = S.markets.map(id=>scan[id+"|"+cur.tf]).filter(x=>x && !x.err && x.status && x.status.kind==="intrade").reduce((a,x)=>a+(x.status.count||1),0);
+  const openN = scanTfs().flatMap(tf=>S.markets.map(id=>scan[id+"|"+tf])).filter(x=>x && !x.err && x.status && x.status.kind==="intrade").reduce((a,x)=>a+(x.status.count||1),0);
   $("sigSum").textContent = (all.length ? `${all.length} signals (${(all.length/7).toFixed(1)} a day) · closed: ${done.length}, won ${wins.length} · total ${sumR>=0?"+":""}${sumR.toFixed(1)}R`
     : "No signals in the last 7 days on these markets.") + ` · open now: ${openN} trade${openN===1?"":"s"} = ${(openN*S.risk).toFixed(2)}% of the account at risk`;
   $("sigLog").innerHTML = all.slice(0,40).map(x=>{
     const res = x.why==="new" ? `<span class="pill ${x.dir>0?"buy":"sell"}">now</span>` : x.R==null ? `<span class="muted">open</span>`
       : `<span style="color:${x.R>0?"var(--green)":"var(--muted)"}">${x.R>0?"+":""}${x.R.toFixed(1)}R${x.why==="Target"?" 🎯":""}</span>`;
-    return `<tr class="click" data-id="${esc(x.m.id)}"><td>${new Date(x.t*1000).toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"})}</td>
-      <td><b>${esc(x.m.name)}</b></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"}${x.tag?" · "+esc(x.tag):""}</span></td><td class="num">${fmtPx(x.entry)}</td><td class="num">${res}</td></tr>`;
+    return `<tr class="click" data-id="${esc(x.m.id)}" data-tf="${esc(x.tf||cur.tf)}"><td>${new Date(x.t*1000).toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"})}</td>
+      <td><b>${esc(x.m.name)}</b> <span class="tfb">${esc((x.tf||cur.tf).toUpperCase())}</span></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"}${x.tag?" · "+esc(x.tag):""}</span></td><td class="num">${fmtPx(x.entry)}</td><td class="num">${res}</td></tr>`;
   }).join("");
-  [...$("sigLog").querySelectorAll("tr.click")].forEach(tr=>tr.onclick=()=>{ $("symSel").value=tr.dataset.id; loadChart(tr.dataset.id, cur.tf); });
+  [...$("sigLog").querySelectorAll("tr.click")].forEach(tr=>tr.onclick=()=>openMarket(tr.dataset.id, tr.dataset.tf||cur.tf));
 }
 // ═════ Journal: every signal kept on this device, with its result ═════
 const JR_KEY = "tpp_journal";
@@ -743,9 +779,9 @@ function jrSave(J){ try{ localStorage.setItem(JR_KEY, JSON.stringify(J)); }catch
 function jrMerge(list){
   const J=jrLoad(); let changed=false;
   for (const x of list){ if (x.why==="new") continue;   // the signal is saved once its candle has an entry
-    const k = x.m.id+"|"+(x.tag||"TPP")+"|"+x.t, o=J[k];
-    const done = x.R!=null ? {R:x.R, why:x.why, kind:x.kind, mfe:x.mfe, bars:x.bars, ctx:x.ctx, exit:x.exit, key:x.key, stop:x.stop, tf:cur.tf} : null;
-    if (!o){ J[k]=Object.assign({k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, stop:x.stop, R:null, why:null, taken:false}, done||{}); changed=true; }
+    const xtf = x.tf||cur.tf, k = x.m.id+"|"+(x.tag||"TPP")+"|"+x.t+(xtf==="4h"?"":"|"+xtf), o=J[k];
+    const done = x.R!=null ? {R:x.R, why:x.why, kind:x.kind, mfe:x.mfe, bars:x.bars, ctx:x.ctx, exit:x.exit, key:x.key, stop:x.stop, tf:xtf} : null;
+    if (!o){ J[k]=Object.assign({k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, stop:x.stop, R:null, why:null, taken:false, tf:xtf}, done||{}); changed=true; }
     else if (o.R==null && done){ Object.assign(o, done); changed=true; } }
   if (changed) jrSave(J);
 }
@@ -757,7 +793,8 @@ function explain(x){
   if (x.mfe==null) return `${x.R>0?"Won":"Lost"} ${x.R>0?"+":""}${x.R.toFixed(1)}R (${x.why||"closed"}). Saved before the analysis update, so no details.`;
   const r=x.R, m=x.mfe!=null? x.mfe : NaN, hrs = x.bars!=null ? x.bars*(tfSec(x.tf||"4h")/3600) : NaN;
   const dur = isNaN(hrs) ? "" : hrs<48 ? ` after ${Math.round(hrs)}h` : ` after ${(hrs/24).toFixed(1)} days`;
-  const rule = (x.dir>0?RULE_TXT:RULE_TXT_S)[x.key] || "the exit rule triggered";
+  let rule = (x.dir>0?RULE_TXT:RULE_TXT_S)[x.key] || "the exit rule triggered";
+  if (x.tf==="1h") rule = rule.replace("10-candle","40-candle").replace("20 EMA","80 EMA").replace("the 50","the 200");
   let main;
   if (r>0){
     if (x.kind==="Target") main=`Won: reached the take-profit (+${r.toFixed(1)}R)${dur}.`;
@@ -774,7 +811,7 @@ function explain(x){
   }
   const c=x.ctx, warn=[], help=[];
   if (c){
-    if (c.ext>5) warn.push(`entry was stretched (${c.ext.toFixed(1)} ATR from the 200 EMA)`);
+    if (c.ext>5) warn.push(`entry was stretched (${c.ext.toFixed(1)} ATR from the ${x.tf==="1h"?800:200} EMA)`);
     if (c.run>3) warn.push(`price had already run ${c.run.toFixed(1)} ATR in the 6 candles before`);
     if (c.adx<20) warn.push(`trend was weak (ADX ${c.adx.toFixed(0)})`);
     if (c.htf===false) warn.push(`the daily trend did not agree`);
@@ -794,12 +831,12 @@ function renderJournal(){
     <td class="num">${s.pf==null?"–":s.pf.toFixed(2)}</td><td class="num" style="color:${s.sum>=0?"var(--green)":"var(--red,#ef4444)"}">${s.sum>=0?"+":""}${s.sum.toFixed(1)}R</td><td class="num">${s.streak}</td></tr>`;
   const since = L.length ? new Date(L[L.length-1].t*1000).toLocaleDateString() : "–";
   const check = A.closed>=60 && A.pf!=null && A.pf<1 ? `<div class="note warn"><b>Stop rule reached:</b> 60+ closed signals and profit factor below 1. Pause and review before taking new trades.</div>`
-    : `<div class="note">Realistic expectation (9 coins, checked on 2024–2026 data the setups were not chosen on): profit factor ≈ 1.5, win rate 35–45%, losing streaks of 6–8 are normal. Signals: about 1.4 a day on average, but anywhere from 0.3 a day (quiet or falling markets) to 2.4 a day (strong trends). Agreed stop rule: after 60 closed signals, if the profit factor is below 1 — pause and review.</div>`;
+    : `<div class="note">Realistic expectation (9 coins, checked on 2024–2026 data the setups were not chosen on): profit factor ≈ 1.5, win rate 35–45%, losing streaks of 6–8 are normal. Signals: about 1.5 a day from the 4H system plus 1.4 a day from the 1H system (≈3 a day together), fewer in quiet or falling markets. 1H system tested PF ≈ 1.5 (2024–2026: 1.6). Agreed stop rule: after 60 closed signals, if the profit factor is below 1 — pause and review.</div>`;
   $("jrSum").innerHTML = `<div class="small muted">Since ${since}</div>
     <table><thead><tr><th></th><th class="num">Signals</th><th class="num">Closed</th><th class="num">Win</th><th class="num">PF</th><th class="num">Total</th><th class="num">Max losses in a row</th></tr></thead>
     <tbody>${line("All signals",A)}${line("Taken by me",T)}</tbody></table>${check}`;
   $("jrBody").innerHTML = L.slice(0,300).map(x=>`<tr><td>${new Date(x.t*1000).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"})}</td>
-    <td><b>${esc(x.name)}</b></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"} · ${esc(x.tag)}</span></td><td class="num">${fmtPx(x.entry)}</td>
+    <td><b>${esc(x.name)}</b> <span class="tfb">${esc((x.tf||"4h").toUpperCase())}</span></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"} · ${esc(x.tag)}</span></td><td class="num">${fmtPx(x.entry)}</td>
     <td class="num">${x.R==null?'<span class="muted">open</span>':`<span style="color:${x.R>0?"var(--green)":"var(--muted)"}">${x.R>0?"+":""}${x.R.toFixed(1)}R</span>`}</td>
     <td><input type="checkbox" data-k="${esc(x.k)}" ${x.taken?"checked":""}></td></tr>`
     + (x.R!=null ? `<tr class="why"><td colspan="6">${esc(explain(x))}</td></tr>` : "")).join("") || `<tr><td colspan="6" class="muted">No signals saved yet — they appear here as the scanner finds them.</td></tr>`;
@@ -807,16 +844,10 @@ function renderJournal(){
 }
 function jrCsv(){ const L=Object.values(jrLoad()).sort((a,b)=>a.t-b.t);
   const q = v => '"'+String(v).replace(/"/g,'""')+'"';
-  const rows=[["time","market","direction","setup","entry","stop","result_R","exit","best_R","analysis","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, x.dir>0?"BUY":"SELL", x.tag, x.entry, x.stop??"", x.R==null?"":x.R.toFixed(3), x.kind||x.why||"", x.mfe==null?"":x.mfe.toFixed(2), q(explain(x)), x.taken?"yes":"no"]));
+  const rows=[["time","market","timeframe","direction","setup","entry","stop","result_R","exit","best_R","analysis","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, (x.tf||"4h").toUpperCase(), x.dir>0?"BUY":"SELL", x.tag, x.entry, x.stop??"", x.R==null?"":x.R.toFixed(3), x.kind||x.why||"", x.mfe==null?"":x.mfe.toFixed(2), q(explain(x)), x.taken?"yes":"no"]));
   const blob=new Blob([rows.map(r=>r.join(",")).join("\n")], {type:"text/csv"}), a=document.createElement("a");
   a.href=URL.createObjectURL(blob); a.download="tpp_journal.csv"; a.click(); }
-function renderScanner(){
-  let html="";
-  for (const g of GROUPS){
-    const rows = S.markets.filter(id=>MK[id].group===g).map(id=>scan[id+"|"+cur.tf]).filter(Boolean).sort((a,b)=>rank(b)-rank(a));
-    if (!rows.length) continue;
-    html += `<tr class="grp"><td colspan="4">${g}</td></tr>`;
-    html += rows.map(x=>{
+function scanRow(x, tf){
       const m=x.m;
       if (x.err) return `<tr><td>${esc(m.name)}</td><td colspan="3" class="muted small">${esc(x.err)}</td></tr>`;
       const s=x.status; let st, stop="";
@@ -827,12 +858,29 @@ function renderScanner(){
       const warn = NOT_RECOMMENDED[m.id] ? ` <span class="warn small" title="${esc(NOT_RECOMMENDED[m.id])}">⚠</span>` : "";
       const gold = m.gold ? ` <span class="badge gold">G</span>` : "";
       const rc = s.kind==="signal" ? "s-sig" : s.kind==="intrade" ? (s.dir>0?"s-long":"s-short") : "";
-      return `<tr class="click ${rc}" data-id="${esc(m.id)}"><td><b>${esc(m.name)}</b>${gold}${warn}</td><td>${st}</td><td class="num">${fmtPx(x.price)}</td><td class="num">${stop}</td></tr>`;
-    }).join("");
+      return `<tr class="click ${rc}" data-id="${esc(m.id)}" data-tf="${tf}"><td><b>${esc(m.name)}</b>${tf!==cur.tf?` <span class="tfb">${tf.toUpperCase()}</span>`:""}${gold}${warn}</td><td>${st}</td><td class="num">${fmtPx(x.price)}</td><td class="num">${stop}</td></tr>`;
+}
+function openMarket(id, tf){
+  $("symSel").value=id;
+  if (tf!==cur.tf){ [...$("tfSeg").children].forEach(b=>b.classList.toggle("on", b.dataset.tf===tf)); loadChart(id, tf).then(runScanner); }
+  else loadChart(id, tf);
+}
+function renderScanner(){
+  let html="";
+  for (const g of GROUPS){
+    const rows = S.markets.filter(id=>MK[id].group===g).map(id=>scan[id+"|"+cur.tf]).filter(Boolean).sort((a,b)=>rank(b)-rank(a));
+    if (!rows.length) continue;
+    html += `<tr class="grp"><td colspan="4">${g}</td></tr>`;
+    html += rows.map(x=>scanRow(x, cur.tf)).join("");
   }
+  // the other crypto system: only markets with something happening
+  const o = otherTf(cur.tf);
+  if (o){ const rows2 = S.markets.filter(id=>MK[id].group==="Crypto").map(id=>scan[id+"|"+o]).filter(x=>x && !x.err && ["signal","recent","intrade"].includes(x.status.kind)).sort((a,b)=>rank(b)-rank(a));
+    html += `<tr class="grp"><td colspan="4">${o.toUpperCase()} system · crypto</td></tr>`;
+    html += rows2.length ? rows2.map(x=>scanRow(x, o)).join("") : `<tr><td colspan="4" class="muted small">No ${o.toUpperCase()} signals or open trades right now.</td></tr>`; }
   $("scanBody").innerHTML = html;
   renderLog();
-  [...$("scanBody").querySelectorAll("tr.click")].forEach(tr=>tr.onclick=()=>{ $("symSel").value=tr.dataset.id; loadChart(tr.dataset.id, cur.tf); });
+  [...$("scanBody").querySelectorAll("tr.click")].forEach(tr=>tr.onclick=()=>openMarket(tr.dataset.id, tr.dataset.tf||cur.tf));
 }
 
 // ═════════════════════════════════════════════════════════════════════════════
@@ -849,17 +897,21 @@ const SYS_HELP = m => (m.setups||[]).map(k=>({
   brk:"Breakout 20: close beyond the last 20 candles' high/low on the side of the 200 EMA; stop 2× ATR; exit on a 10-candle low/high.",
   cross:"EMA cross: 20 crosses the 50 on the side of the 200 EMA; stop 3× ATR; exit on the cross back.",
   dip50:"Dip to 50 EMA: uptrend candle dips to the 50 EMA and closes green above it; stop 2.5× ATR, breakeven at 1R, trail 5×."})[k]).join(" ");
-const exitTxt = (k, d) => k==="cross" ? `none — exit when the 20 EMA crosses back ${d>0?"under":"over"} the 50`
-  : k==="brk" ? `none — exit on a close ${d>0?"below the 10-candle low":"above the 10-candle high"}` : "none — trailing stop";
+const exitTxt = (k, d) => { const h = cur.tf==="1h";
+  return k==="cross" ? `none — exit when the ${h?80:20} EMA crosses back ${d>0?"under":"over"} the ${h?200:50}`
+  : k==="brk" ? `none — exit on a close ${d>0?"below":"above"} the ${h?40:10}-candle ${d>0?"low":"high"}` : "none — trailing stop"; };
 // Profit milestones (reference only — the system itself has no fixed take-profit)
 const TP_NOTE = `No fixed take-profit: the trailing stop / exit rule is the take-profit. Tested on the 9 coins 2021–2026: half of the trades reach +1R, 30% reach +2R, 20% reach +3R and 11% reach +5R — and most of the profit comes from those few long runs. Closing everything at +2R cut total profit by about 75%; closing a third at +2R cut it by about 30%. If you still take partial profit by hand, +2R or +3R are the levels to use.`;
 const milestones = (entry, dir, risk) => `<div>+2R level</div><div>${fmtPx(entry+dir*2*risk)}</div><div>+3R level</div><div>${fmtPx(entry+dir*3*risk)}</div>`;
+const setupName = (su, tf) => tf==="1h" ? ({brk:"Breakout 80", cross:"EMA cross 80/200"}[su.key] || su.name) : su.name;
 function renderTrade(){
-  const RS=cur.all, el=$("pane-trade"), m=curM(); if (!RS || !RS.length){ el.innerHTML=""; return; }
+  const RS=cur.all, el=$("pane-trade"), m=curM();
+  if (cur.tf==="1h" && !is1hSys(m, cur.tf)){ el.innerHTML=`<div class="card"><h3>4H only</h3><div class="muted">${esc(m.name)} has no tested 1H system — the 1H tests on gold and silver lost money after costs. Switch to 4H for its signals.</div></div>`; return; }
+  if (!RS || !RS.length){ el.innerHTML=""; return; }
   const B=closedBars(), last=B[B.length-1], unit=esc(m.name), now=cur.bars[cur.bars.length-1].c;
   let html="";
   for (const R of RS){
-    const name = RS.length>1 ? ` — ${esc(R.setup.name)}` : "";
+    const name = RS.length>1 ? ` — ${esc(setupName(R.setup, cur.tf))}` : "";
     if (R.pendingSignal){ const p=R.pendingSignal, dir=p.dir, entry=last.c, sz=sizeFor(entry, p.stop, S.risk);
       const be=entry+dir*p.risk*(R.setup.be||RULES.beR), add=entry+dir*p.risk*RULES.addR, isTpp=R.setup.key==="tpp";
       html+=`<div class="card"><h3>New ${dir>0?"BUY":"SELL"} signal${name}</h3><div class="kv">
@@ -890,12 +942,12 @@ function renderTrade(){
   if (html) html += `<div class="note">${TP_NOTE}</div>`;
   if (!html){ const s=RS.base.setup[RS.base.setup.length-1];
     html+=`<div class="card"><h3>No trade right now</h3><div class="muted">${s>0?"Uptrend: waiting for a pullback or an EMA cross.":s<0?"Downtrend: waiting.":"No clear trend — this strategy stays out."}</div></div>`; }
-  const P=paramsFor(m);
+  const P=paramsFor(m, cur.tf);
   html+=`<div class="card"><h3>Last ${B.length} candles on this chart</h3><table>
       <thead><tr><th>Setup</th><th class="num">Trades</th><th class="num">Win</th><th class="num">PF</th></tr></thead><tbody>
-      ${RS.map(r=>`<tr><td>${esc(r.setup.name)}</td><td class="num">${r.stats.n}</td><td class="num">${r.stats.win.toFixed(0)}%</td><td class="num">${r.stats.pf==null?"–":r.stats.pf.toFixed(2)}</td></tr>`).join("")}
+      ${RS.map(r=>`<tr><td>${esc(setupName(r.setup, cur.tf))}</td><td class="num">${r.stats.n}</td><td class="num">${r.stats.win.toFixed(0)}%</td><td class="num">${r.stats.pf==null?"–":r.stats.pf.toFixed(2)}</td></tr>`).join("")}
       </tbody></table></div>
-    <div class="card small muted">${m.sys?`<b>${esc(m.name)} system</b>: ${esc(sysTitle(m))}. ${SYS_HELP(m)} Each setup risks ${S.risk}%.`:m.gold?`<b>Gold system</b> (buys only): TPP (stop 2.5× ATR, trail 5×, previous-high target) + EMA cross (20 over 50, above the 200 EMA; stop 3× ATR) + Dip to 50 EMA (stop 2.5× ATR, breakeven at 1R, trail 5×). Each setup risks ${S.risk}% — up to 3 trades can be open at once.`
+    <div class="card small muted">${is1hSys(m, cur.tf)?`<b>1H crypto system</b>: Breakout 80 (close beyond the last 80 candles' high/low on the side of the 800 EMA; stop 2× ATR; exit on a 40-candle low/high) + EMA cross (80 EMA crosses the 200 EMA on the side of the 800 EMA; stop 3× ATR; exit on the cross back). ${paramsFor(m,"1h").shorts?"Buys and sells":"Buys only"}. Each setup risks ${S.risk}%.`:m.sys?`<b>${esc(m.name)} system</b>: ${esc(sysTitle(m))}. ${SYS_HELP(m)} Each setup risks ${S.risk}%.`:m.gold?`<b>Gold system</b> (buys only): TPP (stop 2.5× ATR, trail 5×, previous-high target) + EMA cross (20 over 50, above the 200 EMA; stop 3× ATR) + Dip to 50 EMA (stop 2.5× ATR, breakeven at 1R, trail 5×). Each setup risks ${S.risk}% — up to 3 trades can be open at once.`
       :`Settings on this market: stop ${P.sl}× ATR · trail ${P.trail}× ATR · min ADX ${P.adxMin} · ${P.tp==="swing"?"previous-high/low target":"no target"} · ${P.shorts?"longs & shorts":"longs only"}.`} Cost ${(P.cost*100).toFixed(3)}% per side.</div>`;
   el.innerHTML=html;
 }
@@ -913,6 +965,7 @@ async function runBacktest(){
     if (closed.length<400) throw new Error("not enough history for a backtest yet");
     const startT = m.src==="binance" ? Date.UTC(2022,0,1)/1000 : closed[Math.min(300,closed.length-1)].t;   // skip indicator warm-up
     const RS = runAll(closed, tf, m, {startT});
+    if (!RS.length) throw new Error("no tested system for this market on "+tf.toUpperCase());
     // all setups together: each risks 1% of the account; results are added up
     const trades = RS.flatMap(r=>r.trades.map(t=>Object.assign({}, t, {tag:r.setup.tag}))).sort((a,b)=>a.entI-b.entI);
     const eqSum = RS[0].equity.map((p,k)=>({time:p.time, value: RS.reduce((a,r)=>a+(r.equity[k]?r.equity[k].value:0),0)}));
@@ -934,7 +987,7 @@ async function runBacktest(){
         <div class="stat"><b>${s.win.toFixed(0)}%</b><span>win rate</span></div>
         <div class="stat"><b>${s.avgR.toFixed(2)}R</b><span>avg per trade</span></div></div>
       ${RS.length>1?`<table><thead><tr><th>Setup</th><th class="num">Trades</th><th class="num">PF</th><th class="num">Return</th></tr></thead><tbody>
-        ${RS.map(r=>`<tr><td>${esc(r.setup.name)}</td><td class="num">${r.stats.n}</td><td class="num">${r.stats.pf==null?"–":r.stats.pf.toFixed(2)}</td><td class="num">${r.stats.net>=0?"+":""}${r.stats.net.toFixed(1)}%</td></tr>`).join("")}
+        ${RS.map(r=>`<tr><td>${esc(setupName(r.setup, cur.tf))}</td><td class="num">${r.stats.n}</td><td class="num">${r.stats.pf==null?"–":r.stats.pf.toFixed(2)}</td><td class="num">${r.stats.net>=0?"+":""}${r.stats.net.toFixed(1)}%</td></tr>`).join("")}
         </tbody></table>`:""}
       <div class="small" style="margin-top:8px">Consistency — profit factor first half / second half: <b>${pfOf(t1)}</b> / <b>${pfOf(t2)}</b>
         ${(+pfOf(t1)>1 && +pfOf(t2)>1) ? '<span style="color:var(--green)">✓ profitable in both halves</span>' : '<span class="warn">✗ not consistent — use with caution</span>'}</div>
@@ -960,7 +1013,7 @@ let bnWS=null, byWS=null, byPing=null, rescanTimer=null;
 function onLiveBar(id, bar, closed){
   if (id===cur.id && cur.bars.length){
     const last=cur.bars[cur.bars.length-1];
-    if (bar.t===last.t) cur.bars[cur.bars.length-1]=bar; else if (bar.t>last.t){ cur.bars.push(bar); if (cur.bars.length>1000) cur.bars.shift(); }
+    if (bar.t===last.t) cur.bars[cur.bars.length-1]=bar; else if (bar.t>last.t){ cur.bars.push(bar); if (cur.bars.length>4000) cur.bars.shift(); }
     candles.update({time:bar.t, open:bar.o, high:bar.h, low:bar.l, close:bar.c});
     if (closed) drawChart(); else updateQuote();
   }
@@ -1002,18 +1055,18 @@ function beep(){ try{ const a=new (window.AudioContext||window.webkitAudioContex
   o.connect(g); g.connect(a.destination); o.frequency.value=880; g.gain.setValueAtTime(.15,a.currentTime); g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+.6); o.start(); o.stop(a.currentTime+.6);}catch(e){} }
 function checkAlerts(){
   const fresh=[];
-  for (const id of S.markets){ const x=scan[id+"|"+cur.tf]; if (!x||x.err) continue; const s=x.status;
-    if (s.kind==="signal"){ const key=id+"|"+cur.tf+"|"+x.lastClosed.t+"|"+s.dir+"|"+(s.setupKey||""); if (!seenSignals.has(key)){ seenSignals.add(key); fresh.push(x); } } }
+  for (const tf of scanTfs()) for (const id of S.markets){ const x=scan[id+"|"+tf]; if (!x||x.err) continue; const s=x.status;
+    if (s.kind==="signal"){ const key=id+"|"+tf+"|"+x.lastClosed.t+"|"+s.dir+"|"+(s.setupKey||""); if (!seenSignals.has(key)){ seenSignals.add(key); fresh.push(Object.assign({tf}, x)); } } }
   try{ sessionStorage.setItem("tpp2_seen", JSON.stringify([...seenSignals].slice(-300))); }catch(e){}
   if (!fresh.length || !S.alerts) return;
   beep();
   for (const x of fresh){
     const s=x.status, sz=sizeFor(x.lastClosed.c, s.stop, S.risk);
-    const title=`${s.dir>0?"BUY":"SELL"} ${x.m.name}${s.label && s.label!=="TPP" ? " · "+s.label : ""} (${cur.tf.toUpperCase()})`;
+    const title=`${s.dir>0?"BUY":"SELL"} ${x.m.name}${s.label && s.label!=="TPP" ? " · "+s.label : ""} (${x.tf.toUpperCase()})`;
     const body=`Entry ≈ ${fmtPx(x.lastClosed.c)} · Stop ${fmtPx(s.stop)}${isNaN(s.tgt)?"":" · Target "+fmtPx(s.tgt)} · Size ${qtyTxt(sz.qty)}`;
     toast(title+" — "+body, 9000);
     if ("Notification" in window && Notification.permission==="granted"){
-      try{ const n=new Notification(title,{body, tag:x.m.id}); n.onclick=()=>{ window.focus(); $("symSel").value=x.m.id; loadChart(x.m.id, cur.tf); }; }catch(e){}
+      try{ const n=new Notification(title,{body, tag:x.m.id+x.tf}); n.onclick=()=>{ window.focus(); openMarket(x.m.id, x.tf); }; }catch(e){}
     }
   }
 }
@@ -1035,7 +1088,7 @@ function chipFor(id, on){ const m=MK[id]; const b=document.createElement("button
   b.textContent=m.name+(m.gold?" (Gold system)":m.sys?" ✓":"")+(NOT_RECOMMENDED[id]?" ⚠":"")+(m.extra?" ·":""); b.title=m.extra?"Not in the tested list":(NOT_RECOMMENDED[id]||""); b.onclick=()=>b.classList.toggle("on"); return b; }
 function openSettings(){
   $("sAcct").value=S.acct; $("sRisk").value=S.risk; $("sRecent").value=S.recent;
-  segSet($("sShort"), S.shorts?"on":"off"); segSet($("sTp"), S.tp);
+  segSet($("sShort"), S.shorts?"on":"off"); segSet($("sTp"), S.tp); segSet($("sDual"), S.dual===false?"off":"on");
   const box=$("sMarkets"); box.innerHTML="";
   for (const g of GROUPS){ Object.values(MK).filter(m=>m.group===g).forEach(m=>box.appendChild(chipFor(m.id, S.markets.includes(m.id)))); }
   $("setDlg").showModal();
@@ -1052,7 +1105,7 @@ $("setDlg").addEventListener("close", ()=>{
   if ($("setDlg").returnValue!=="save") return;
   S.acct=Math.max(1,+$("sAcct").value||DEF.acct); S.risk=Math.min(10,Math.max(.1,+$("sRisk").value||DEF.risk));
   S.recent=Math.max(0,Math.min(20,+$("sRecent").value|0));
-  S.shorts=segGet($("sShort"))==="on"; S.tp=segGet($("sTp"))||"off";
+  S.shorts=segGet($("sShort"))==="on"; S.tp=segGet($("sTp"))||"off"; S.dual=segGet($("sDual"))!=="off";
   const sel=[...$("sMarkets").children].filter(c=>c.classList.contains("on")).map(c=>c.dataset.id); if (sel.length) S.markets=sel;
   scan={}; saveSettings(); fillSymbols(); drawChart(); openSockets(); runScanner();
 });
@@ -1068,8 +1121,9 @@ function fillSymbols(){
 $("symSel").onchange=e=>loadChart(e.target.value, cur.tf);
 $("tfSeg").onclick=e=>{ const tf=e.target.dataset.tf; if(!tf||tf===cur.tf) return;
   [...$("tfSeg").children].forEach(b=>b.classList.toggle("on", b===e.target));
-  if (tf==="1h") toast("Note: 1H lost money on crypto and gold in testing once costs are included. 4H is the tested timeframe.", 6500);
-  scan={}; loadChart(cur.id, tf).then(runScanner); };
+  if (tf==="1h") toast("1H shows the 1H crypto system (Breakout 80 + EMA cross 80/200, 800 EMA filter). Gold, silver and stocks have no tested 1H system — use 4H for them.", 7000);
+  if (tf==="1d") toast("1D was not tested as a system — signals there are for reference only.", 6000);
+  loadChart(cur.id, tf).then(runScanner); };
 document.querySelector(".tabs").onclick=e=>{ const t=e.target.dataset.tab; if(!t) return;
   [...document.querySelectorAll(".tabs button")].forEach(b=>b.classList.toggle("on", b===e.target));
   [...document.querySelectorAll(".pane")].forEach(p=>p.classList.toggle("on", p.id==="pane-"+t)); };
