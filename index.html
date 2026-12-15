@@ -98,6 +98,7 @@ td.num,th.num{text-align:right;font-family:var(--mono)}
 td b{font-family:var(--display);font-weight:600;letter-spacing:.2px}
 tr.grp td{color:var(--accent);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:16px 8px 6px;border-bottom:0;opacity:.85}
 .tfb{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--accent2);border:1px solid rgba(124,140,255,.35);border-radius:5px;padding:0 4px;margin-left:4px;vertical-align:1px}
+.newsbox{padding:10px 12px;margin:0 0 10px} .newsbox summary{cursor:pointer;font-size:12.5px;list-style:none} .newsbox summary::-webkit-details-marker{display:none}
 tr.why td{white-space:normal;font-size:12px;color:var(--muted);padding:2px 8px 10px;border-bottom:1px solid var(--line);line-height:1.45}
 #jrBody tr:not(.why) td{border-bottom:0}
 tr.click{cursor:pointer}
@@ -198,6 +199,7 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
         <div class="row small muted" style="justify-content:space-between;margin-bottom:6px">
           <span id="scanInfo">Scanning…</span><button class="btn ghost small" id="rescan">Refresh</button>
         </div>
+        <div id="newsCard"></div>
         <table>
           <thead><tr><th>Market</th><th>Status</th><th class="num">Price</th><th class="num">Stop</th></tr></thead>
           <tbody id="scanBody"></tbody>
@@ -244,6 +246,11 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
     <div class="note">0.15% recommended with both systems on (0.25% with one). Tested on 9 coins 2021–2026: up to 43 trades were open at the same time with both systems; at 1% per trade that would have meant drawdowns far beyond the account.</div>
     <label>Sells (only BTC and ETH — every other market is buys only, because sells lost money there in testing)</label>
     <div class="seg" id="sShort"><button type="button" data-v="on">Allowed</button><button type="button" data-v="off">Longs only</button></div>
+    <label>Mood filters (Fear &amp; Greed + shock days)</label>
+    <div class="seg" id="sMood"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
+    <div class="note">Skips crypto BUYs in extreme fear (&lt;20), SELLs in greed (≥60), and any new signal the day after a shock day (a daily move more than 3× normal in that market or in BTC). Tested 2021–2026: profit factor 1.87 → 1.97, worst drawdown 87R → 67R.</div>
+    <label>News filter (from the 4-hourly news report)</label>
+    <div class="seg" id="sNews"><button type="button" data-v="block">Block new signals on 🔴</button><button type="button" data-v="show">Only show</button></div>
     <label>Scan both crypto systems (4H and 1H) at the same time</label>
     <div class="seg" id="sDual"><button type="button" data-v="on">Both</button><button type="button" data-v="off">Only the chart's timeframe</button></div>
     <div class="note">Both systems together: about 3 signals a day instead of 1.5. Tested 2021–2026 at 0.15% risk per trade: worst drawdown about 31%. Use 0.15% risk with both on, 0.25% with only one.</div>
@@ -619,6 +626,11 @@ function marketStatus(m, Ball, tf){
   const sig = RS.find(r=>r.pendingSignal), open = RS.filter(r=>r.pos);
   let status;
   if (sig) status={kind:"signal", dir:sig.pendingSignal.dir, entry:last.c, stop:sig.pendingSignal.stop, risk:sig.pendingSignal.risk, tgt:sig.pendingSignal.tgt, label:sig.setup.tag||"TPP", setupKey:sig.setup.key};
+  if (tf==="4h" || !SHOCKS[m.id]) SHOCKS[m.id] = shockDays(B);
+  const nw = newsFor(m);
+  if (status && status.kind==="signal" && nw){ status.news = nw; status.against = (nw.bias==="up" && status.dir<0) || (nw.bias==="down" && status.dir>0);
+    if (nw.status==="red" && S.newsBlock!==false){ status.kind = "blocked"; status.why = "🔴 news"; status.whyLong = nw.reason; } }
+  if (status && status.kind==="signal"){ const mb = moodBlocks(m, status.dir); if (mb.length){ status.kind="blocked"; status.why = mb[0].split(" (")[0]; status.whyLong = mb.join(" · "); } }
   else if (open.length) { const o=open[0]; status={kind:"intrade", dir:o.pos.dir, entry:o.pos.entry, stop:o.pos.stop, added:o.pos.added && !o.pos.noAdd, tgt:o.pos.tgt, count:open.length, label:open.map(r=>r.setup.tag||"TPP").join("+")}; }
   else if (fresh){ const i=fresh.i, P=paramsFor(m, tf), sp=B[i].c - fresh.dir*R.I.atr[i]*P.sl; status={kind:"recent", dir:fresh.dir, age:fresh.age, entry:B[i].c, stop:sp}; }
   else status={kind:"setup", dir:R.setup[n-1]};
@@ -631,7 +643,7 @@ function marketStatus(m, Ball, tf){
         kind: tr ? tr.kind : null, mfe: tr ? tr.mfe : null, bars: tr ? tr.bars : null, ctx: tr ? tr.ctx : null, exit: tr ? tr.exit : null, key:r.setup.key, tf}); }
     if (r.pendingSignal) log.push({m, t:last.end, dir:r.pendingSignal.dir, entry:last.c, R:null, why:"new", tag:r.setup.tag, tf});
   }
-  return {m, status, price: live.c, lastClosed:last, log};
+  return {m, status, price: live.c, lastClosed:last, log, news:nw};
 }
 
 // ═════════════════════════════════════════════════════════════════════════════
@@ -726,8 +738,88 @@ async function loadChart(id, tf){
 let scan = {};
 let seenSignals = new Set((()=>{ try{ return JSON.parse(sessionStorage.getItem("tpp2_seen")||"[]"); }catch(e){ return []; } })());
 let scanning=false;
+// ═════ News filter: decisions written every 4 hours by the news report into news.json (same site) ═════
+let NEWS = null;   // {updated, valid_until, summary, markets:{Gold:{status,bias,reason,source}}, events:[{time,name,impact,markets}]}
+/* Market-mood filters, tested on all signals 2021–2026 (9 coins + gold, ~3,700 trades):
+   • Crypto BUY when the Fear & Greed index was in extreme fear (<20): PF 0.64 (2021–23 0.64, 2024–26 0.65) → blocked.
+   • SELL when Fear & Greed was in greed (≥60): PF 0.89 in both halves → blocked.
+   • Any signal the day after a shock day (daily move > 3× its normal size in that coin or in BTC): PF 0.47 → blocked.
+   Together: PF 1.87 → 1.97 (both halves better), worst drawdown 87R → 67R. */
+let FG = null;   // {byDay: Map(dayNumber → value), today:{value,label}}
+async function loadFearGreed(){
+  if (FG && Date.now()-FG.at < 30*60e3) return;
+  try{ const j = await (await fetch("https://api.alternative.me/fng/?limit=10&format=json", {cache:"no-store"})).json();
+    FG = {at:Date.now(), byDay:new Map(j.data.map(x=>[Math.floor(+x.timestamp/86400), +x.value])), today:{value:+j.data[0].value, label:j.data[0].value_classification}}; }
+  catch(e){ FG = FG || null; }
+}
+let HEADLINES = null;   // latest CoinDesk headlines (display only — they do not change signals)
+async function loadHeadlines(){
+  if (HEADLINES && Date.now()-HEADLINES.at < 20*60e3) return;
+  try{ const j = await (await fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent("https://www.coindesk.com/arc/outboundfeeds/rss/"))).json();
+    if (j.status==="ok") HEADLINES = {at:Date.now(), items:j.items.slice(0,6).map(x=>({title:x.title, link:x.link, t:Date.parse(x.pubDate.replace(" ","T")+"Z")}))}; }
+  catch(e){}
+}
+const fgYesterday = () => FG ? FG.byDay.get(Math.floor(Date.now()/1000/86400)-1) : undefined;
+const SHOCKS = {};   // market id → Map(dayNumber → +1/-1/0)
+function shockDays(B){
+  const D=[]; let cur=null; for (const b of B){ const d=Math.floor(b.t/86400); if (!cur||cur.d!==d){ cur&&D.push(cur); cur={d, c:b.c}; } else cur.c=b.c; } cur&&D.push(cur);
+  const m=new Map(); for (let i=61;i<D.length;i++){ const r=D[i].c/D[i-1].c-1; let s=0; for (let j=i-60;j<i;j++){ const x=D[j].c/D[j-1].c-1; s+=x*x; }
+    m.set(D[i].d, Math.abs(r)>3*Math.sqrt(s/60) ? Math.sign(r)*Math.round(Math.abs(r)*1000)/10 : 0); } return m;   // value = signed % move on shock days
+}
+/** Reasons a fresh signal should be skipped (empty = fine). */
+function moodBlocks(m, dir){
+  if (S.mood===false) return [];
+  const out=[], yday=Math.floor(Date.now()/1000/86400)-1, fg=fgYesterday();
+  if (m.group==="Crypto" && fg!=null){ if (dir>0 && fg<20) out.push(`extreme fear (${fg})`); if (dir<0 && fg>=60) out.push(`greed (${fg})`); }
+  const own = SHOCKS[m.id] && SHOCKS[m.id].get(yday), btc = m.group==="Crypto" && SHOCKS.BTCUSDT && SHOCKS.BTCUSDT.get(yday);
+  if (own) out.push(`shock yesterday (${m.name} ${own>0?"+":""}${own}%)`); else if (btc) out.push(`shock yesterday (BTC ${btc>0?"+":""}${btc}%)`);
+  return out;
+}
+async function loadNews(){
+  await Promise.all([loadFearGreed(), loadHeadlines()]);
+  try{ const r = await fetch("news.json?t="+Date.now(), {cache:"no-store"}); if (!r.ok) throw new Error("no news.json yet");
+    const j = await r.json(); const upd = Date.parse(j.updated), until = Date.parse(j.valid_until || "") || (upd + 8*3600e3);
+    NEWS = Object.assign(j, {fresh: Date.now() < until, updMs: upd}); }
+  catch(e){ NEWS = {missing:true, err:e.message}; }
+  renderNews();
+}
+const NEWS_KEYS = m => [m.name, m.id, m.name.toUpperCase(), m.gold ? "XAU" : null, m.name==="Silver" ? "XAG" : null].filter(Boolean);
+function newsFor(m){
+  if (!NEWS || NEWS.missing || !NEWS.fresh) return null;
+  let x = null; for (const k of NEWS_KEYS(m)) if (NEWS.markets && NEWS.markets[k]){ x = NEWS.markets[k]; break; }
+  const now = Date.now(), soon = (NEWS.events||[]).filter(e=>{ const t=Date.parse(e.time); return t>now-30*60e3 && t<now+6*3600e3 && (e.impact||"high")==="high"
+      && (!e.markets || e.markets.includes("ALL") || NEWS_KEYS(m).some(k=>e.markets.includes(k)) || (m.group==="Crypto" && e.markets.includes("CRYPTO"))); });
+  const out = Object.assign({status:"green", bias:"neutral", reason:""}, x||{});
+  // Scheduled data (Fed, CPI, jobs) is NOT a reason to skip: tested 2021–2026, signals taken in the 6 hours before these releases did better (PF 2.0) than average (1.6).
+  // It only raises the status to 🟡 so you know a big move is likely; 🔴 comes only from the news report (shock news against the trade).
+  if (soon.length && out.status==="green"){ out.status="yellow"; out.reason = `${soon[0].name} at ${new Date(Date.parse(soon[0].time)).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"})} — expect a big move, keep the stop` + (out.reason? " · "+out.reason : ""); }
+  return out;
+}
+const NEWS_DOT = {green:"🟢", yellow:"🟡", red:"🔴"};
+function moodLine(){
+  if (!FG) return "";
+  const v=FG.today.value, col = v<20?"var(--red)":v>=60?"var(--green)":"var(--muted)", yday=Math.floor(Date.now()/1000/86400)-1, b=SHOCKS.BTCUSDT && SHOCKS.BTCUSDT.get(yday);
+  return `<div class="small" style="margin:0 0 8px">😨 Fear &amp; Greed: <b style="color:${col}">${v} · ${esc(FG.today.label)}</b>${v<20?" — new crypto BUYs are skipped (lost money in this mood)":v>=60?" — new SELLs are skipped":""}${b?` · <span class="warn">BTC shock yesterday (${b>0?"+":""}${b}%) — no new crypto entries today</span>`:""}${S.mood===false?" <span class='muted'>(filters off)</span>":""}</div>`;
+}
+function headlinesHtml(){
+  if (!HEADLINES || !HEADLINES.items.length) return "";
+  return `<details class="card newsbox"><summary>🗞️ <b>Latest crypto headlines</b> <span class="muted">(CoinDesk · for reading only)</span></summary><div class="small" style="margin-top:8px;display:grid;gap:6px">`
+    + HEADLINES.items.map(x=>`<div><span class="muted">${isNaN(x.t)?"":new Date(x.t).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"})}</span> <a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:var(--text)">${esc(x.title)}</a></div>`).join("") + `</div></details>`;
+}
+function renderNews(){
+  const el=$("newsCard"); if (!el) return;
+  const mood = moodLine() + headlinesHtml();
+  if (!NEWS || NEWS.missing){ el.innerHTML = mood + `<div class="note">📰 <b>News report not connected yet.</b> Once it can write to this site, its 🟢/🟡/🔴 decisions appear here and 🔴 blocks new signals.</div>`; return; }
+  const age = Math.round((Date.now()-NEWS.updMs)/60e3), ageTxt = age<90 ? age+" min ago" : Math.round(age/60)+" h ago";
+  const ev = (NEWS.events||[]).filter(e=>Date.parse(e.time)>Date.now()-30*60e3).slice(0,4).map(e=>`<div>${new Date(Date.parse(e.time)).toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"})} — ${esc(e.name)}${e.impact==="high"?" ⚠":""}</div>`).join("");
+  const mk = Object.entries(NEWS.markets||{}).map(([k,v])=>`<div><b>${esc(k)}</b> ${NEWS_DOT[v.status]||"⚪"} ${v.bias&&v.bias!=="neutral"?(v.bias==="up"?"↑":"↓"):""} <span class="muted">${esc(v.reason||"")}</span></div>`).join("");
+  el.innerHTML = mood + `<details class="card newsbox"${NEWS.fresh?"":" open"}><summary>📰 <b>News</b> · ${NEWS.fresh?"updated "+ageTxt:"<span class='warn'>stale ("+ageTxt+") — ignored</span>"} · ${esc(NEWS.summary||"")}</summary>
+    ${ev?`<div class="small" style="margin-top:8px"><b>Upcoming</b>${ev}</div>`:""}<div class="small" style="margin-top:8px;display:grid;gap:4px">${mk}</div>
+    <div class="small muted" style="margin-top:6px">🔴 = shock news against the trade → no new entries (${S.newsBlock===false?"shown only":"signals blocked"}) · 🟡 = caution / big data release soon (not a reason to skip — tested) · ↑/↓ = direction the news favours.</div></details>`;
+}
 async function runScanner(){
   if (scanning) return; scanning=true;
+  await loadNews();
   const tf=cur.tf, ids=S.markets.slice();
   $("scanInfo").textContent="Scanning "+ids.length+" markets on "+tf.toUpperCase()+"…";
   // a few at a time, to stay well within the free API limits
@@ -781,7 +873,10 @@ function jrMerge(list){
   for (const x of list){ if (x.why==="new") continue;   // the signal is saved once its candle has an entry
     const xtf = x.tf||cur.tf, k = x.m.id+"|"+(x.tag||"TPP")+"|"+x.t+(xtf==="4h"?"":"|"+xtf), o=J[k];
     const done = x.R!=null ? {R:x.R, why:x.why, kind:x.kind, mfe:x.mfe, bars:x.bars, ctx:x.ctx, exit:x.exit, key:x.key, stop:x.stop, tf:xtf} : null;
-    if (!o){ J[k]=Object.assign({k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, stop:x.stop, R:null, why:null, taken:false, tf:xtf}, done||{}); changed=true; }
+    if (!o){ const nw = (Date.now()/1000 - x.t) < 8*3600 ? newsFor(x.m) : null;
+      J[k]=Object.assign({k, id:x.m.id, name:x.m.name, t:x.t, dir:x.dir, tag:x.tag||"TPP", entry:x.entry, stop:x.stop, R:null, why:null, taken:false, tf:xtf,
+        news: nw ? {status:nw.status, bias:nw.bias, reason:nw.reason, against:(nw.bias==="up"&&x.dir<0)||(nw.bias==="down"&&x.dir>0)} : null,
+        mood: (Date.now()/1000 - x.t) < 8*3600 ? moodBlocks(x.m, x.dir).join(" · ") || "ok" : null}, done||{}); changed=true; }
     else if (o.R==null && done){ Object.assign(o, done); changed=true; } }
   if (changed) jrSave(J);
 }
@@ -834,29 +929,32 @@ function renderJournal(){
     : `<div class="note">Realistic expectation (9 coins, checked on 2024–2026 data the setups were not chosen on): profit factor ≈ 1.5, win rate 35–45%, losing streaks of 6–8 are normal. Signals: about 1.5 a day from the 4H system plus 1.4 a day from the 1H system (≈3 a day together), fewer in quiet or falling markets. 1H system tested PF ≈ 1.5 (2024–2026: 1.6). Agreed stop rule: after 60 closed signals, if the profit factor is below 1 — pause and review.</div>`;
   $("jrSum").innerHTML = `<div class="small muted">Since ${since}</div>
     <table><thead><tr><th></th><th class="num">Signals</th><th class="num">Closed</th><th class="num">Win</th><th class="num">PF</th><th class="num">Total</th><th class="num">Max losses in a row</th></tr></thead>
-    <tbody>${line("All signals",A)}${line("Taken by me",T)}</tbody></table>${check}`;
+    <tbody>${line("All signals",A)}${line("Taken by me",T)}${L.some(x=>x.mood)?line("Passed the mood filters",jrStats(L.filter(x=>x.mood==="ok")))+line("Skipped by mood filters",jrStats(L.filter(x=>x.mood && x.mood!=="ok"))):""}${L.some(x=>x.news)?line("News 🟢/🟡, with news",jrStats(L.filter(x=>x.news && x.news.status!=="red" && !x.news.against)))
+      +line("News 🔴 or against news",jrStats(L.filter(x=>x.news && (x.news.status==="red" || x.news.against)))):""}</tbody></table>${check}
+    <div class="small muted">The two news rows compare signals the news filter agreed with against the ones it warned about — after a few weeks this shows whether the news filter actually helps.</div>`;
   $("jrBody").innerHTML = L.slice(0,300).map(x=>`<tr><td>${new Date(x.t*1000).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"})}</td>
-    <td><b>${esc(x.name)}</b> <span class="tfb">${esc((x.tf||"4h").toUpperCase())}</span></td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"} · ${esc(x.tag)}</span></td><td class="num">${fmtPx(x.entry)}</td>
+    <td><b>${esc(x.name)}</b> <span class="tfb">${esc((x.tf||"4h").toUpperCase())}</span>${x.news?` <span title="${esc(x.news.reason||"")}">${NEWS_DOT[x.news.status]||""}${x.news.against?"⚠":""}</span>`:""}</td><td><span class="pill ${x.dir>0?"long":"short"}">${x.dir>0?"BUY":"SELL"} · ${esc(x.tag)}</span></td><td class="num">${fmtPx(x.entry)}</td>
     <td class="num">${x.R==null?'<span class="muted">open</span>':`<span style="color:${x.R>0?"var(--green)":"var(--muted)"}">${x.R>0?"+":""}${x.R.toFixed(1)}R</span>`}</td>
     <td><input type="checkbox" data-k="${esc(x.k)}" ${x.taken?"checked":""}></td></tr>`
-    + (x.R!=null ? `<tr class="why"><td colspan="6">${esc(explain(x))}</td></tr>` : "")).join("") || `<tr><td colspan="6" class="muted">No signals saved yet — they appear here as the scanner finds them.</td></tr>`;
+    + (x.R!=null || (x.mood && x.mood!=="ok") ? `<tr class="why"><td colspan="6">${x.mood && x.mood!=="ok" ? `<span class="warn">Skipped by filter: ${esc(x.mood)}.</span> ` : ""}${esc(explain(x))}</td></tr>` : "")).join("") || `<tr><td colspan="6" class="muted">No signals saved yet — they appear here as the scanner finds them.</td></tr>`;
   [...$("jrBody").querySelectorAll("input[type=checkbox]")].forEach(cb=>cb.onchange=()=>{ const J=jrLoad(); if (J[cb.dataset.k]){ J[cb.dataset.k].taken=cb.checked; jrSave(J); renderJournal(); } });
 }
 function jrCsv(){ const L=Object.values(jrLoad()).sort((a,b)=>a.t-b.t);
   const q = v => '"'+String(v).replace(/"/g,'""')+'"';
-  const rows=[["time","market","timeframe","direction","setup","entry","stop","result_R","exit","best_R","analysis","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, (x.tf||"4h").toUpperCase(), x.dir>0?"BUY":"SELL", x.tag, x.entry, x.stop??"", x.R==null?"":x.R.toFixed(3), x.kind||x.why||"", x.mfe==null?"":x.mfe.toFixed(2), q(explain(x)), x.taken?"yes":"no"]));
+  const rows=[["time","market","timeframe","direction","setup","entry","stop","result_R","exit","best_R","analysis","news_status","news_against","mood_filter","taken"]].concat(L.map(x=>[new Date(x.t*1000).toISOString(), x.name, (x.tf||"4h").toUpperCase(), x.dir>0?"BUY":"SELL", x.tag, x.entry, x.stop??"", x.R==null?"":x.R.toFixed(3), x.kind||x.why||"", x.mfe==null?"":x.mfe.toFixed(2), q(explain(x)), x.news?x.news.status:"", x.news?(x.news.against?"yes":"no"):"", q(x.mood||""), x.taken?"yes":"no"]));
   const blob=new Blob([rows.map(r=>r.join(",")).join("\n")], {type:"text/csv"}), a=document.createElement("a");
   a.href=URL.createObjectURL(blob); a.download="tpp_journal.csv"; a.click(); }
 function scanRow(x, tf){
       const m=x.m;
       if (x.err) return `<tr><td>${esc(m.name)}</td><td colspan="3" class="muted small">${esc(x.err)}</td></tr>`;
       const s=x.status; let st, stop="";
-      if (s.kind==="signal"){ st=`<span class="pill ${s.dir>0?"buy":"sell"}">${s.dir>0?"BUY":"SELL"} now${s.label && s.label!=="TPP" ? " · "+esc(s.label) : ""}</span>`; stop=fmtPx(s.stop); }
+      if (s.kind==="signal"){ st=`<span class="pill ${s.dir>0?"buy":"sell"}">${s.dir>0?"BUY":"SELL"} now${s.label && s.label!=="TPP" ? " · "+esc(s.label) : ""}</span>${s.against?` <span class="warn small" title="${esc(s.news.reason)}">⚠ against news</span>`:""}`; stop=fmtPx(s.stop); }
+      else if (s.kind==="blocked"){ st=`<span class="pill none" title="${esc(s.whyLong||"")}" style="border:1px solid rgba(251,111,132,.4);color:var(--red)">${s.dir>0?"BUY":"SELL"} skipped · ${esc(s.why||"filter")}</span>`; stop=fmtPx(s.stop); }
       else if (s.kind==="recent"){ st=`<span class="pill ${s.dir>0?"long":"short"}">${s.dir>0?"BUY":"SELL"} · ${s.age} bar${s.age>1?"s":""} ago</span>`; stop=fmtPx(s.stop); }
       else if (s.kind==="intrade"){ st=`<span class="pill ${s.dir>0?"long":"short"}">In ${s.dir>0?"long":"short"}${s.added?" ×2":""}${s.label && s.label!=="TPP" ? " · "+esc(s.label) : ""}</span>`; stop=fmtPx(s.stop); }
       else st = s.dir>0?`<span class="pill up">Setup ↑</span>`: s.dir<0?`<span class="pill dn">Setup ↓</span>`:`<span class="pill none">—</span>`;
       const warn = NOT_RECOMMENDED[m.id] ? ` <span class="warn small" title="${esc(NOT_RECOMMENDED[m.id])}">⚠</span>` : "";
-      const gold = m.gold ? ` <span class="badge gold">G</span>` : "";
+      const gold = (m.gold ? ` <span class="badge gold">G</span>` : "") + (x.news ? ` <span title="${esc(x.news.reason||"news: no issues")}" style="font-size:10px">${NEWS_DOT[x.news.status]||""}</span>` : "");
       const rc = s.kind==="signal" ? "s-sig" : s.kind==="intrade" ? (s.dir>0?"s-long":"s-short") : "";
       return `<tr class="click ${rc}" data-id="${esc(m.id)}" data-tf="${tf}"><td><b>${esc(m.name)}</b>${tf!==cur.tf?` <span class="tfb">${tf.toUpperCase()}</span>`:""}${gold}${warn}</td><td>${st}</td><td class="num">${fmtPx(x.price)}</td><td class="num">${stop}</td></tr>`;
 }
@@ -1088,7 +1186,7 @@ function chipFor(id, on){ const m=MK[id]; const b=document.createElement("button
   b.textContent=m.name+(m.gold?" (Gold system)":m.sys?" ✓":"")+(NOT_RECOMMENDED[id]?" ⚠":"")+(m.extra?" ·":""); b.title=m.extra?"Not in the tested list":(NOT_RECOMMENDED[id]||""); b.onclick=()=>b.classList.toggle("on"); return b; }
 function openSettings(){
   $("sAcct").value=S.acct; $("sRisk").value=S.risk; $("sRecent").value=S.recent;
-  segSet($("sShort"), S.shorts?"on":"off"); segSet($("sTp"), S.tp); segSet($("sDual"), S.dual===false?"off":"on");
+  segSet($("sShort"), S.shorts?"on":"off"); segSet($("sTp"), S.tp); segSet($("sDual"), S.dual===false?"off":"on"); segSet($("sNews"), S.newsBlock===false?"show":"block"); segSet($("sMood"), S.mood===false?"off":"on");
   const box=$("sMarkets"); box.innerHTML="";
   for (const g of GROUPS){ Object.values(MK).filter(m=>m.group===g).forEach(m=>box.appendChild(chipFor(m.id, S.markets.includes(m.id)))); }
   $("setDlg").showModal();
@@ -1105,7 +1203,7 @@ $("setDlg").addEventListener("close", ()=>{
   if ($("setDlg").returnValue!=="save") return;
   S.acct=Math.max(1,+$("sAcct").value||DEF.acct); S.risk=Math.min(10,Math.max(.1,+$("sRisk").value||DEF.risk));
   S.recent=Math.max(0,Math.min(20,+$("sRecent").value|0));
-  S.shorts=segGet($("sShort"))==="on"; S.tp=segGet($("sTp"))||"off"; S.dual=segGet($("sDual"))!=="off";
+  S.shorts=segGet($("sShort"))==="on"; S.tp=segGet($("sTp"))||"off"; S.dual=segGet($("sDual"))!=="off"; S.newsBlock=segGet($("sNews"))!=="show"; S.mood=segGet($("sMood"))!=="off";
   const sel=[...$("sMarkets").children].filter(c=>c.classList.contains("on")).map(c=>c.dataset.id); if (sel.length) S.markets=sel;
   scan={}; saveSettings(); fillSymbols(); drawChart(); openSockets(); runScanner();
 });
