@@ -1,102 +1,136 @@
 {
- "updated": "2026-12-15T12:16:11Z",
- "valid_until": "2026-12-15T17:16:11Z",
- "summary": "Fed hiked to 4.00–4.25% on Dec 9 and signalled two more hikes; US CPI 3.7%. Crypto in extreme fear after the early-December crash. No shock news today.",
+ "updated": "2026-12-16T18:14:27Z",
+ "valid_until": "2026-12-16T23:14:27Z",
+ "summary": "Bitcoin fell below $43K (lowest since Feb 2024) and gold slid about 2% on a strong dollar, rate-hike bets and ETF outflows; no confirmed shock event, with BoE and ECB on Dec 17 and BoJ on Dec 18.",
+ "sources": [
+  "Cointelegraph",
+  "The Block",
+  "TokenPost",
+  "Kitco",
+  "Trading Economics",
+  "KuCoin",
+  "CryptoTicker",
+  "CoinCentral",
+  "Axios",
+  "Al Jazeera",
+  "Gulf News",
+  "Federal Reserve",
+  "BEA",
+  "Admiral Markets",
+  "MarketIntelLabs"
+ ],
  "markets": {
   "Gold": {
    "status": "yellow",
    "bias": "down",
-   "reason": "US PPI 16:30 TR today; Fed hiking is a headwind for gold"
+   "reason": "Strong dollar and Fed hike bets push gold lower; BoE and ECB decisions on Dec 17. Middle East tension is not lifting it so far",
+   "source": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
   },
   "Silver": {
    "status": "yellow",
    "bias": "down",
-   "reason": "US PPI 16:30 TR today; follows gold"
+   "reason": "Falling with gold on strong dollar and Fed hike bets; BoE and ECB decisions on Dec 17",
+   "source": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
   },
   "BTC": {
-   "status": "green",
+   "status": "yellow",
    "bias": "down",
-   "reason": "Extreme fear (5) after the early-December crash; no new shock news"
+   "reason": "Below $43K, lowest since Feb 2024, on ETF outflows and rate-hike worries; no hack or exchange failure behind it",
+   "source": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
   },
   "ETH": {
-   "status": "green",
+   "status": "yellow",
    "bias": "down",
-   "reason": "Moves with BTC; no ETH-specific news"
+   "reason": "Falling with BTC; Binance hacker wallets keep selling stolen ETH",
+   "source": "https://coincentral.com/where-is-the-stolen-binance-money-frozen-funds-seized-assets-and-unsold-ether/"
   },
   "SOL": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; no new SOL-specific shock found",
+   "source": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
   },
   "BNB": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; Aave proposal would halt new WBNB borrowing (not yet approved)",
+   "source": "https://www.tokenpost.com/news/technology/76484"
   },
   "DOGE": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; no new DOGE-specific shock found",
+   "source": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
   },
   "AVAX": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; Aave proposal would halt new WAVAX borrowing (not yet approved)",
+   "source": "https://www.tokenpost.com/news/technology/76484"
   },
   "NEAR": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; no new NEAR-specific shock found",
+   "source": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
   },
   "LINK": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; NYSE data deal is positive, Aave proposal to halt new LINK borrowing is negative",
+   "source": "https://theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390"
   },
   "TRX": {
-   "status": "green",
-   "bias": "neutral",
-   "reason": ""
+   "status": "yellow",
+   "bias": "down",
+   "reason": "Broad crypto sell-off; no new TRX-specific shock found",
+   "source": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
   }
  },
  "events": [
   {
-   "time": "2026-12-15T13:30:00Z",
-   "name": "US PPI (Nov)",
-   "impact": "medium",
+   "time": "2026-12-17T12:00:00Z",
+   "name": "Bank of England rate decision",
+   "impact": "high",
    "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
-  {
-   "time": "2026-12-16T13:30:00Z",
-   "name": "US retail sales (Nov)",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
+    "ALL"
    ]
   },
   {
    "time": "2026-12-17T13:15:00Z",
    "name": "ECB rate decision",
+   "impact": "high",
+   "markets": [
+    "ALL"
+   ]
+  },
+  {
+   "time": "2026-12-17T13:30:00Z",
+   "name": "US jobless claims, housing starts",
    "impact": "medium",
    "markets": [
     "Gold",
-    "Silver"
+    "Silver",
+    "CRYPTO"
+   ]
+  },
+  {
+   "time": "2026-12-17T13:45:00Z",
+   "name": "ECB press conference (Lagarde)",
+   "impact": "medium",
+   "markets": [
+    "Gold",
+    "Silver",
+    "CRYPTO"
    ]
   },
   {
    "time": "2026-12-18T03:00:00Z",
-   "name": "Bank of Japan decision",
+   "name": "Bank of Japan rate decision (approx. time)",
    "impact": "high",
    "markets": [
     "ALL"
    ]
   }
- ],
- "source": "TPP news report (Claude)"
+ ]
 }
