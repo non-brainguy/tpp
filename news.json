@@ -1,101 +1,90 @@
 {
- "updated": "2026-12-17T14:11:59Z",
- "valid_until": "2026-12-17T19:11:59Z",
- "summary": "No confirmed new shock against allowed directions: the ECB hiked 25 bps as expected with little reaction, the dollar eased and metals and crypto are rebounding, while ETF outflows, high yields and Gulf tanker incidents keep risk elevated ahead of the BoJ on Dec 18.",
+ "updated": "2026-12-17T16:17:19Z",
+ "valid_until": "2026-12-17T21:17:19Z",
+ "summary": "No confirmed shock against allowed directions: metals and crypto are rebounding on a softer dollar, but an Ethereum Foundation researcher's claim of an unpublished severe elliptic-curve attack adds unverified crypto-wide risk ahead of the BoJ decision on Dec 18.",
  "sources": [
-  "Euronews",
-  "FXStreet",
-  "CoinDesk",
+  "The Block",
+  "Forbes",
+  "Bitcoin.com News",
+  "Crypto Daily",
   "crypto.news",
-  "DailyCoin",
-  "FX Empire",
-  "The Company Chronicle",
-  "Reuters (via Yahoo News)",
-  "The National",
-  "Solana.com",
-  "TokenPost",
+  "Reuters (via MarketScreener)",
   "Newsquawk",
+  "Kitco (headlines)",
+  "Investing.com",
+  "The Company Chronicle",
+  "Finance Calendar",
   "Previous news.json (some event times)"
  ],
  "markets": {
   "Gold": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Rebounding with a softer dollar (DXY about 106.2, off a 21-month high) after an expected ECB hike; markets still price a likely Fed hike in January, and unverified Hormuz tanker mine reports could cause sharp moves; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://www.fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+   "reason": "Recovered toward $3,700 on a softer dollar (DXY about 106.1) and a surprise BoE hold, then pulled back after US data; markets price about an 83% chance of a January Fed hike, and Gulf tanker incidents could cause sharp moves; BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.marketscreener.com/news/dollar-retreats-pound-seesaws-after-boe-meeting-ce7850ddd881f325"
   },
   "Silver": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Up about 2% near $43 earlier today as the dollar eased, but high US yields and weak industrial demand weigh; no silver-specific shock found; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-fed-risks-as-dollar-eases-1653112"
+   "reason": "Up about 2% near $43.25 this morning on the softer dollar, but Fed hike expectations weigh; no silver-specific shock found; BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.marketscreener.com/news/gold-gains-as-dollar-softens-fed-rate-concerns-linger-ce7850dcd181fe2c"
   },
   "BTC": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Back above $45,000 (about +4% in 24h) as the dollar eased and tech rallied, but spot ETFs lost about $282M on Dec 16 and miner CleanSpark disclosed selling 7,442 BTC; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+   "reason": "Rebounded to about $45,500, but an Ethereum Foundation researcher says an unpublished 'much more devastating' elliptic-curve attack was found (details and affected curves undisclosed, not independently verified); spot ETFs lost about $282M on Dec 16; BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Rebounded to about $1,445 with the market, but the Binance hacker has been selling ETH (26,487 ETH in 24h reported Dec 15) and still holds about 158,900 ETH; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/"
+   "reason": "Up about 6% near $1,440 despite the Ethereum Foundation researcher's claim of an unpublished severe elliptic-curve attack (not independently verified, base layer not reported compromised); Tornado Cash users were urged to exit within days; BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Up about 4% with the market; no network outage found, only smaller Solana DeFi exploits (Hylo, Lavarage); BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://solana.com/news/solana-changelog-december-17-2026"
+   "reason": "No network outage found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No new BNB-specific shock found; a testnet-only hardfork is set for Dec 21; sentiment is still fragile after the October Binance hack; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://tokenpost.com/news/technology/77322"
+   "reason": "No BNB-specific shock or withdrawal halt found; Binance is reportedly taking precautions ('bunker mode') over the unpublished elliptic-curve attack claim, which is not independently verified; BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Up about 6% in 24h with the broad rebound; no DOGE-specific shock found; BoJ decision Dec 18 around 03:00 UTC",
+   "reason": "Up with the broad rebound; no DOGE-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
    "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Up about 6% in 24h with the broad rebound; no AVAX-specific shock found; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
+   "reason": "Up about 5% with the broad rebound; no AVAX-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No new NEAR-specific shock found; a recent report showed NEAR ETF outflows; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://www.tokenpost.com/news/investing/75101"
+   "reason": "No NEAR-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Up about 8% in 24h with the broad rebound; no LINK-specific shock found; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
+   "reason": "Up about 7% after Curve integrated Chainlink into its Block Oracle; no LINK-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Little changed near $0.27; no TRX-specific shock or USDT depeg found; BoJ decision Dec 18 around 03:00 UTC",
-   "source": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+   "reason": "No TRX-specific shock or USDT depeg found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified); BoJ decision Dec 18 around 03:00 UTC",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   }
  },
  "events": [
-  {
-   "time": "2026-12-17T15:00:00Z",
-   "name": "US pending home sales (Nov)",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
   {
    "time": "2026-12-17T23:30:00Z",
    "name": "Japan CPI (Nov)",
