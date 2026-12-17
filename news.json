@@ -1,85 +1,85 @@
 {
- "updated": "2026-12-16T22:16:58Z",
- "valid_until": "2026-12-17T03:16:58Z",
- "summary": "No new confirmed shock: gold settled about 1.3% lower and BTC is under pressure near $43K on a dollar at a 52-week high and Fed hike bets; Iran's Hormuz tanker claim is unverified, and BoE and ECB decide on Dec 17, BoJ on Dec 18.",
+ "updated": "2026-12-17T00:17:29Z",
+ "valid_until": "2026-12-17T05:17:29Z",
+ "summary": "No new confirmed shock against allowed directions: a 21-month-high dollar and Fed hike bets weigh on metals and crypto, Gulf shipping tensions are elevated, and BoE and ECB decide on Dec 17, BoJ on Dec 18.",
  "sources": [
-  "CoinDesk",
-  "The Block",
-  "Reuters (via MarineLink)",
-  "USAGOLD",
-  "Finexus",
-  "BBN Times",
-  "Bit2Me News",
-  "Kraken Status",
   "Newsquawk",
-  "Thrive in Markets"
+  "Kitco",
+  "The Block",
+  "ETHNews",
+  "BusinessToday",
+  "Kraken Status",
+  "Gulf News",
+  "Aktualita (ForexFactory/BLS/ECB schedule)",
+  "Xoomar calendar",
+  "Markets Unpacked"
  ],
  "markets": {
   "Gold": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Settled about 1.3% lower on a 52-week-high dollar and Fed hike bets; unverified Hormuz tanker claims could cause sharp moves; BoE and ECB decide on Dec 17",
-   "source": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"
+   "reason": "Spot fell about 1.2% on Dec 16 on a 21-month-high dollar and Fed hike bets; Gulf shipping attacks could cause sharp moves either way; BoE and ECB decide on Dec 17",
+   "source": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026"
   },
   "Silver": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Fell with gold on strong dollar and Fed hike bets; BoE and ECB decide on Dec 17",
-   "source": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"
+   "reason": "Fell with gold on the strong dollar and Fed hike bets; BoE and ECB decide on Dec 17",
+   "source": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $43K after a low around $42.5K, on dollar strength and about $778M of ETF outflows in four sessions; no hack or exchange failure behind it; BoE and ECB decide on Dec 17",
-   "source": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+   "reason": "Near $42.7K at last check on ETF outflows and Fed hike bets; an AI-assisted paper on elliptic-curve attacks is rated impractical against Bitcoin by experts; BoE and ECB decide on Dec 17",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
   },
   "ETH": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Falling with BTC; no new ETH-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Falling with BTC, down about 2% on Dec 16; no ETH-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026"
   },
   "SOL": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Falling with the broad crypto market; no Solana network outage found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Down about 14.5% in seven days with the broad market; no Solana outage found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "BNB": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness with BTC; no new BNB-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+   "reason": "Broad crypto weakness; no BNB-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness with BTC; no new DOGE-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+   "reason": "Down about 13% in seven days with the broad market; no DOGE-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness, though AVAX held up better than most; no AVAX-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Broad crypto weakness; no AVAX-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Among the weakest large coins today (about -6%) on spot selling; no NEAR-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Broad crypto weakness; no NEAR-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "LINK": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Falling with the broad crypto market; no LINK-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Broad crypto weakness; no LINK-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   },
   "TRX": {
    "status": "yellow",
-   "bias": "down",
-   "reason": "Broad crypto weakness with BTC; no new TRX-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+   "bias": "neutral",
+   "reason": "Holding up better than peers (about +3% in seven days) in a weak market; no TRX-specific shock found; BoE and ECB decide on Dec 17",
+   "source": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
   }
  },
  "events": [
@@ -93,7 +93,7 @@
   },
   {
    "time": "2026-12-17T13:15:00Z",
-   "name": "ECB rate decision",
+   "name": "ECB rate decision and projections",
    "impact": "high",
    "markets": [
     "ALL"
@@ -101,7 +101,7 @@
   },
   {
    "time": "2026-12-17T13:30:00Z",
-   "name": "US jobless claims, building permits",
+   "name": "US jobless claims, housing starts, import prices",
    "impact": "medium",
    "markets": [
     "Gold",
@@ -111,7 +111,7 @@
   },
   {
    "time": "2026-12-17T13:45:00Z",
-   "name": "ECB press conference (Lagarde)",
+   "name": "ECB press conference",
    "impact": "medium",
    "markets": [
     "Gold",
