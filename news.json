@@ -1,88 +1,86 @@
 {
- "updated": "2026-12-17T04:17:08Z",
- "valid_until": "2026-12-17T09:17:08Z",
- "summary": "No new confirmed shock against allowed directions: gold and silver are bouncing from two-week lows, crypto stays weak on ETF outflows and a strong dollar, Gulf shipping attacks continue, and BoE and ECB decide on Dec 17, BoJ on Dec 18.",
+ "updated": "2026-12-17T06:16:52Z",
+ "valid_until": "2026-12-17T11:16:52Z",
+ "summary": "No confirmed shock against allowed directions: gold, silver and Bitcoin are rebounding from recent lows but a strong dollar, Fed hike bets and ETF outflows still weigh, with BoE and ECB decisions on Dec 17 and BoJ on Dec 18.",
  "sources": [
   "Reuters (via Business Recorder)",
-  "Newsquawk",
-  "Goodreturns",
-  "The Block",
-  "crypto.news",
-  "Decrypt (search listing, earlier run)",
-  "Bit2Me (earlier run)",
-  "Bloomingbit",
+  "CNBC TV18 (TradingView)",
+  "CoinDesk",
   "KuCoin News",
-  "CoinMarketCap",
-  "CryptoNews.net",
-  "TD Economics calendar",
-  "Markets Unpacked"
+  "CoinCodex",
+  "IUX24",
+  "Goodreturns",
+  "The Crypto Basic",
+  "Babypips",
+  "Markets Unpacked",
+  "Previous news.json (minor calendar items)"
  ],
  "markets": {
   "Gold": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Rebounded to about $3,678 but still near two-week lows on a 21-month-high dollar and January rate-hike bets; Gulf tanker attacks could cause sharp moves either way; BoE and ECB decide on Dec 17",
-   "source": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+   "reason": "Rebounded to about $3,678 from a two-week low, but a near 21-month-high dollar and about 80% odds of a January Fed hike weigh; Gulf tanker attacks could cause sharp moves either way; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://www.iux24.com/news/gold-rebounds-from-a-two-week-low-as-bargain-hunting-buyers-return-20261217/"
   },
   "Silver": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Rebounded to about $42.7 after falling about 3% on Dec 16 on the strong dollar and higher yields; no silver-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+   "reason": "Rebounded to about $42.7 with gold; strong dollar and higher yields still weigh; no silver-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://www.iux24.com/news/gold-rebounds-from-a-two-week-low-as-bargain-hunting-buyers-return-20261217/"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $44K after a $42.5K low on Dec 16; about $778M of ETF outflows in four sessions and a strong dollar weigh; BoE and ECB decide on Dec 17",
-   "source": "https://en.bloomingbit.io/feed/news/126773"
+   "reason": "Recovered to about $45,100 after dipping below $43,000, but about $778M left spot ETFs over four sessions (Dec 10-15) and rate worries persist; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://tradingview.com/news/cnbctv:be5641997094b:0"
   },
   "ETH": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak near $1,360; the hacker behind the October Binance breach was reported on Dec 15 selling ETH and still holds about 158,900, an overhang rather than a new shock; BoE and ECB decide on Dec 17",
-   "source": "https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/"
+   "reason": "Near $1,400; fell behind USDT by market cap; Binance hacker's remaining ETH is a known overhang, not a new shock; ETFs saw a small $14M inflow on Dec 15; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
   },
   "SOL": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $54, down about 2% with the broad market; no Solana outage found; BoE and ECB decide on Dec 17",
-   "source": "https://en.bloomingbit.io/feed/news/126773"
+   "reason": "Weak with the broad market; no Solana network outage found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
   },
   "BNB": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Bearish trend with the broad market; no new BNB-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://cryptonews.net/news/analytics/33906973/"
+   "reason": "Flat near $434 in a weak market; no new BNB-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://coincodex.com/article/97102/daily-market-update-for-december-17-2026"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak with the broad market; no DOGE-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+   "reason": "Up about 1.6% in 24h but the broad market stays weak; no DOGE-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://coincodex.com/article/97102/daily-market-update-for-december-17-2026"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak with the broad market; no Avalanche network problem found; BoE and ECB decide on Dec 17",
-   "source": "https://coinmarketcap.com/cmc-ai/avalanche/latest-updates/"
+   "reason": "Broad crypto weakness; no Avalanche-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak after about a 6% drop on Dec 16; no new NEAR-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Broad crypto weakness; no NEAR-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "LINK": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak with the broad market; no LINK-specific shock found; BoE and ECB decide on Dec 17",
-   "source": "https://news.bit2me.com/resumen-mercado-2026-12-16/"
+   "reason": "Broad crypto weakness; no LINK-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Roughly flat on Dec 16 in a weak market; no TRX-specific shock or USDT depeg found; BoE and ECB decide on Dec 17",
-   "source": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+   "reason": "No TRX-specific shock or USDT depeg found; broad market weak; BoE and ECB decide today (Dec 17), hikes expected",
+   "source": "https://coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
   }
  },
  "events": [
