@@ -1,103 +1,92 @@
 {
- "updated": "2026-12-17T08:16:52Z",
- "valid_until": "2026-12-17T13:16:52Z",
- "summary": "No confirmed shock against allowed directions: metals and Bitcoin are holding a rebound, but a strong dollar, Fed hike bets and a fifth day of Bitcoin ETF outflows weigh, with BoE and ECB decisions today and BoJ on Dec 18.",
+ "updated": "2026-12-17T10:11:59Z",
+ "valid_until": "2026-12-17T15:11:59Z",
+ "summary": "No confirmed new shock against allowed directions: metals and Bitcoin are holding a rebound, but a strong dollar, Fed hike bets and five days of Bitcoin ETF outflows weigh, with BoE and ECB decisions within hours and BoJ on Dec 18.",
  "sources": [
-  "The Block",
-  "CoinDesk",
+  "Saxo",
+  "FinScans",
+  "NordFX",
   "The National",
-  "Gulf News",
-  "FX Leaders",
-  "Goodreturns",
-  "CoinTurk (Farside data)",
-  "CryptoTimes",
+  "TechBullion (CoinGecko, Farside data)",
   "KuCoin News",
-  "CoinGabbar",
-  "TraderFactor",
-  "TD Economics",
+  "crypto.news",
+  "LiveBitcoinNews",
+  "The Crypto Basic",
+  "ChangeNOW",
   "Newsquawk",
-  "CryptoCoin.News",
-  "Previous news.json (BoJ approx. time)"
+  "Kaohoon International",
+  "Thrive in Markets",
+  "Previous news.json (BoJ and some event times)"
  ],
  "markets": {
   "Gold": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $3,676 after rebounding from a two-week low; dollar near a 21-month high and about 80% odds of a January Fed hike weigh, while Gulf tanker attacks could cause sharp moves either way; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
+   "reason": "Around $3,680, rebounding from a two-week low; dollar near a 21-month high and about 80% odds of a January Fed hike weigh, while spreading Gulf tanker attacks could cause sharp moves either way; BoE and ECB decide today (Dec 17)",
+   "source": "https://home.saxo/en-ch/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
   },
   "Silver": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Rebounded to about $42.7 with gold; strong dollar and higher yields still weigh; no silver-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+   "reason": "Up over 2% to about $43.20 in European trade, but strong dollar and high yields still weigh; no silver-specific shock found; BoE and ECB decide today (Dec 17)",
+   "source": "https://finscans.com/news/2026/12/17/silver-rallies-to-4320-as-dollar-hovers-near-21-month-high"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $45,000 after a $42,507 low; spot ETFs lost $281.6M on Dec 16, a fifth straight day of outflows; Strategy-linked wallets moved 26,967 BTC but no sale is confirmed; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://en.coin-turk.com/bitcoin-rebounds-6-7yuzde-to-45363-as-etf-outflows-reach-1-06-billion-in-five-days/"
+   "reason": "Near $44,900; spot ETFs lost about $1.06B over five straight sessions; Strategy-linked wallets moved 26,967 BTC but no sale is confirmed; BoE and ECB decide today (Dec 17)",
+   "source": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
   },
   "ETH": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Roughly $1,350-1,395, down about 9% on the week; weak demand; no new ETH-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://en.coin-turk.com/bitcoin-rebounds-6-7yuzde-to-45363-as-etf-outflows-reach-1-06-billion-in-five-days/"
+   "reason": "Near $1,404, up about 3% on the day but down 23% in 30 days; large staking exit queue; no new ETH-specific shock found; BoE and ECB decide today (Dec 17)",
+   "source": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
   },
   "SOL": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak with the broad market; no Solana network outage found; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887"
+   "reason": "Weak with the broad market; no Solana network outage found; BoE and ECB decide today (Dec 17)",
+   "source": "https://crypto.news/solana-quantum-resistant-finality-march-2027"
   },
   "BNB": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; no BNB-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "reason": "Broad crypto weakness; the October Binance hack is in legal recovery and withdrawals have been restored since Nov 26; no new BNB-specific shock found; BoE and ECB decide today (Dec 17)",
+   "source": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; no DOGE-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "reason": "Broad crypto weakness with extreme fear; no DOGE-specific shock found; BoE and ECB decide today (Dec 17)",
    "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; no AVAX-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "reason": "Broad crypto weakness with extreme fear; no AVAX-specific shock found; BoE and ECB decide today (Dec 17)",
    "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; no NEAR-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "reason": "Broad crypto weakness with extreme fear; no NEAR-specific shock found; BoE and ECB decide today (Dec 17)",
    "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "LINK": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; no LINK-specific shock found; BoE and ECB decide today (Dec 17), hikes expected",
+   "reason": "Broad crypto weakness with extreme fear; no LINK-specific shock found; BoE and ECB decide today (Dec 17)",
    "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Near $0.28 on Dec 16 with network use growing; no TRX-specific shock or USDT depeg found; BoE and ECB decide today (Dec 17), hikes expected",
-   "source": "https://en.coin-turk.com/tron-network-adds-30yuzde-more-new-accounts-as-trx-price-falls-to-0-28"
+   "reason": "No TRX-specific shock or USDT depeg found; broad crypto market is weak; BoE and ECB decide today (Dec 17)",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
   }
  },
  "events": [
-  {
-   "time": "2026-12-17T10:00:00Z",
-   "name": "Eurozone CPI",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
   {
    "time": "2026-12-17T12:00:00Z",
    "name": "Bank of England rate decision",
@@ -116,7 +105,7 @@
   },
   {
    "time": "2026-12-17T13:30:00Z",
-   "name": "US jobless claims, housing starts, building permits",
+   "name": "US jobless claims, Philly Fed, housing starts, building permits",
    "impact": "medium",
    "markets": [
     "Gold",
@@ -165,6 +154,16 @@
   {
    "time": "2026-12-18T07:00:00Z",
    "name": "UK retail sales (Nov)",
+   "impact": "medium",
+   "markets": [
+    "Gold",
+    "Silver",
+    "CRYPTO"
+   ]
+  },
+  {
+   "time": "2026-12-18T15:00:00Z",
+   "name": "US Michigan consumer sentiment final (Dec)",
    "impact": "medium",
    "markets": [
     "Gold",
