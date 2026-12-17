@@ -244,7 +244,7 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
     <label>Account size (USD)</label><input type="number" id="sAcct" min="1" step="1">
     <label>Risk per trade (%)</label><input type="number" id="sRisk" min="0.1" max="10" step="0.05">
     <div class="note">0.15% recommended with both systems on (0.25% with one). Tested on 9 coins 2021–2026: up to 43 trades were open at the same time with both systems; at 1% per trade that would have meant drawdowns far beyond the account.</div>
-    <label>Sells (only BTC and ETH — every other market is buys only, because sells lost money there in testing)</label>
+    <label>Sells (only BTC and ETH on 4H — every other market, and the 1H system, is buys only, because sells had no edge there in testing)</label>
     <div class="seg" id="sShort"><button type="button" data-v="on">Allowed</button><button type="button" data-v="off">Longs only</button></div>
     <label>Mood filters (Fear &amp; Greed + shock days)</label>
     <div class="seg" id="sMood"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
@@ -336,7 +336,10 @@ if (!MK[S.sel]) S.sel = S.markets[0] || "BTCUSDT";
 const RULES_1H = {fast:80, slow:200, trend:800, ch:80, chx:40};
 const is1hSys = (m, tf) => tf==="1h" && m.group==="Crypto";
 function rulesFor(m, tf){ return is1hSys(m, tf) ? Object.assign({}, RULES, RULES_1H) : Object.assign({}, RULES, {ch:20, chx:10}); }
-function paramsFor(m, tf){ const P = paramsFor0(m); P.rules = rulesFor(m, tf||"4h"); return P; }
+function paramsFor(m, tf){ const P = paramsFor0(m); P.rules = rulesFor(m, tf||"4h");
+  // 1H sells: no edge in testing (Jul 2022–Dec 2026: BTC PF 1.00, ETH PF 1.02), so the 1H system is buys only.
+  if (is1hSys(m, tf)) P.shorts = false;
+  return P; }
 function paramsFor0(m){
   // Gold & silver: buys only (gold SELLs lost money over 2021–2026). Stocks: buys only. Crypto: user setting.
   if (m.gold) return {sl:2.5, trail:5, adxMin:10, tp:"swing", shorts:false, cost:m.cost};
