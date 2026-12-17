@@ -1,100 +1,93 @@
 {
- "updated": "2026-12-17T10:11:59Z",
- "valid_until": "2026-12-17T15:11:59Z",
- "summary": "No confirmed new shock against allowed directions: metals and Bitcoin are holding a rebound, but a strong dollar, Fed hike bets and five days of Bitcoin ETF outflows weigh, with BoE and ECB decisions within hours and BoJ on Dec 18.",
+ "updated": "2026-12-17T12:11:52Z",
+ "valid_until": "2026-12-17T17:11:52Z",
+ "summary": "No confirmed new shock against allowed directions: the Bank of England held at 4% against hike expectations, metals and crypto are rebounding, but a strong dollar, high yields and Bitcoin ETF outflows weigh, with the ECB at 13:15 UTC today and BoJ on Dec 18.",
  "sources": [
-  "Saxo",
+  "Reuters (via Investing.com)",
+  "MoneyWeek",
   "FinScans",
-  "NordFX",
-  "The National",
-  "TechBullion (CoinGecko, Farside data)",
-  "KuCoin News",
+  "FXStreet",
   "crypto.news",
-  "LiveBitcoinNews",
-  "The Crypto Basic",
-  "ChangeNOW",
+  "Koin Bulteni",
+  "TokenPost",
+  "FinanceFeeds",
+  "Yahoo Finance",
+  "Gulf News",
+  "Khaleej Times",
+  "The Business Standard",
   "Newsquawk",
-  "Kaohoon International",
   "Thrive in Markets",
-  "Previous news.json (BoJ and some event times)"
+  "Previous news.json (some event times)"
  ],
  "markets": {
   "Gold": {
    "status": "yellow",
-   "bias": "down",
-   "reason": "Around $3,680, rebounding from a two-week low; dollar near a 21-month high and about 80% odds of a January Fed hike weigh, while spreading Gulf tanker attacks could cause sharp moves either way; BoE and ECB decide today (Dec 17)",
-   "source": "https://home.saxo/en-ch/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
+   "bias": "neutral",
+   "reason": "Rebounding to about $3,680 as the dollar eases slightly, but the dollar index is still near a 21-month high and the US 10-year yield is above 4.9%; Gulf tanker attacks could cause sharp moves either way; ECB today, BoJ Dec 18",
+   "source": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134"
   },
   "Silver": {
    "status": "yellow",
-   "bias": "down",
-   "reason": "Up over 2% to about $43.20 in European trade, but strong dollar and high yields still weigh; no silver-specific shock found; BoE and ECB decide today (Dec 17)",
+   "bias": "neutral",
+   "reason": "Rebounding to about $43 with gold; strong dollar and high yields remain a headwind; no silver-specific shock found; ECB today, BoJ Dec 18",
    "source": "https://finscans.com/news/2026/12/17/silver-rallies-to-4320-as-dollar-hovers-near-21-month-high"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $44,900; spot ETFs lost about $1.06B over five straight sessions; Strategy-linked wallets moved 26,967 BTC but no sale is confirmed; BoE and ECB decide today (Dec 17)",
-   "source": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+   "reason": "Back near $45,000, but spot ETFs lost $282M on Wednesday, a fifth straight day of outflows (about $1.06B in total); ECB today, BoJ Dec 18",
+   "source": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
   },
   "ETH": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Near $1,404, up about 3% on the day but down 23% in 30 days; large staking exit queue; no new ETH-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+   "reason": "Around $1,400 after a rebound; spot ETFs lost $12M on Wednesday; no new ETH-specific shock found; ECB today, BoJ Dec 18",
+   "source": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
   },
   "SOL": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Weak with the broad market; no Solana network outage found; BoE and ECB decide today (Dec 17)",
-   "source": "https://crypto.news/solana-quantum-resistant-finality-march-2027"
+   "reason": "Small rebound with the market, but ETF outflows and extreme fear weigh; no network outage found; ECB today, BoJ Dec 18",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "BNB": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness; the October Binance hack is in legal recovery and withdrawals have been restored since Nov 26; no new BNB-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/"
+   "reason": "Small rebound to about $434 in a weak market; no new BNB-specific shock found since the October Binance hack; ECB today, BoJ Dec 18",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness with extreme fear; no DOGE-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "reason": "Small rebound in a weak market with extreme fear; no DOGE-specific shock found; ECB today, BoJ Dec 18",
+   "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-17-2026-295310.html"
   },
   "AVAX": {
    "status": "yellow",
-   "bias": "down",
-   "reason": "Broad crypto weakness with extreme fear; no AVAX-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "bias": "neutral",
+   "reason": "Up about 5% on the day with the altcoin rebound, broad market still weak; no AVAX-specific shock found; ECB today, BoJ Dec 18",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Broad crypto weakness with extreme fear; no NEAR-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "reason": "Weak market with extreme fear; a recent report showed NEAR ETF outflows; no NEAR-specific shock found; ECB today, BoJ Dec 18",
+   "source": "https://www.tokenpost.com/news/investing/75101"
   },
   "LINK": {
    "status": "yellow",
-   "bias": "down",
-   "reason": "Broad crypto weakness with extreme fear; no LINK-specific shock found; BoE and ECB decide today (Dec 17)",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "bias": "neutral",
+   "reason": "Up about 7% after Curve Finance added Chainlink to its Block Oracle, but the broad market is still weak; ECB today, BoJ Dec 18",
+   "source": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock or USDT depeg found; broad crypto market is weak; BoE and ECB decide today (Dec 17)",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+   "reason": "Little changed near $0.28; no TRX-specific shock or USDT depeg found; ECB today, BoJ Dec 18",
+   "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-17-2026-295310.html"
   }
  },
  "events": [
-  {
-   "time": "2026-12-17T12:00:00Z",
-   "name": "Bank of England rate decision",
-   "impact": "high",
-   "markets": [
-    "ALL"
-   ]
-  },
   {
    "time": "2026-12-17T13:15:00Z",
    "name": "ECB rate decision and projections",
