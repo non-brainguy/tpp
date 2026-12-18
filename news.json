@@ -1,94 +1,85 @@
 {
- "updated": "2026-12-18T04:11:41Z",
- "valid_until": "2026-12-18T09:11:41Z",
- "summary": "BoJ hiked to 1.5% as expected with no shock; metals ease on a hawkish Fed and strong dollar, while crypto stays on caution amid ETF outflows and an unverified elliptic-curve attack claim.",
+ "updated": "2026-12-18T06:11:43Z",
+ "valid_until": "2026-12-18T11:11:43Z",
+ "summary": "No new shocks since the BoJ hike; metals hold near $3,700 gold / $43 silver under hawkish-Fed pressure, while crypto stays cautious in extreme fear with an unverified elliptic-curve attack claim hanging over the sector.",
  "sources": [
-  "Reuters via Yahoo Finance",
-  "Bloomberg (headline)",
-  "FXStreet",
-  "The Block",
+  "Guardian Gold (Kitco data)",
+  "KuCoin daily report",
+  "TokenPost",
   "Eurasia Business News",
-  "Binance announcements (search)"
+  "The Block",
+  "Cointelegraph",
+  "Binance delisting news (search)"
  ],
  "markets": {
   "Gold": {
    "status": "green",
    "bias": "down",
-   "reason": "BoJ hiked to 1.5% in line with expectations; gold slipped ~1% toward $3,700 on hawkish Fed bets and a strong dollar; no shock",
-   "source": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-slides-below-4300-amid-hawkish-fed-outlook-boosts-202612180352"
+   "reason": "Near $3,696; hawkish Fed (Jan hike bets) and ~4.97% 10Y yield weigh; Hormuz tanker attacks offer some support; no shock",
+   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
   },
   "Silver": {
    "status": "green",
-   "bias": "down",
-   "reason": "Slid below $43 after a ~3% gain Thursday; strong dollar and hawkish Fed weigh; no silver-specific shock",
-   "source": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-slides-below-4300-amid-hawkish-fed-outlook-boosts-202612180352"
+   "bias": "neutral",
+   "reason": "Around $43.4 after Thursday's short-covering bounce; strong dollar/hawkish Fed vs. industrial demand; no silver-specific shock",
+   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
   },
   "BTC": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Around $44,500 after the short-covering rebound; spot ETF outflows 5 days running (~$1.06B since Dec 10); BoJ hike priced in. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "Around $44,000-44,500 after rebound; below 20-day average, Fear & Greed 8; spot ETF outflows recent days. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Near $1,430 after leading the rebound; EF says BN254 should be treated as insecure and hints at a bigger unpublished attack; no funds stolen, unverified",
+   "reason": "Near $1,360-1,430; EF says BN254 should be treated as insecure and hints at bigger unpublished attack; no funds stolen. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
    "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Around $56 in the broad rebound; no network outage found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "Around $55; Solana pulled post-quantum deployment target forward to Feb 2027; no outage found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific shock; Binance 'bunker mode' wallet moves are precautionary. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No BNB-specific shock found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
+   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
+   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No AVAX-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "Avalanche introduced Quill quantum-resistant signatures (constructive); no shock. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No NEAR-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
+   "reason": "No NEAR-specific shock or delisting found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No LINK-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "Ondo Perps adopted Chainlink Data Streams (constructive); no shock. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock or USDT depeg found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
+   "reason": "No TRX-specific shock or USDT depeg found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   }
  },
  "events": [
-  {
-   "time": "2026-12-18T07:00:00Z",
-   "name": "UK retail sales (Nov)",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
   {
    "time": "2026-12-18T13:30:00Z",
    "name": "Canada retail sales (Oct) / US current account (Q3)",
