@@ -1,102 +1,84 @@
 {
- "updated": "2026-12-18T20:12:24Z",
- "valid_until": "2026-12-19T01:12:24Z",
- "summary": "No new verified shock since the last report: Bitcoin trades in the mid-$40Ks amid ~$1.15B ETF outflows and record bearish positioning, gold (~$3,650) and silver head for a second weekly loss on a strong dollar and Fed hike bets; crypto stays on caution over the unpublished elliptic-curve attack claim, and no major data is due before Tuesday.",
+ "updated": "2026-12-18T22:11:25Z",
+ "valid_until": "2026-12-19T03:11:25Z",
+ "summary": "No new verified shock in the last two hours: Bitcoin recovered to ~$45K after the expected BoJ hike to 1.5% with ETF outflows at $1.15B over six sessions, gold (~$3,600-3,650) and silver head for a second weekly loss on hawkish Fed bets, crypto stays on caution over the unpublished elliptic-curve attack claim, and no major data is due before Tuesday.",
  "sources": [
+  "CryptoBreaking",
   "FXStreet",
-  "Particle News",
+  "FXEmpire",
+  "Unchained",
   "crypto.news",
-  "CryptoSlate",
-  "The Block",
-  "Blockhead",
-  "Yahoo Finance",
-  "Thrive in Markets calendar"
+  "FinancialJuice calendar",
+  "Newsquawk",
+  "CoinStats (Binance delistings)"
  ],
  "markets": {
   "Gold": {
    "status": "green",
    "bias": "down",
-   "reason": "Near $3,653, down ~1.4% and heading for a second weekly loss on a hawkish Fed (Jan hike ~85% priced) and DXY near 21-month highs; no adverse shock.",
+   "reason": "Near $3,600-3,650, heading for a second weekly loss on hawkish Fed (rate-hike bets) and strong dollar; no adverse shock.",
    "source": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107"
   },
   "Silver": {
    "status": "green",
    "bias": "down",
-   "reason": "Down ~1.4% on the day, tracking gold lower on hawkish Fed outlook; no silver-specific shock.",
-   "source": "https://centrinocapital.com/insights/market-news-2026-12-18"
+   "reason": "Tracking gold lower on hawkish Fed and global rate hikes (ECB, BoJ); no silver-specific shock.",
+   "source": "https://fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Mid-$40Ks after ~$1.15B spot ETF outflows in six sessions, record IBIT short interest and put-skew above FTX-era levels; no new verified shock. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://particle.news/story/bitcoin-trades-in-mid40000s-as-quantum-fears-and-etf-withdrawals-shake-markets"
+   "reason": "Rebounded to ~$45K after the expected BoJ hike, but six-day ETF outflows of $1.15B and record bearish positioning persist; no new verified shock. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://www.cryptobreaking.com/bitcoin-surges-back-above-45k/"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Holding up better than BTC (ETF inflows, No. 2 by market cap), offset by EF curve-security warnings. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "~$1,490, up ~1.5% with $49M spot ETF inflows, offset by EF curve-security warnings. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://www.cryptobreaking.com/bitcoin-surges-back-above-45k/"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No SOL-specific outage, hack or delisting found. Small DeFi exploits earlier in the week (~$427K) are not network-level. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "~$56, down ~1.8% on the day. No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific outage, hack or delisting found. Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) don't affect tracked coins. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "Flat near $439; Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) don't affect tracked coins. No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No DOGE-specific outage, hack or delisting found. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No AVAX-specific outage, hack or delisting found. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No NEAR-specific outage, hack or delisting found. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No LINK-specific outage, hack or delisting found. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific outage, hack or delisting found. Altcoins following BTC lower. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "reason": "No coin-specific outage, hack or delisting found; altcoins tracking BTC. Sector-wide caution: EF researchers (Justin Drake) claim an unpublished elliptic-curve attack and urge key migration; details not public, no thefts reported.",
+   "source": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/"
   }
  },
- "events": [
-  {
-   "time": "2026-12-22T07:00:00Z",
-   "name": "UK GDP (Q3, final)",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver"
-   ]
-  },
-  {
-   "time": "2026-12-23T13:30:00Z",
-   "name": "US PCE inflation (Nov) & GDP (Q3)",
-   "impact": "high",
-   "markets": [
-    "ALL"
-   ]
-  }
- ]
+ "events": []
 }
