@@ -1,104 +1,97 @@
 {
- "updated": "2026-12-18T14:11:22Z",
- "valid_until": "2026-12-18T19:11:22Z",
- "summary": "No new verified shock: gold and silver head for a second weekly loss on a firm dollar and Fed hike bets, while Bitcoin holds near $44-45K amid ETF outflows and extreme fear, with crypto on caution over an unpublished elliptic-curve attack claim.",
+ "updated": "2026-12-18T16:11:44Z",
+ "valid_until": "2026-12-18T21:11:44Z",
+ "summary": "No new verified shock: gold and silver remain on track for a second weekly loss on a firm dollar and Fed hike bets after BoJ/ECB hikes, while Bitcoin hovers near $44-45K amid six days of ETF outflows and extreme fear; crypto stays on caution over the unpublished elliptic-curve attack claim.",
  "sources": [
-  "The Block",
+  "Kitco",
+  "FXStreet",
   "FXEmpire",
-  "Yahoo Finance",
-  "The Company Chronicle",
+  "CoinDesk",
+  "The Block",
   "KuCoin News",
-  "Analytics Insight",
-  "Crypto Briefing",
-  "Thrive in Markets calendar"
+  "The Crypto Basic",
+  "Eurasia Business News",
+  "Trading Economics",
+  "Federal Reserve",
+  "Thrive in Markets calendar",
+  "Energy Connects"
  ],
  "markets": {
   "Gold": {
    "status": "green",
    "bias": "down",
-   "reason": "Around $3,650-3,670, heading for a second weekly loss on firm USD (DXY ~106.1), ~4.98% 10Y yield and Fed hike bets after ECB/BoJ hikes; no adverse shock.",
-   "source": "https://thecompanychronicle.com/story/gold-silver-second-weekly-fall-dollar-rate-hike-bets-december-18-2026"
+   "reason": "Near $3,650-3,670, heading for a second weekly loss on firm USD and Fed hike bets after BoJ (to 1.5%) and ECB hikes; Middle East tanker tensions offer some support; no adverse shock.",
+   "source": "https://www.kitco.com/news/off-the-wire/2026-12-17/gold-rises-two-week-low-dollar-eases-fed-outlook-caps-gains"
   },
   "Silver": {
    "status": "green",
    "bias": "down",
-   "reason": "Near $42.8, down ~6% over two weeks with gold on hawkish rate outlook; no silver-specific shock.",
-   "source": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-rebound-fades-as-fed-hike-bets-persist-1653421"
+   "reason": "Below $43 on hawkish Fed outlook, tracking gold lower; no silver-specific shock.",
+   "source": "https://fxstreet.com/news/silver-price-forecast-xag-usd-slides-below-4300-amid-hawkish-fed-outlook-boosts-202612180352"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Around $44-45K after six straight days of spot ETF outflows, extreme fear; no new verified shock. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-18-2026"
+   "reason": "Around $44-45K after six straight days of spot ETF outflows (~$1.1B) and extreme fear; no new verified shock. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Outperforming on SEC staff DeFi lending-pool clarification, offset by EF curve-security warnings. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
+   "reason": "Outperforming (ETF inflows, back to No. 2 by market cap), offset by EF curve-security warnings. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
    "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No SOL outage or specific shock found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No SOL-specific outage, hack or delisting found. Small DeFi exploits earlier in the week (~$427K) are not network-level. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific shock; earlier 2026 Binance hack is old news, withdrawals resumed; Dec 22 delistings don't affect tracked coins. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No BNB-specific outage, hack or delisting found. Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) don't affect tracked coins. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No DOGE-specific outage, hack or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No AVAX-specific shock found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No AVAX-specific outage, hack or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No NEAR-specific shock found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No NEAR-specific outage, hack or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No LINK-specific shock found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No LINK-specific outage, hack or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished 'much more devastating' elliptic-curve attack; details not public, no thefts reported.",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "No TRX-specific outage, hack or delisting found. Sector-wide caution: Ethereum Foundation researchers (Justin Drake) claim an unpublished elliptic-curve attack (urging custodians to migrate keys); details not public, no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   }
  },
  "events": [
   {
-   "time": "2026-12-18T15:00:00Z",
-   "name": "US Michigan consumer sentiment & inflation expectations (Dec, final)",
+   "time": "2026-12-22T07:00:00Z",
+   "name": "UK GDP (Q3, final)",
    "impact": "medium",
    "markets": [
     "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
-  {
-   "time": "2026-12-18T16:00:00Z",
-   "name": "Fed Vice Chair Bowman panel",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
+    "Silver"
    ]
   },
   {
