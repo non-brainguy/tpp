@@ -1,103 +1,84 @@
 {
- "updated": "2026-12-18T02:11:33Z",
- "valid_until": "2026-12-18T07:11:33Z",
- "summary": "No confirmed shock against allowed directions; crypto holds its short-covering rebound and gold is steady, but the BoJ decision within about an hour, a dollar on an eight-week winning streak and continued BTC ETF outflows keep all markets on caution.",
+ "updated": "2026-12-18T04:11:41Z",
+ "valid_until": "2026-12-18T09:11:41Z",
+ "summary": "BoJ hiked to 1.5% as expected with no shock; metals ease on a hawkish Fed and strong dollar, while crypto stays on caution amid ETF outflows and an unverified elliptic-curve attack claim.",
  "sources": [
+  "Reuters via Yahoo Finance",
+  "Bloomberg (headline)",
+  "FXStreet",
+  "The Block",
   "Eurasia Business News",
-  "IUX Markets (yen/BoJ)",
-  "Reuters via Investing.com/Yahoo",
-  "Unchained",
-  "Forklog",
-  "Kitco",
-  "CoinMarketCap"
+  "Binance announcements (search)"
  ],
  "markets": {
   "Gold": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "Steady; dollar index ~106.2 on its 8th straight weekly gain weighs, Iran-war risk supports; BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
-   "source": "https://www.iux24.com/news/yen-hovers-near-four-month-low-as-markets-await-bank-of-japan-policy-decision-and-dollar-heads-for-longest-winning-streak-since-2023-20261218/"
+   "status": "green",
+   "bias": "down",
+   "reason": "BoJ hiked to 1.5% in line with expectations; gold slipped ~1% toward $3,700 on hawkish Fed bets and a strong dollar; no shock",
+   "source": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-slides-below-4300-amid-hawkish-fed-outlook-boosts-202612180352"
   },
   "Silver": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "Follows gold; no silver-specific shock found; strong dollar a headwind; BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
-   "source": "https://www.iux24.com/news/yen-hovers-near-four-month-low-as-markets-await-bank-of-japan-policy-decision-and-dollar-heads-for-longest-winning-streak-since-2023-20261218/"
+   "status": "green",
+   "bias": "down",
+   "reason": "Slid below $43 after a ~3% gain Thursday; strong dollar and hawkish Fed weigh; no silver-specific shock",
+   "source": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-slides-below-4300-amid-hawkish-fed-outlook-boosts-202612180352"
   },
   "BTC": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Holding ~$44,500-45,700 after Thursday's 7% short-covering jump, but spot ETFs had a 5th straight outflow day (~$1.06B since Dec 10); yen carry-unwind risk; BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "Around $44,500 after the short-covering rebound; spot ETF outflows 5 days running (~$1.06B since Dec 10); BoJ hike priced in. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Leading the rebound near $1,430-1,470; Ethereum Foundation's BN254/elliptic-curve warnings remain unverified with no funds stolen; BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
-   "source": "https://unchainedcrypto.com/ethereum-foundation-tells-tornado-cash-users-to-exit-says-bn254-is-unsafe/"
+   "reason": "Near $1,430 after leading the rebound; EF says BN254 should be treated as insecure and hints at a bigger unpublished attack; no funds stolen, unverified",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Around $56-57 in the broad rebound; no network outage found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "Around $56 in the broad rebound; no network outage found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific shock found; Binance cold-wallet migration is precautionary; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "No BNB-specific shock; Binance 'bunker mode' wallet moves are precautionary. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Broad crypto rebound holding; no DOGE-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Broad crypto rebound holding; no AVAX-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "No AVAX-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Broad crypto rebound holding; no NEAR-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "No NEAR-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Broad crypto rebound holding; no LINK-specific shock found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "No LINK-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock or USDT depeg found; sector-wide risk from an unpublished elliptic-curve attack claim (not independently verified, no thefts reported); BoJ decision due around 03:00 UTC Dec 18 (hike 1.25%->1.50% widely expected; guidance matters more)",
+   "reason": "No TRX-specific shock or USDT depeg found. Sector-wide caution: Ethereum Foundation researchers' unpublished elliptic-curve attack claim (not independently verified, no thefts reported)",
    "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
   }
  },
  "events": [
-  {
-   "time": "2026-12-18T03:00:00Z",
-   "name": "Bank of Japan rate decision (approx. time, no fixed release time)",
-   "impact": "high",
-   "markets": [
-    "ALL"
-   ]
-  },
-  {
-   "time": "2026-12-18T06:30:00Z",
-   "name": "BoJ Governor Ueda press conference",
-   "impact": "medium",
-   "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
-   ]
-  },
   {
    "time": "2026-12-18T07:00:00Z",
    "name": "UK retail sales (Nov)",
@@ -119,7 +100,7 @@
   },
   {
    "time": "2026-12-18T15:00:00Z",
-   "name": "US Michigan consumer sentiment (Dec)",
+   "name": "US Michigan consumer sentiment (Dec, final)",
    "impact": "medium",
    "markets": [
     "Gold",
