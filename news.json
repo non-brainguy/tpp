@@ -1,88 +1,99 @@
 {
- "updated": "2026-12-18T06:11:43Z",
- "valid_until": "2026-12-18T11:11:43Z",
- "summary": "No new shocks since the BoJ hike; metals hold near $3,700 gold / $43 silver under hawkish-Fed pressure, while crypto stays cautious in extreme fear with an unverified elliptic-curve attack claim hanging over the sector.",
+ "updated": "2026-12-18T08:12:29Z",
+ "valid_until": "2026-12-18T13:12:29Z",
+ "summary": "BoJ hiked to 1.50% as expected with no shock; metals rebound modestly on a softer dollar but stay in a downtrend, while crypto remains in extreme fear with bearish positioning (JPMorgan) and an unverified elliptic-curve attack claim weighing on the sector.",
  "sources": [
-  "Guardian Gold (Kitco data)",
-  "KuCoin daily report",
-  "TokenPost",
-  "Eurasia Business News",
   "The Block",
-  "Cointelegraph",
-  "Binance delisting news (search)"
+  "KuCoin daily report",
+  "The Rio Times (metals)",
+  "Babypips / FXStreet (BoJ)",
+  "Japan Times",
+  "Unchained",
+  "FXNX calendar",
+  "Thrive in Markets calendar"
  ],
  "markets": {
   "Gold": {
    "status": "green",
-   "bias": "down",
-   "reason": "Near $3,696; hawkish Fed (Jan hike bets) and ~4.97% 10Y yield weigh; Hormuz tanker attacks offer some support; no shock",
-   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
+   "bias": "neutral",
+   "reason": "Around $3,680-3,720 after dollar pullback; ~5% 10Y yield and hawkish Fed cap upside; BoJ hike as expected; no shock.",
+   "source": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-17-2026/"
   },
   "Silver": {
    "status": "green",
    "bias": "neutral",
-   "reason": "Around $43.4 after Thursday's short-covering bounce; strong dollar/hawkish Fed vs. industrial demand; no silver-specific shock",
-   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
+   "reason": "Around $42.7-43.5 on short-covering bounce; trend still down under strong yields; no silver-specific shock.",
+   "source": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-17-2026/"
   },
   "BTC": {
    "status": "yellow",
-   "bias": "neutral",
-   "reason": "Around $44,000-44,500 after rebound; below 20-day average, Fear & Greed 8; spot ETF outflows recent days. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "bias": "down",
+   "reason": "Near $44,500-45,000; JPMorgan says positioning 'extremely bearish' (record IBIT short interest, CTA shorts); Fear & Greed ~8; $500M+ liquidations in 24h. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
   },
   "ETH": {
    "status": "yellow",
-   "bias": "neutral",
-   "reason": "Near $1,360-1,430; EF says BN254 should be treated as insecure and hints at bigger unpublished attack; no funds stolen. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+   "bias": "down",
+   "reason": "Near $1,400; EF says BN254 insecure and hints at bigger unpublished attack; no funds stolen. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Around $55; Solana pulled post-quantum deployment target forward to Feb 2027; no outage found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "Around $55; Solana says post-quantum finality could ship in Q1 2027; no outage found. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific shock found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "Binance announced a $10M post-quantum security plan; no BNB-specific shock. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Avalanche introduced Quill quantum-resistant signatures (constructive); no shock. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "Avalanche launched Quill post-quantum multisig option (constructive); no shock. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No NEAR-specific shock or delisting found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "No NEAR-specific shock or delisting found. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Ondo Perps adopted Chainlink Data Streams (constructive); no shock. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+   "reason": "Around $7.5; no LINK-specific shock found. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock or USDT depeg found. Sector-wide caution: Ethereum Foundation's unpublished elliptic-curve attack claim (not independently verified, no thefts reported).",
-   "source": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+   "reason": "No TRX-specific shock or USDT depeg found. Sector-wide caution: Ethereum Foundation team says it found an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   }
  },
  "events": [
   {
-   "time": "2026-12-18T13:30:00Z",
-   "name": "Canada retail sales (Oct) / US current account (Q3)",
+   "time": "2026-12-18T15:00:00Z",
+   "name": "US Michigan consumer sentiment & inflation expectations (Dec, final)",
+   "impact": "medium",
+   "markets": [
+    "Gold",
+    "Silver",
+    "CRYPTO"
+   ]
+  },
+  {
+   "time": "2026-12-22T07:00:00Z",
+   "name": "UK GDP (Q3, final)",
    "impact": "medium",
    "markets": [
     "Gold",
@@ -90,13 +101,11 @@
    ]
   },
   {
-   "time": "2026-12-18T15:00:00Z",
-   "name": "US Michigan consumer sentiment (Dec, final)",
-   "impact": "medium",
+   "time": "2026-12-23T13:30:00Z",
+   "name": "US PCE inflation (Nov) & GDP (Q3)",
+   "impact": "high",
    "markets": [
-    "Gold",
-    "Silver",
-    "CRYPTO"
+    "ALL"
    ]
   }
  ]
