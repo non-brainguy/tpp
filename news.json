@@ -1,82 +1,82 @@
 {
- "updated": "2026-12-18T10:11:54Z",
- "valid_until": "2026-12-18T15:11:54Z",
- "summary": "No new verified shock since the last run: metals hold near two-week-low rebound levels with Hormuz tanker attacks offering support against ~5% yields and Fed hike bets, while crypto stays in extreme fear with ongoing BTC ETF outflows and an unverified elliptic-curve attack claim keeping the sector on caution.",
+ "updated": "2026-12-18T12:11:28Z",
+ "valid_until": "2026-12-18T17:11:28Z",
+ "summary": "No new verified shock: gold slid ~1.3% to ~$3,650 on a firm dollar, ~5% 10Y yields and January Fed hike bets despite Hormuz tensions, while Bitcoin hovers near $44K in extreme fear with crypto on caution over an unverified elliptic-curve attack claim.",
  "sources": [
-  "Guardian Gold (Kitco data)",
-  "Euronews",
-  "CryptoTicker",
-  "TechBullion",
+  "Newsquawk",
+  "FXEmpire",
+  "KuCoin News",
+  "SquawkNews",
+  "CryptoTimes",
   "Blockhead",
-  "The Block",
-  "Federal Reserve",
+  "Crypto Briefing",
   "Thrive in Markets calendar"
  ],
  "markets": {
   "Gold": {
    "status": "green",
-   "bias": "neutral",
-   "reason": "Near $3,700 after weaker-dollar bounce; Hormuz tanker attacks (IRGC 'new phase') add safe-haven support, but ~5% 10Y yield and January Fed hike bets cap upside; no adverse shock.",
-   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
+   "bias": "down",
+   "reason": "Fell ~1.3% to ~$3,651 (below Thursday's low) on firm USD (DXY ~106.1), ~4.97% 10Y yield and ~85% priced January Fed hike; Hormuz missile/tanker tensions give some haven support; no adverse shock.",
+   "source": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
   },
   "Silver": {
    "status": "green",
-   "bias": "neutral",
-   "reason": "Around $43.4, outperforming gold on short-covering; trend still pressured by high yields; no silver-specific shock.",
-   "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-18-12-2026/"
+   "bias": "down",
+   "reason": "Pressured with gold by hawkish Fed bets and high yields (support ~$42.5); no silver-specific shock.",
+   "source": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-rebound-fades-as-fed-hike-bets-persist-1653421"
   },
   "BTC": {
    "status": "yellow",
    "bias": "down",
-   "reason": "Below $45K (~$44.7K), six straight days of spot ETF outflows (~$1.1B since Dec 10), Fear & Greed 8; bearish positioning. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
-   "source": "https://techbullion.com/crypto-markets-today-ether-sec-defi-lending-18-december-2026/"
+   "reason": "Down ~2% to just above $44K, extended spot ETF outflows, Fear & Greed in single digits; bearish positioning. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
+   "source": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Near $1,425 leading a rebound on SEC staff relief for DeFi lending pools, offset by EF warnings (BN254 insecure, Tornado Cash exit urged). Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "Near $1,430, slightly up (~0.8%) on SEC staff DeFi lending relief, offset by EF curve-security warnings. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Around $55, flat; Velocity perp DEX winding down (offline Dec 31) is minor; no outage. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
-   "source": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+   "reason": "Around $55, flat; post-quantum security target moved to Feb 2027; no outage. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
+   "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No BNB-specific shock; Binance's Dec 22 delistings (GLMR, GNS, HEI, MOVR) don't affect tracked coins. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No BNB-specific shock; Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) don't affect tracked coins. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No DOGE-specific shock or delisting found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No AVAX-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No AVAX-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No NEAR-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No NEAR-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No LINK-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No LINK-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No TRX-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished, 'much more devastating' elliptic-curve attack (not independently verified, no thefts reported).",
+   "reason": "No TRX-specific shock found. Sector-wide caution: Ethereum Foundation researchers claim an unpublished 'much more devastating' elliptic-curve attack (details not public, no thefts reported).",
    "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
   }
  },
