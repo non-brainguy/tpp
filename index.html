@@ -244,7 +244,7 @@ input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
     <label>Account size (USD)</label><input type="number" id="sAcct" min="1" step="1">
     <label>Risk per trade (%)</label><input type="number" id="sRisk" min="0.1" max="10" step="0.05">
     <div class="note">0.15% recommended with both systems on (0.25% with one). Tested on 9 coins 2021–2026: up to 43 trades were open at the same time with both systems; at 1% per trade that would have meant drawdowns far beyond the account.</div>
-    <label>Sells (only BTC and ETH on 4H — every other market, and the 1H system, is buys only, because sells had no edge there in testing)</label>
+    <label>Sells (only BTC and ETH on 4H — every other market, and the 1H system, is buys only, because sells had no edge there in testing). No new sell after a crash has already run: 8+ ATR below the 200 EMA or 35%+ below the 30-day high.</label>
     <div class="seg" id="sShort"><button type="button" data-v="on">Allowed</button><button type="button" data-v="off">Longs only</button></div>
     <label>Mood filters (Fear &amp; Greed + shock days)</label>
     <div class="seg" id="sMood"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
@@ -467,6 +467,14 @@ function indicators(B, tf, R){
 
 /** Runs the strategy over CLOSED bars. P = paramsFor(market). */
 /** Conditions at the signal candle, used to explain the result later. */
+/** Sell exhaustion ("don't sell a crash that already happened"): skip a new sell when price is already
+    8+ ATR below the 200 EMA, or 35%+ below its 30-day high. Tested Dec 2026 on BTC+ETH 4H sells 2018–2026:
+    PF 1.39 → 1.53, +24R with 78 fewer trades; better both in 2018–22 (1.62 → 1.79) and 2023–26 (1.13 → 1.24). */
+function sellExhausted(I, B, i){
+  if ((I.eT[i]-I.c[i])/I.atr[i] >= 8) return true;
+  let hi=-Infinity; for (let k=Math.max(0,i-180); k<=i; k++) if (B[k].h>hi) hi=B[k].h;
+  return I.c[i] <= hi*0.65;
+}
 function ctxAt(I, B, i, d){
   const a=I.atr[i];
   return { adx: I.adx[i], ext: (I.c[i]-I.eT[i])/a*d,               // distance from the 200 EMA in ATRs (in trade direction)
@@ -481,7 +489,7 @@ function runStrategy(B, tf, P, opt){
     if (isNaN(I.eT[i])||isNaN(I.adx[i])||!(I.atr[i]>0)) continue;
     const c=I.c[i];
     const upSet = c>I.eT[i] && I.eF[i]>I.eS[i] && I.adx[i]>=P.adxMin && I.hBull[i];
-    const dnSet = P.shorts && c<I.eT[i] && I.eF[i]<I.eS[i] && I.adx[i]>=P.adxMin && I.hBear[i];
+    const dnSet = P.shorts && c<I.eT[i] && I.eF[i]<I.eS[i] && I.adx[i]>=P.adxMin && I.hBear[i] && !sellExhausted(I, B, i);
     setup[i] = upSet ? 1 : dnSet ? -1 : 0;
     if (upSet && c>I.eF[i] && I.c[i-1]<=I.eF[i-1] && c>B[i].o) rawSig[i]=1;
     else if (dnSet && c<I.eF[i] && I.c[i-1]>=I.eF[i-1] && c<B[i].o) rawSig[i]=-1;
@@ -594,7 +602,7 @@ function runSimple(B, I, SU, cost, opt, shorts){
     if (dir) stopLine[i]=stop;
     if (!dir && !pend && b.t>=O.startT && !isNaN(I.eT[i]) && I.atr[i]>0){
       const d = SU.entry(I,B,i);
-      if (d>0 || (d<0 && shorts)){ const sp=b.c-d*I.atr[i]*SU.sl, r=Math.abs(b.c-sp);
+      if (d>0 || (d<0 && shorts && !sellExhausted(I, B, i))){ const sp=b.c-d*I.atr[i]*SU.sl, r=Math.abs(b.c-sp);
         pend={dir:d, stop:sp, risk:r, q:Math.min(eq*O.riskPct/100/r, eq*0.95/b.c), tgt:NaN, atEnd:i===n-1, ctx:ctxAt(I,B,i,d)}; }
     }
   }
