@@ -1,81 +1,81 @@
 {
-  "updated": "2026-12-19T10:12:00Z",
-  "valid_until": "2026-12-19T15:12:00Z",
-  "summary": "No verified shock news in the last hours; crypto sentiment stays weak near yearly lows after BoJ hike, metals steady, quiet weekend with US PCE/GDP due Dec 23.",
+  "updated": "2026-12-19T12:20:00Z",
+  "valid_until": "2026-12-19T17:20:00Z",
+  "summary": "No verified shock news; crypto rebounded ~5% overnight on thin volume amid ETF outflows and Fed/BoJ tightening, metals quiet, next big data US PCE/GDP on Dec 23.",
   "sources": [
     "CoinDesk",
-    "Bloomberg",
-    "USAGOLD",
+    "crypto.news",
+    "Cryptonews.net",
     "Kitco",
-    "Thrive in Markets calendar",
-    "The Defiant"
+    "Business Recorder (Reuters)",
+    "Thrive in Markets calendar"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No shock news; hawkish Fed pricing (Jan hike ~82%) caps upside while softer dollar supports.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+      "reason": "Quiet weekend, no shock news; hawkish Fed outlook (more hikes in 2027) caps upside while easing dollar supports.",
+      "source": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"
     },
     "Silver": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No shock news; rebounded as dollar eased from 21-month high, rate outlook still a headwind.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+      "reason": "No shock news; follows gold, rate outlook still a headwind.",
+      "source": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"
     },
     "BTC": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "BTC at worst levels of year, fell ~2% after BoJ hike; ongoing AI/quantum cryptography fears, extreme fear sentiment; thin weekend liquidity.",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "Mixed: BTC rebounded ~5% back above $47K on low volume, but $902M weekly ETF outflows, miner selling (CleanSpark) and Fed/BoJ hikes weigh; thin weekend liquidity.",
+      "source": "https://crypto.news/bitcoin-price-weekly-analysis-christmas-50000/"
     },
     "ETH": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "Tracks BTC weakness and same AI/quantum crypto narrative; no ETH-specific shock found.",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "Recovered with BTC after heavy selling; same mixed macro backdrop, no ETH-specific shock.",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "SOL": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "BNB": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "Binance $6.3B hack news is an attribution update on the Oct 29 incident (withdrawals fully restored Nov 26), not a new shock; crypto rebounding.",
+      "source": "https://crypto.news/binance-6-billion-hack-cita-lab-north-korean-hackers/"
     },
     "DOGE": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "AVAX": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "NEAR": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "LINK": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     },
     "TRX": {
       "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
-      "source": "https://www.coindesk.com/latest-crypto-news"
+      "bias": "neutral",
+      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
+      "source": "https://cryptonews.net/news/bitcoin/33922722/"
     }
   },
   "events": [
