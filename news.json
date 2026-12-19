@@ -1,79 +1,78 @@
 {
-  "updated": "2026-12-19T16:11:00Z",
-  "valid_until": "2026-12-19T21:11:00Z",
-  "summary": "No verified shock news; crypto extends short-squeeze rebound (BTC >$47K, ETH ~$1,565) with ETF inflows returning, metals soft on strong dollar and ~5% yields; next big US data PCE/GDP on Dec 23.",
+  "updated": "2026-12-19T18:15:00Z",
+  "valid_until": "2026-12-19T23:15:00Z",
+  "summary": "No verified shock news; weekend crypto holds short-squeeze rebound (BTC ~$47K) with Fear & Greed still in extreme fear and leverage/exchange inflows flagged; metals closed for weekend; next big US data PCE/GDP on Dec 23.",
   "sources": [
     "CoinDesk",
-    "MarketAlleys",
+    "Bitcoin.com News",
     "Thrive in Markets calendar",
-    "Binance delisting coverage (CoinStats)",
-    "Bloomberg"
+    "SlowMist Hacked tracker"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "down",
-      "reason": "No shock news; weekend close after Friday drop on strong dollar and 10y yield near 5%, Jan Fed hike largely priced.",
+      "reason": "No shock news; market closed for weekend after Friday drop on strong dollar and high yields; BoJ hike to 1.50% Friday.",
       "source": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19"
     },
     "Silver": {
       "status": "green",
       "bias": "down",
-      "reason": "No shock news; same dollar/yield headwinds, market closed for weekend.",
+      "reason": "No shock news; market closed for weekend after Friday drop on strong dollar and high yields; BoJ hike to 1.50% Friday.",
       "source": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19"
     },
     "BTC": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Mixed: BTC +6% above $47K on $313M short liquidations and ETF inflow ending 6-day outflow streak, but Glassnode flags high leverage, extreme fear and thin weekend liquidity; no verified shock.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "Mixed: BTC ~$47K after short-squeeze, ETF inflows ended 6-day outflow streak, but Fear & Greed 12, CryptoQuant sees rising exchange inflows into Christmas, thin weekend liquidity; no verified shock.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "up",
-      "reason": "ETH +8-10% to ~$1,565 with ETH ETF inflows ($43M) ending 11 weeks of outflows; leverage elevated and weekend liquidity thin; no verified shock.",
+      "reason": "ETH holding ~+9% rebound with ETF inflows ending long outflow streak; rally driven by short covering, thin weekend liquidity; no verified shock.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound (SOL +9%).",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound; Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) do not involve tracked coins.",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound. Binance Dec 22 delistings do not involve tracked coins.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound (DOGE +9%).",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "reason": "No coin-specific negative shock found in last hours; following BTC/ETH weekend rebound.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     }
   },
