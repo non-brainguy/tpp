@@ -1,81 +1,82 @@
 {
- "updated": "2026-12-19T02:16:16Z",
- "valid_until": "2026-12-19T07:16:16Z",
- "summary": "No new verified shock overnight: quiet weekend crypto trade with sector caution over the unverified Ethereum Foundation elliptic-curve attack claim, gold and silver soft after a hawkish-Fed weekly loss, and no high-impact data within 72 hours (US PCE/GDP on Dec 23).",
+ "updated": "2026-12-19T04:11:29Z",
+ "valid_until": "2026-12-19T09:11:29Z",
+ "summary": "No new verified shock: quiet weekend crypto trade with sector caution over the unverified Ethereum Foundation elliptic-curve attack claim, gold and silver soft after a hawkish-Fed week, and no high-impact data within 72 hours (US PCE/GDP on Dec 23).",
  "sources": [
-  "Blockhead",
-  "CoinDCX",
-  "Analytics Insight",
-  "Hurriyet Daily News",
+  "The Block",
+  "Bloomberg Government",
+  "Cointelegraph",
+  "FXStreet",
+  "FXEmpire",
   "Thrive in Markets calendar",
-  "BeInCrypto"
+  "Blockchain Reporter"
  ],
  "markets": {
   "Gold": {
    "status": "green",
    "bias": "down",
-   "reason": "Weekend; closed a second weekly loss on hawkish Fed (more hikes priced) and firm dollar/yields. No adverse shock.",
-   "source": "https://www.hurriyetdailynews.com/gold-ends-week-lower-as-fed-signals-more-rate-hikes-230466"
+   "reason": "Weekend; second weekly loss on hawkish Fed (hikes priced) and firm dollar/yields. No adverse shock.",
+   "source": "https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703"
   },
   "Silver": {
    "status": "green",
    "bias": "down",
    "reason": "Weekend; tracking gold lower on hawkish Fed. No silver-specific shock.",
-   "source": "https://www.hurriyetdailynews.com/gold-ends-week-lower-as-fed-signals-more-rate-hikes-230466"
+   "source": "https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703"
   },
   "BTC": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Quiet weekend around mid-$40Ks after Thursday's rebound; last week's ETF inflows ended a six-week outflow streak. No new verified shock. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "Quiet weekend trade in the mid-$40Ks; no new verified shock in the last hours. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "ETH": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "Near $1,450-1,500; sentiment weighed by EF curve-attack claim, no new shock in last hours. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "Sentiment weighed by EF curve-attack claim; no new shock, exploit or outage in the last hours. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "SOL": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "BNB": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "DOGE": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "AVAX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "NEAR": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "LINK": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   },
   "TRX": {
    "status": "yellow",
    "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings do not include it); tracking BTC in quiet weekend trade. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
-   "source": "https://www.blockhead.co/2026/12/18/ethereum-researchers-claim-worse-curve-attack-as-bitcoin-drops-tripwire/"
+   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector-wide caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack; no thefts reported.",
+   "source": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
   }
  },
  "events": []
