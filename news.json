@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-19T14:10:00Z",
-  "valid_until": "2026-12-19T19:10:00Z",
-  "summary": "No verified shock news; crypto rebounding (BTC ~$47K, ETH +10%) as BTC ETF outflow streak ended, metals weak on strong dollar and near-5% yields; next big data US PCE/GDP on Dec 23.",
+  "updated": "2026-12-19T16:11:00Z",
+  "valid_until": "2026-12-19T21:11:00Z",
+  "summary": "No verified shock news; crypto extends short-squeeze rebound (BTC >$47K, ETH ~$1,565) with ETF inflows returning, metals soft on strong dollar and ~5% yields; next big US data PCE/GDP on Dec 23.",
   "sources": [
-    "TechBullion",
-    "CoinGabbar",
-    "Centrino Capital",
+    "CoinDesk",
+    "MarketAlleys",
     "Thrive in Markets calendar",
-    "Yahoo Finance"
+    "Binance delisting coverage (CoinStats)",
+    "Bloomberg"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "down",
-      "reason": "No shock news; fell Friday (~$3,674) on strong dollar (DXY ~106) and 10y yield near 5%, Jan Fed hike ~84% priced.",
-      "source": "https://centrinocapital.com/insights/market-news-2026-12-18"
+      "reason": "No shock news; weekend close after Friday drop on strong dollar and 10y yield near 5%, Jan Fed hike largely priced.",
+      "source": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19"
     },
     "Silver": {
       "status": "green",
       "bias": "down",
-      "reason": "No shock news; dropped 1.4% Friday (~$42.8) on same dollar/yield headwinds.",
-      "source": "https://centrinocapital.com/insights/market-news-2026-12-18"
+      "reason": "No shock news; same dollar/yield headwinds, market closed for weekend.",
+      "source": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-19"
     },
     "BTC": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Mixed: BTC +5% to ~$47K on short squeeze and first ETF inflow ($12.6M) after six outflow days ($1.15B), but extreme fear and thin weekend liquidity; no verified shock.",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "Mixed: BTC +6% above $47K on $313M short liquidations and ETF inflow ending 6-day outflow streak, but Glassnode flags high leverage, extreme fear and thin weekend liquidity; no verified shock.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "ETH": {
       "status": "yellow",
       "bias": "up",
-      "reason": "ETH +9-10% to ~$1,560 with largest monthly ETH ETF inflow; unconfirmed Gala bridge exploit (~$4.6M) is minor; weekend liquidity thin.",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "ETH +8-10% to ~$1,565 with ETH ETF inflows ($43M) ending 11 weeks of outflows; leverage elevated and weekend liquidity thin; no verified shock.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound (SOL +9%).",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No new shock; Binance halting KuCoin Global transfers (EU sanctions) is a minor operational item, not a BNB risk event.",
-      "source": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound; Binance Dec 22 delistings (GLMR, GNS, HEI, MOVR) do not involve tracked coins.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound (DOGE +9%).",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
-      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH short-squeeze rebound.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     }
   },
   "events": [
