@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T18:15:00Z",
-  "valid_until": "2026-12-19T23:15:00Z",
-  "summary": "No verified shock news; weekend crypto holds short-squeeze rebound (BTC ~$47K) with Fear & Greed still in extreme fear and leverage/exchange inflows flagged; metals closed for weekend; next big US data PCE/GDP on Dec 23.",
+  "updated": "2026-12-19T20:15:00Z",
+  "valid_until": "2026-12-20T01:15:00Z",
+  "summary": "No new verified shock news in the last hours; weekend crypto holds short-squeeze rebound (BTC ~$47K) amid extreme fear and thin liquidity; metals closed for weekend; next big US data PCE/GDP on Dec 23.",
   "sources": [
     "CoinDesk",
     "Bitcoin.com News",
     "Thrive in Markets calendar",
-    "SlowMist Hacked tracker"
+    "Cointelegraph"
   ],
   "markets": {
     "Gold": {
