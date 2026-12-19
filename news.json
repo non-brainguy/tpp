@@ -1,82 +1,100 @@
 {
- "updated": "2026-12-19T06:11:26Z",
- "valid_until": "2026-12-19T11:11:26Z",
- "summary": "No new verified shock: quiet weekend crypto trade with sector caution over quantum/elliptic-curve security fears and dormant-BTC moves, gold and silver soft after a hawkish-Fed week, and no high-impact data within 72 hours (US PCE/GDP on Dec 23).",
- "sources": [
-  "The Block",
-  "CNBC",
-  "Cointelegraph",
-  "FXEmpire",
-  "Blockchain Reporter",
-  "Thrive in Markets calendar"
- ],
- "markets": {
-  "Gold": {
-   "status": "green",
-   "bias": "down",
-   "reason": "Weekend; second weekly loss near $3,600-3,650 on hawkish Fed (hike bets) and firm dollar. No adverse shock.",
-   "source": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
+  "updated": "2026-12-19T08:12:00Z",
+  "valid_until": "2026-12-19T13:12:00Z",
+  "summary": "No verified shock news; crypto sentiment weak near yearly lows after BoJ hike, metals steady, quiet weekend with US PCE/GDP due Dec 23.",
+  "sources": [
+    "CoinDesk",
+    "Bloomberg",
+    "USAGOLD",
+    "BBN Times",
+    "Thrive in Markets calendar",
+    "BeInCrypto"
+  ],
+  "markets": {
+    "Gold": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No shock news; hawkish Fed pricing (Jan hike ~82%) caps upside while softer dollar supports.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+    },
+    "Silver": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No shock news; rebounded as dollar eased from 21-month high, rate outlook still a headwind.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+    },
+    "BTC": {
+      "status": "yellow",
+      "bias": "down",
+      "reason": "BTC at worst levels of year, fell ~2% after BoJ hike; ongoing AI/quantum cryptography fears, extreme fear sentiment; thin weekend liquidity.",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "ETH": {
+      "status": "yellow",
+      "bias": "down",
+      "reason": "Tracks BTC weakness and same AI/quantum crypto narrative; no ETH-specific shock found.",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "SOL": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "BNB": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "DOGE": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "AVAX": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "NEAR": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "LINK": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    },
+    "TRX": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No coin-specific negative shock found; broad crypto sentiment weak (BTC at yearly lows, BoJ hike, AI/quantum crypto fears).",
+      "source": "https://www.coindesk.com/latest-crypto-news"
+    }
   },
-  "Silver": {
-   "status": "green",
-   "bias": "down",
-   "reason": "Weekend; tracking gold lower on hawkish Fed. No silver-specific shock.",
-   "source": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
-  },
-  "BTC": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "Quiet weekend trade around $46-47K; ~2,038 BTC (~$92M) from long-dormant 2011-era wallets moved, no exchange selling confirmed. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "ETH": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "Devs narrowing Hegota upgrade to quantum-resistant signatures (devnet Dec 21); no exploit or outage. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "SOL": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "BNB": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "DOGE": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "AVAX": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "NEAR": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "LINK": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  },
-  "TRX": {
-   "status": "yellow",
-   "bias": "neutral",
-   "reason": "No coin-specific outage, hack or delisting found (Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR); tracking BTC. Sector caution: EF researchers' claimed (unpublished, unverified) elliptic-curve attack and quantum fears; no thefts reported.",
-   "source": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
-  }
- },
- "events": []
+  "events": [
+    {
+      "time": "2026-12-22T07:00:00Z",
+      "name": "UK GDP (Q3 final)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "name": "US PCE (Nov) & GDP (Q3)",
+      "impact": "high",
+      "markets": [
+        "ALL"
+      ]
+    }
+  ]
 }
