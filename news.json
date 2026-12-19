@@ -1,81 +1,80 @@
 {
-  "updated": "2026-12-19T12:20:00Z",
-  "valid_until": "2026-12-19T17:20:00Z",
-  "summary": "No verified shock news; crypto rebounded ~5% overnight on thin volume amid ETF outflows and Fed/BoJ tightening, metals quiet, next big data US PCE/GDP on Dec 23.",
+  "updated": "2026-12-19T14:10:00Z",
+  "valid_until": "2026-12-19T19:10:00Z",
+  "summary": "No verified shock news; crypto rebounding (BTC ~$47K, ETH +10%) as BTC ETF outflow streak ended, metals weak on strong dollar and near-5% yields; next big data US PCE/GDP on Dec 23.",
   "sources": [
-    "CoinDesk",
-    "crypto.news",
-    "Cryptonews.net",
-    "Kitco",
-    "Business Recorder (Reuters)",
-    "Thrive in Markets calendar"
+    "TechBullion",
+    "CoinGabbar",
+    "Centrino Capital",
+    "Thrive in Markets calendar",
+    "Yahoo Finance"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "Quiet weekend, no shock news; hawkish Fed outlook (more hikes in 2027) caps upside while easing dollar supports.",
-      "source": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"
+      "bias": "down",
+      "reason": "No shock news; fell Friday (~$3,674) on strong dollar (DXY ~106) and 10y yield near 5%, Jan Fed hike ~84% priced.",
+      "source": "https://centrinocapital.com/insights/market-news-2026-12-18"
     },
     "Silver": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No shock news; follows gold, rate outlook still a headwind.",
-      "source": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated"
+      "bias": "down",
+      "reason": "No shock news; dropped 1.4% Friday (~$42.8) on same dollar/yield headwinds.",
+      "source": "https://centrinocapital.com/insights/market-news-2026-12-18"
     },
     "BTC": {
       "status": "yellow",
-      "bias": "neutral",
-      "reason": "Mixed: BTC rebounded ~5% back above $47K on low volume, but $902M weekly ETF outflows, miner selling (CleanSpark) and Fed/BoJ hikes weigh; thin weekend liquidity.",
-      "source": "https://crypto.news/bitcoin-price-weekly-analysis-christmas-50000/"
+      "bias": "up",
+      "reason": "Mixed: BTC +5% to ~$47K on short squeeze and first ETF inflow ($12.6M) after six outflow days ($1.15B), but extreme fear and thin weekend liquidity; no verified shock.",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "ETH": {
       "status": "yellow",
-      "bias": "neutral",
-      "reason": "Recovered with BTC after heavy selling; same mixed macro backdrop, no ETH-specific shock.",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "bias": "up",
+      "reason": "ETH +9-10% to ~$1,560 with largest monthly ETH ETF inflow; unconfirmed Gala bridge exploit (~$4.6M) is minor; weekend liquidity thin.",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Binance $6.3B hack news is an attribution update on the Oct 29 incident (withdrawals fully restored Nov 26), not a new shock; crypto rebounding.",
-      "source": "https://crypto.news/binance-6-billion-hack-cita-lab-north-korean-hackers/"
+      "reason": "No new shock; Binance halting KuCoin Global transfers (EU sanctions) is a minor operational item, not a BNB risk event.",
+      "source": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative shock found; crypto rebounded with BTC on Saturday but sentiment remains fragile (ETF outflows, Fed/BoJ tightening).",
-      "source": "https://cryptonews.net/news/bitcoin/33922722/"
+      "reason": "No coin-specific negative shock found; altcoins following BTC/ETH rebound, but Fear & Greed still extreme fear (12).",
+      "source": "https://techbullion.com/crypto-markets-today-ether-rebound-etf-outflows-end-19-december-2026"
     }
   },
   "events": [
