@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T08:12:00Z",
-  "valid_until": "2026-12-19T13:12:00Z",
-  "summary": "No verified shock news; crypto sentiment weak near yearly lows after BoJ hike, metals steady, quiet weekend with US PCE/GDP due Dec 23.",
+  "updated": "2026-12-19T10:12:00Z",
+  "valid_until": "2026-12-19T15:12:00Z",
+  "summary": "No verified shock news in the last hours; crypto sentiment stays weak near yearly lows after BoJ hike, metals steady, quiet weekend with US PCE/GDP due Dec 23.",
   "sources": [
     "CoinDesk",
     "Bloomberg",
     "USAGOLD",
-    "BBN Times",
+    "Kitco",
     "Thrive in Markets calendar",
-    "BeInCrypto"
+    "The Defiant"
   ],
   "markets": {
     "Gold": {
