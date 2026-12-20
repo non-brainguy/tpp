@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20T06:15:00Z",
-  "valid_until": "2026-12-20T11:15:00Z",
-  "summary": "Quiet Sunday morning: no verified shock news across crypto or metals; next major US data is Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
+  "updated": "2026-12-20T08:15:00Z",
+  "valid_until": "2026-12-20T13:15:00Z",
+  "summary": "Quiet Sunday: BTC steady near $46.4K after Friday's short squeeze, no verified shock news in crypto or metals; next major US data is Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
   "sources": [
     "CoinDesk",
     "Cointelegraph",
-    "Kitco",
-    "Reuters (via search)",
-    "ThriveInMarkets calendar",
-    "Binance delisting news (BlockchainReporter)",
-    "PeckShield/The Block (search)"
+    "Sunday Guardian (BTC snapshot)",
+    "CoinTurk (Binance announcements)",
+    "BlockchainReporter",
+    "PeckShield/The Block (search)",
+    "Kitco (search)"
   ],
   "markets": {
     "Gold": {
@@ -27,55 +27,55 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Quiet Sunday; holding Friday's short-squeeze gains, no verified shock news in last 6h.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "Quiet Sunday near $46.4K holding Friday's short-squeeze gains; no verified shock news in last 6h.",
+      "source": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Holding Friday's short-squeeze gains; no verified negative shock.",
+      "reason": "Tracking BTC in quiet weekend trade; no verified negative shock.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
       "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     }
   },
