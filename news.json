@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-20T04:11:00Z",
-  "valid_until": "2026-12-20T09:11:00Z",
-  "summary": "Quiet Sunday: no verified shock news across crypto or metals; next major data is US Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
+  "updated": "2026-12-20T06:15:00Z",
+  "valid_until": "2026-12-20T11:15:00Z",
+  "summary": "Quiet Sunday morning: no verified shock news across crypto or metals; next major US data is Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
   "sources": [
     "CoinDesk",
     "Cointelegraph",
-    "Business Recorder (Reuters)",
-    "Bloomberg",
+    "Kitco",
+    "Reuters (via search)",
     "ThriveInMarkets calendar",
-    "Binance delisting news (BlockchainReporter)"
+    "Binance delisting news (BlockchainReporter)",
+    "PeckShield/The Block (search)"
   ],
   "markets": {
     "Gold": {
@@ -26,7 +27,7 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Quiet Sunday; BTC holding mid-$40Ks after Friday's short squeeze, no verified shock news.",
+      "reason": "Quiet Sunday; holding Friday's short-squeeze gains, no verified shock news in last 6h.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "ETH": {
