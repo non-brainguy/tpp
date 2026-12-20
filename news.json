@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-20T12:15:00Z",
-  "valid_until": "2026-12-20T17:15:00Z",
-  "summary": "Quiet holiday weekend with no verified shock news; BTC eases to ~$46.3K in extreme fear, OpenAI math-paper 'crypto security' chatter judged unfounded; US PCE/GDP due Wednesday.",
-  "sources": ["CoinDesk", "crypto.news", "FinanceFeeds", "FX Leaders", "Kitco/Reuters", "Newsquawk", "Trading Economics"],
+  "updated": "2026-12-20T14:15:00Z",
+  "valid_until": "2026-12-20T19:15:00Z",
+  "summary": "Quiet Sunday with no verified shock news; BTC holds ~$46.4K after weekend short-squeeze bounce with Fear & Greed at 13; US PCE/GDP due Wednesday Dec 23.",
+  "sources": ["FinanceFeeds", "crypto.news", "Sunday Guardian", "Newsquawk", "Trading Economics", "Kitco/Reuters", "Bloomberg"],
   "markets": {
-    "Gold":   {"status": "green", "bias": "down", "reason": "Weekend, market closed; strong dollar and high US yields kept gold under pressure into Friday, no shock news.", "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"},
-    "Silver": {"status": "green", "bias": "neutral", "reason": "Weekend, market closed; volatile week following the dollar, no specific shock news.", "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"},
-    "BTC":    {"status": "green", "bias": "down", "reason": "Eased ~1.6% to ~$46.3K in thin holiday trade; OpenAI elliptic-curve paper chatter does not threaten Bitcoin keys per reports; ETF outflow streak ended Friday.", "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"},
-    "ETH":    {"status": "green", "bias": "neutral", "reason": "Near $1,545, slightly lower; no hacks or protocol issues reported.", "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"},
-    "SOL":    {"status": "green", "bias": "neutral", "reason": "Just under $60; earlier Hylo ($9.9M) exploit is app-level, not a network issue.", "source": "https://www.coindesk.com/"},
+    "Gold":   {"status": "green", "bias": "down", "reason": "Weekend, market closed; strong dollar and higher US yields after Dec 9 Fed hike weighed into Friday, no shock news.", "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"},
+    "Silver": {"status": "green", "bias": "neutral", "reason": "Weekend, market closed; volatile week tracking the dollar, no specific shock news.", "source": "https://metalcharts.org/market-report/2026-12-17"},
+    "BTC":    {"status": "green", "bias": "neutral", "reason": "~$46.4K, ~9% above Wednesday's $42.45K low after $172M short liquidations; ETF outflow streak ended Friday; no new shock.", "source": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"},
+    "ETH":    {"status": "green", "bias": "neutral", "reason": "Near $1,550, little changed; no hacks or protocol issues reported.", "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"},
+    "SOL":    {"status": "green", "bias": "neutral", "reason": "No network issues; recent DeFi exploits are small app-level incidents.", "source": ""},
     "BNB":    {"status": "green", "bias": "neutral", "reason": "No significant BNB-specific news.", "source": ""},
     "DOGE":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "AVAX":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "NEAR":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "LINK":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
-    "TRX":    {"status": "green", "bias": "neutral", "reason": "Tether reserve scrutiny ongoing but USDT holds its peg; TRX flat near $0.28.", "source": "https://www.coindesk.com/"}
+    "TRX":    {"status": "green", "bias": "neutral", "reason": "USDT holds its peg; no TRX-specific news.", "source": ""}
   },
   "events": [
     {"time": "2026-12-21T01:15:00Z", "name": "China Loan Prime Rate (Dec)", "impact": "medium", "markets": ["Gold", "Silver"]},
