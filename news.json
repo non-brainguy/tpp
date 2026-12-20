@@ -1,80 +1,81 @@
 {
-  "updated": "2026-12-20T00:10:00Z",
-  "valid_until": "2026-12-20T05:10:00Z",
-  "summary": "Quiet weekend: crypto holds Saturday's short-squeeze gains (BTC ~$47K) with no verified shock news, gold and silver closed under strong-dollar pressure; next major data is US PCE/GDP on Dec 23.",
+  "updated": "2026-12-20T02:10:00Z",
+  "valid_until": "2026-12-20T07:10:00Z",
+  "summary": "Quiet Sunday overnight: crypto holds Friday's short-squeeze gains (BTC ~$47K) with no verified shock news; gold and silver closed the week lower on a firm dollar; next major data is US PCE/GDP on Dec 23.",
   "sources": [
-    "Trending Topics (CoinPaprika data)",
-    "KuCoin News",
+    "CoinDesk",
+    "Cointelegraph",
+    "Business Recorder (Reuters)",
     "FXStreet",
-    "ThriveInMarkets calendar",
-    "FinanceCalendar"
+    "Binance announcements (via news)",
+    "ThriveInMarkets calendar"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "down",
-      "reason": "Weekend, market closed; dollar firm and hawkish Fed outlook weigh, no shock news.",
-      "source": "https://fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+      "reason": "Weekend, market closed; weekly loss on firm dollar and hawkish Fed outlook, no shock news.",
+      "source": "https://www.brecorder.com/news/amp/40453148"
     },
     "Silver": {
       "status": "green",
       "bias": "down",
-      "reason": "Weekend, market closed; follows gold under strong-dollar pressure, no shock news.",
-      "source": "https://fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+      "reason": "Weekend, market closed; follows gold under firm-dollar pressure, no shock news.",
+      "source": "https://www.brecorder.com/news/amp/40453148"
     },
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "BTC ~ $47K after short-squeeze rally and first ETF inflow in 7 days, but weekly ETF outflows ~$902M and extreme fear keep flow mixed; no shock news.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "BTC holding ~$47K after $313M short squeeze and end of ETF outflow streak; extreme fear keeps flows mixed, no shock news.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "ETH ~ $1,570 after ~10% jump on short liquidations; no verified negative shock, sentiment still extreme fear.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "ETH holding gains after ~10% short-liquidation jump; no verified negative shock.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found (no hack, outage or delisting); market calm after Saturday's short-squeeze rally.",
-      "source": "https://www.trendingtopics.eu/bitcoin-47000-dollars-ether-rally/"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
+      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     }
   },
   "events": [
