@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20T20:10:00Z",
-  "valid_until": "2026-12-21T01:10:00Z",
-  "summary": "Quiet Sunday with no verified shock news; BTC chops around $46-47K after a short squeeze and continued ETF outflows, extreme fear sentiment; US PCE/GDP due Wed Dec 23.",
-  "sources": ["Finwire/crypto.news", "The Daily Scout", "The Company Chronicle", "Particle", "USAGold", "Newsquawk"],
+  "updated": "2026-12-20T22:11:00Z",
+  "valid_until": "2026-12-21T03:11:00Z",
+  "summary": "Quiet Sunday evening with no verified shock news; BTC holds around $46K amid persistent ETF outflows and a strong dollar/5% yields; US PCE, durable goods and Q3 GDP due Wed Dec 23.",
+  "sources": ["TokenPost", "Liqwall", "MarketAlleys", "Kitco/Reuters", "Newsquawk", "Forklog", "The Company Chronicle", "Eurasia Business News"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"down", "reason":"No shock news over the weekend; strong dollar and hawkish Fed expectations remain the main headwind.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"},
-    "Silver": {"status":"green", "bias":"down", "reason":"No shock news; same dollar / Fed pressure as gold.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"},
-    "BTC":    {"status":"green", "bias":"down", "reason":"No verified shock; ~$46.3K after a ~$400M short squeeze faded, ETF outflows persist; OpenAI elliptic-curve paper does not threaten BTC keys.", "source":"https://finwire.io/news/crypto-news/bitcoin-price-slides-alongside-ethereum-and-xrp-amid-renewed-ai-security-fears-market-watch"},
-    "ETH":    {"status":"green", "bias":"down", "reason":"No ETH-specific negative news; ~$1,545, follows broad crypto weakness.", "source":"https://finwire.io/news/crypto-news/bitcoin-price-slides-alongside-ethereum-and-xrp-amid-renewed-ai-security-fears-market-watch"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; trading just under $60 with the market.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No Binance withdrawal issues; Dec 22 delistings do not affect tracked coins.", "source":"https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"},
+    "Gold":   {"status":"green", "bias":"down", "reason":"No weekend shock; strong dollar and ~5% US 10Y yield after the Dec 9 Fed hike remain headwinds.", "source":"https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"},
+    "Silver": {"status":"green", "bias":"down", "reason":"No shock news; same dollar / yield pressure as gold.", "source":"https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-20"},
+    "BTC":    {"status":"green", "bias":"down", "reason":"No verified shock; ~$46.4K, ETF outflows persist, only routine hourly liquidations (~$56M).", "source":"https://www.tokenpost.com/news/investing/79115"},
+    "ETH":    {"status":"green", "bias":"down", "reason":"No ETH-specific negative news; ~$1,545 following broad crypto weakness.", "source":"https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; ~$59 moving with the market.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No Binance withdrawal issues; Dec 22 delistings (GLMR, GNS, HEI, MOVR) do not affect tracked coins.", "source":"https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
@@ -17,9 +17,10 @@
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
   },
   "events": [
+    {"time":"2026-12-21T01:15:00Z", "name":"China Loan Prime Rate (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
     {"time":"2026-12-22T15:00:00Z", "name":"US Richmond Fed Index (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-23T13:30:00Z", "name":"US PCE Price Index (Nov)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-23T13:30:00Z", "name":"US GDP Q3 Final", "impact":"medium", "markets":["ALL"]},
+    {"time":"2026-12-23T13:30:00Z", "name":"US GDP Q3 (Update)", "impact":"medium", "markets":["ALL"]},
     {"time":"2026-12-23T13:30:00Z", "name":"US Durable Goods (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-23T15:00:00Z", "name":"US New Home Sales (Nov)", "impact":"medium", "markets":["Gold","Silver"]}
   ]
