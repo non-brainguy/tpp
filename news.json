@@ -1,127 +1,24 @@
 {
-  "updated": "2026-12-20T08:15:00Z",
-  "valid_until": "2026-12-20T13:15:00Z",
-  "summary": "Quiet Sunday: BTC steady near $46.4K after Friday's short squeeze, no verified shock news in crypto or metals; next major US data is Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
-  "sources": [
-    "CoinDesk",
-    "Cointelegraph",
-    "Sunday Guardian (BTC snapshot)",
-    "CoinTurk (Binance announcements)",
-    "BlockchainReporter",
-    "PeckShield/The Block (search)",
-    "Kitco (search)"
-  ],
+  "updated": "2026-12-20T10:20:00Z",
+  "valid_until": "2026-12-20T15:20:00Z",
+  "summary": "Quiet holiday-thinned weekend: no verified shock news; BTC drifts near $46.5K under a strong dollar, gold pressured by rising yields; US PCE/GDP due Wednesday.",
+  "sources": ["CoinDesk", "FX Leaders", "Newsquawk", "Trading Economics", "Mitrade", "CEO Economy"],
   "markets": {
-    "Gold": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Weekend, market closed; weekly loss on firm dollar and hawkish Fed outlook, no shock news.",
-      "source": "https://www.brecorder.com/news/amp/40453148"
-    },
-    "Silver": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Weekend, market closed; follows gold under firm-dollar pressure, no shock news.",
-      "source": "https://www.brecorder.com/news/amp/40453148"
-    },
-    "BTC": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Quiet Sunday near $46.4K holding Friday's short-squeeze gains; no verified shock news in last 6h.",
-      "source": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
-    },
-    "ETH": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Tracking BTC in quiet weekend trade; no verified negative shock.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-    },
-    "SOL": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "BNB": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "DOGE": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "AVAX": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "NEAR": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "LINK": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    },
-    "TRX": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22/25 removals cover only minor tokens); quiet weekend trading.",
-      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
-    }
+    "Gold":   {"status": "green", "bias": "down", "reason": "Dollar index near 21-month high and US yields near 5% weigh on gold; heading for second weekly loss, no shock news.", "source": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-outlook-december-18-2026"},
+    "Silver": {"status": "green", "bias": "down", "reason": "Follows gold lower on dollar strength; no specific shock news.", "source": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"},
+    "BTC":    {"status": "green", "bias": "neutral", "reason": "Pulled back to ~$46.5K after Friday's short-squeeze rally; strong dollar and thin holiday liquidity, no shock events.", "source": "https://www.fxleaders.com/news/2026/12/20/bitcoin-market-brief-dollar-strength-keeps-btc-below-47k-as-2026-winds-down/"},
+    "ETH":    {"status": "green", "bias": "neutral", "reason": "Trading near $1,550, slightly lower; no hacks or protocol issues reported.", "source": "https://www.coindesk.com/"},
+    "SOL":    {"status": "green", "bias": "neutral", "reason": "Small Hylo exploit ($9.9M) on Solana is minor and not network-level; SOL near $60.", "source": "https://www.coindesk.com/"},
+    "BNB":    {"status": "green", "bias": "neutral", "reason": "No significant BNB-specific news; Binance delistings this week do not involve tracked coins.", "source": ""},
+    "DOGE":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
+    "AVAX":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
+    "NEAR":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
+    "LINK":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
+    "TRX":    {"status": "green", "bias": "neutral", "reason": "Tether reserve scrutiny noted but no USDT depeg; TRX flat.", "source": "https://www.coindesk.com/"}
   },
   "events": [
-    {
-      "time": "2026-12-21T01:15:00Z",
-      "name": "China Loan Prime Rate (Dec)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-21T15:00:00Z",
-      "name": "Euro Area Flash Consumer Confidence (Dec)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-22T07:00:00Z",
-      "name": "UK GDP Q3 (final)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-22T15:00:00Z",
-      "name": "US Consumer Confidence (Dec)",
-      "impact": "medium",
-      "markets": [
-        "ALL"
-      ]
-    },
-    {
-      "time": "2026-12-23T13:30:00Z",
-      "name": "US Core PCE (Nov) & Q3 GDP (3rd est.), Durable Goods",
-      "impact": "high",
-      "markets": [
-        "ALL"
-      ]
-    }
+    {"time": "2026-12-21T01:15:00Z", "name": "China Loan Prime Rate (Dec)", "impact": "medium", "markets": ["Gold", "Silver"]},
+    {"time": "2026-12-22T15:00:00Z", "name": "US Richmond Fed Index (Dec)", "impact": "medium", "markets": ["Gold", "Silver"]},
+    {"time": "2026-12-23T13:30:00Z", "name": "US PCE Price Index (Nov) + Q3 GDP (final) + Durable Goods", "impact": "medium", "markets": ["ALL"]}
   ]
 }
