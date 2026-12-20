@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20T02:10:00Z",
-  "valid_until": "2026-12-20T07:10:00Z",
-  "summary": "Quiet Sunday overnight: crypto holds Friday's short-squeeze gains (BTC ~$47K) with no verified shock news; gold and silver closed the week lower on a firm dollar; next major data is US PCE/GDP on Dec 23.",
+  "updated": "2026-12-20T04:11:00Z",
+  "valid_until": "2026-12-20T09:11:00Z",
+  "summary": "Quiet Sunday: no verified shock news across crypto or metals; next major data is US Core PCE and Q3 GDP on Dec 23 at 13:30 UTC.",
   "sources": [
     "CoinDesk",
     "Cointelegraph",
     "Business Recorder (Reuters)",
-    "FXStreet",
-    "Binance announcements (via news)",
-    "ThriveInMarkets calendar"
+    "Bloomberg",
+    "ThriveInMarkets calendar",
+    "Binance delisting news (BlockchainReporter)"
   ],
   "markets": {
     "Gold": {
@@ -26,59 +26,77 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "BTC holding ~$47K after $313M short squeeze and end of ETF outflow streak; extreme fear keeps flows mixed, no shock news.",
+      "reason": "Quiet Sunday; BTC holding mid-$40Ks after Friday's short squeeze, no verified shock news.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "ETH holding gains after ~10% short-liquidation jump; no verified negative shock.",
+      "reason": "Holding Friday's short-squeeze gains; no verified negative shock.",
       "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings do not include it); market calm after Friday's short squeeze.",
-      "source": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      "reason": "No coin-specific negative news (no hack, outage or delisting; Binance Dec 22 delistings are GLMR/GNS/HEI/MOVR only); quiet weekend trading.",
+      "source": "https://blockchainreporter.net/binance-delist-glmr-gns-hei-movr/"
     }
   },
   "events": [
+    {
+      "time": "2026-12-21T01:15:00Z",
+      "name": "China Loan Prime Rate (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-21T15:00:00Z",
+      "name": "Euro Area Flash Consumer Confidence (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
     {
       "time": "2026-12-22T07:00:00Z",
       "name": "UK GDP Q3 (final)",
@@ -89,8 +107,16 @@
       ]
     },
     {
+      "time": "2026-12-22T15:00:00Z",
+      "name": "US Consumer Confidence (Dec)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
       "time": "2026-12-23T13:30:00Z",
-      "name": "US PCE inflation & Q3 GDP",
+      "name": "US Core PCE (Nov) & Q3 GDP (3rd est.), Durable Goods",
       "impact": "high",
       "markets": [
         "ALL"
