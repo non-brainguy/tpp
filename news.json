@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-20T10:20:00Z",
-  "valid_until": "2026-12-20T15:20:00Z",
-  "summary": "Quiet holiday-thinned weekend: no verified shock news; BTC drifts near $46.5K under a strong dollar, gold pressured by rising yields; US PCE/GDP due Wednesday.",
-  "sources": ["CoinDesk", "FX Leaders", "Newsquawk", "Trading Economics", "Mitrade", "CEO Economy"],
+  "updated": "2026-12-20T12:15:00Z",
+  "valid_until": "2026-12-20T17:15:00Z",
+  "summary": "Quiet holiday weekend with no verified shock news; BTC eases to ~$46.3K in extreme fear, OpenAI math-paper 'crypto security' chatter judged unfounded; US PCE/GDP due Wednesday.",
+  "sources": ["CoinDesk", "crypto.news", "FinanceFeeds", "FX Leaders", "Kitco/Reuters", "Newsquawk", "Trading Economics"],
   "markets": {
-    "Gold":   {"status": "green", "bias": "down", "reason": "Dollar index near 21-month high and US yields near 5% weigh on gold; heading for second weekly loss, no shock news.", "source": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-outlook-december-18-2026"},
-    "Silver": {"status": "green", "bias": "down", "reason": "Follows gold lower on dollar strength; no specific shock news.", "source": "https://ceoeconomy.com/article/markets-wrap-2026-12-18"},
-    "BTC":    {"status": "green", "bias": "neutral", "reason": "Pulled back to ~$46.5K after Friday's short-squeeze rally; strong dollar and thin holiday liquidity, no shock events.", "source": "https://www.fxleaders.com/news/2026/12/20/bitcoin-market-brief-dollar-strength-keeps-btc-below-47k-as-2026-winds-down/"},
-    "ETH":    {"status": "green", "bias": "neutral", "reason": "Trading near $1,550, slightly lower; no hacks or protocol issues reported.", "source": "https://www.coindesk.com/"},
-    "SOL":    {"status": "green", "bias": "neutral", "reason": "Small Hylo exploit ($9.9M) on Solana is minor and not network-level; SOL near $60.", "source": "https://www.coindesk.com/"},
-    "BNB":    {"status": "green", "bias": "neutral", "reason": "No significant BNB-specific news; Binance delistings this week do not involve tracked coins.", "source": ""},
+    "Gold":   {"status": "green", "bias": "down", "reason": "Weekend, market closed; strong dollar and high US yields kept gold under pressure into Friday, no shock news.", "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"},
+    "Silver": {"status": "green", "bias": "neutral", "reason": "Weekend, market closed; volatile week following the dollar, no specific shock news.", "source": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"},
+    "BTC":    {"status": "green", "bias": "down", "reason": "Eased ~1.6% to ~$46.3K in thin holiday trade; OpenAI elliptic-curve paper chatter does not threaten Bitcoin keys per reports; ETF outflow streak ended Friday.", "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"},
+    "ETH":    {"status": "green", "bias": "neutral", "reason": "Near $1,545, slightly lower; no hacks or protocol issues reported.", "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"},
+    "SOL":    {"status": "green", "bias": "neutral", "reason": "Just under $60; earlier Hylo ($9.9M) exploit is app-level, not a network issue.", "source": "https://www.coindesk.com/"},
+    "BNB":    {"status": "green", "bias": "neutral", "reason": "No significant BNB-specific news.", "source": ""},
     "DOGE":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "AVAX":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "NEAR":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
     "LINK":   {"status": "green", "bias": "neutral", "reason": "No significant coin-specific news.", "source": ""},
-    "TRX":    {"status": "green", "bias": "neutral", "reason": "Tether reserve scrutiny noted but no USDT depeg; TRX flat.", "source": "https://www.coindesk.com/"}
+    "TRX":    {"status": "green", "bias": "neutral", "reason": "Tether reserve scrutiny ongoing but USDT holds its peg; TRX flat near $0.28.", "source": "https://www.coindesk.com/"}
   },
   "events": [
     {"time": "2026-12-21T01:15:00Z", "name": "China Loan Prime Rate (Dec)", "impact": "medium", "markets": ["Gold", "Silver"]},
