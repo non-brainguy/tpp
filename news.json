@@ -1,58 +1,61 @@
 {
-  "updated": "2026-12-21T08:12:00Z",
-  "valid_until": "2026-12-21T13:12:00Z",
-  "summary": "No verified new shock against allowed directions; NEAR stays on caution after a weekend DoS attack on validators and DOGE after a $4.9M third-party bridge exploit; BTC is soft near $45.6K and gold is mixed ahead of US PCE on Wed Dec 23.",
+  "updated": "2026-12-21T10:12:00Z",
+  "valid_until": "2026-12-21T15:12:00Z",
+  "summary": "No verified new shock against allowed directions; NEAR stays on caution after a weekend DoS attack on validators and DOGE after a $4.9M third-party bridge exploit; BTC slipped to about $45.3K and gold is flat near $3,655 ahead of US PCE on Wed Dec 23.",
   "sources": [
-    "Reuters (via Business Recorder, Arab News)",
-    "The Block",
-    "CryptoSlate",
-    "CryptoTicker",
-    "KuCoin News",
+    "Reuters (via TradingView)",
+    "FXStreet",
     "Trading Economics",
-    "Coin Gabbar",
-    "WEEX",
-    "U.Today",
-    "IBTimes",
+    "Al Jazeera",
+    "CaptainAltcoin",
+    "TokenPost",
+    "Aktualita",
+    "ChainCatcher",
+    "PANews (search listing)",
+    "Cryptonomist",
+    "Kraken Status",
+    "DefiLlama",
     "Newsquawk",
-    "Investrade calendar",
-    "FinanceCalendar"
+    "Kriptofoni",
+    "FinanceCalendar",
+    "Bank of Japan"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$3,674 (+0.5%, early Asia) on a softer dollar and Middle East attacks, but 84% odds of a January Fed hike weigh; US PCE on Wed.",
-      "source": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
+      "reason": "Mixed flow: flat near $3,655; Hormuz ship attacks support, but ~84% odds of a January Fed hike and a 10-year yield near 5% weigh; US PCE on Wed.",
+      "source": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W045:0-gold-holds-steady-as-markets-await-inflation-data-for-fed-rate-clues/"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$43; softer dollar supports, 84% odds of a January Fed hike weigh; US PCE on Wed.",
-      "source": "https://tradingeconomics.com/commodity/silver"
+      "reason": "Mixed flow: flat near $42.7; ~84% odds of a January Fed hike weigh while investors wait for US PCE on Wed.",
+      "source": "https://www.fxstreet.com/news/silver-price-today-silver-broadly-unchanged-according-to-fxstreet-data-202612210935"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$45.6K at 04:52 UTC after a red weekly candle and $902M weekly spot ETF outflows, in thin holiday trading.",
-      "source": "https://cryptoticker.io/en/bitcoin-price-below-46000-red-weekly-candle/"
+      "reason": "No verified shock; ~$45.3K at 09:01 UTC (-2.8% in 24h) after $902M weekly spot ETF outflows, rate-hike worries and long liquidations.",
+      "source": "https://www.tokenpost.com/news/investing/79429"
     },
     "ETH": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No ETH network shock; ~$1.51K (-2.3%) with the market, while spot ETFs took in $48M last week.",
-      "source": "https://cryptoticker.io/en/bitcoin-price-below-46000-red-weekly-candle/"
+      "bias": "down",
+      "reason": "No ETH network shock found; ~$1.50K (-3.5% in 24h), falling with the market.",
+      "source": "https://captainaltcoin.com/heres-why-crypto-and-bitcoin-are-down-today/"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No network problem found; ~$59, moving with the market.",
-      "source": "https://blockchain.news/news/20261221-price-prediction-target-sol-standard-chartered-trims-its-2026-to"
+      "reason": "No network problem found; just below $59, moving with the market.",
+      "source": "https://captainaltcoin.com/heres-why-crypto-and-bitcoin-are-down-today/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No new shock; the last withdrawal limits from Binance's October hack were lifted Nov 26, and no current halt was found.",
-      "source": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/"
+      "reason": "No new BNB-specific shock or current withdrawal halt found.",
+      "source": ""
     },
     "DOGE": {
       "status": "yellow",
@@ -63,26 +66,26 @@
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific negative news found.",
-      "source": ""
+      "reason": "No negative news found; $5.93. REX-Osprey AVAX ETF registration took effect Dec 18, but no trading date is known.",
+      "source": "https://tokenpost.com/news/investing/79408"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS attack on validators slowed block production; two emergency patches shipped, no full outage or fund theft reported. Network-wide recovery not confirmed; ~$2.30 (-2.9%).",
-      "source": "https://www.coingabbar.com/en/near-dos-attack"
+      "reason": "Weekend DoS attack on validators slowed block production; two emergency patches shipped and one developer's node ran normally afterwards, but network-wide recovery is not confirmed.",
+      "source": "https://www.chaincatcher.com/en/article/2314411"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific negative news found.",
-      "source": ""
+      "reason": "No negative coin-specific news found; ~$7.85.",
+      "source": "https://en.cryptonomist.ch/2026/12/21/chainlink-price-s-rebound-faces-pivot-daily-december-21-2026"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified TRON network problem; Justin Sun's dispute over the USD1 stablecoin concerns USD1, not TRX.",
-      "source": "https://paragraph.com/@bscnalpha/bscn-debrief-justin-sun-tells-usd1-holders-to-run"
+      "reason": "No verified TRON network problem found.",
+      "source": ""
     }
   },
   "events": [
@@ -167,7 +170,7 @@
     },
     {
       "time": "2026-12-24T01:05:00Z",
-      "name": "BoJ Governor Ueda speech (carried over, not reconfirmed)",
+      "name": "BoJ Governor Ueda speech (date confirmed by BoJ, time not reconfirmed)",
       "impact": "medium",
       "markets": [
         "Gold",
