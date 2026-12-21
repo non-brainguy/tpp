@@ -1,60 +1,61 @@
 {
-  "updated": "2026-12-21T02:11:00Z",
-  "valid_until": "2026-12-21T07:11:00Z",
-  "summary": "No verified shock against allowed directions; gold and silver bounce about 0.5-1% as Iran steps up tanker attacks while a strong dollar and near-5% yields weigh, and crypto stays soft on ETF outflows; US PCE and Q3 GDP due Wed Dec 23.",
+  "updated": "2026-12-21T04:17:00Z",
+  "valid_until": "2026-12-21T09:17:00Z",
+  "summary": "No verified shock against allowed directions; NEAR is on caution after a weekend DoS attack on validators slowed block production and DOGE after a $4.9M third-party bridge exploit; gold and silver rebound on a softer dollar ahead of US PCE on Wed Dec 23.",
   "sources": [
-    "Reuters",
-    "The Nation Thailand",
-    "Goodreturns",
-    "Guardian Gold",
-    "crypto.news",
-    "CryptoTicker",
-    "Garliss economic calendar",
-    "FinancialJuice",
-    "LiteFinance"
+    "Reuters (via KFGO)",
+    "Business Recorder",
+    "Market Index",
+    "KuCoin News",
+    "PANews",
+    "TokenPost",
+    "NEAR status page",
+    "Blockonomi",
+    "Investrade calendar",
+    "Newsquawk"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$3,670 (+0.5%) amid escalating Iran tanker attacks, but dollar index up eight weeks, 10y yield ~4.99% and ~83% odds of a January Fed hike weigh.",
-      "source": "https://wtvbam.com/2026/12/20/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk/"
+      "reason": "Mixed flow: ~$3,674 (+0.5%) on a softer dollar and Iran tanker attacks, but 10y yield ~4.99% and ~84% odds of a January Fed hike weigh.",
+      "source": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: above $43 (~+1%) after two weekly losses; same strong-dollar and high-yield headwinds as gold.",
-      "source": "https://www.goodreturns.in/news/gold-rate-silver-rate-today-live-21-12-2026-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-prices-1555449.html"
+      "reason": "Mixed flow: ~$43.27 (+0.9%) on a softer dollar; same high-yield and Fed-hike headwinds as gold.",
+      "source": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$46.3K after weekend bounce to $47.5K faded, weekly spot ETF outflows $902M and quantum-security worries.",
-      "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+      "reason": "No verified shock; ~$46K, weekend bounce faded after $902M weekly spot ETF outflows.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No ETH-specific shock; ~$1,540, small weekly ETF inflows; Gala bridge exploit (~$5M) is token-specific.",
-      "source": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-21-crypto-briefing"
+      "reason": "No ETH network shock; ~$1.51-1.54K, drifting lower with BTC; recent bridge exploits are third-party.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No network problem found; ~$59.5, moving with the market. Gala token exploit is not a Solana network fault.",
-      "source": "https://cryptoticker.io/en/gala-games-bridge-hack-owner-key/"
+      "reason": "No network problem found; moving with the market.",
+      "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No current Binance withdrawal halt found; early-December disruption was resolved.",
-      "source": "https://www.cryptotimes.io/2026/12/01/binance-restores-crypto-withdrawals-after-brief-technical-disruption/"
+      "reason": "No current Binance withdrawal halt found; doge.gay exploit hit a third-party token on BNB Chain, not the chain itself.",
+      "source": ""
     },
     "DOGE": {
-      "status": "green",
+      "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific negative news found.",
-      "source": ""
+      "reason": "Third-party doge.gay bridge exploited for ~$4.9M; ~40M real DOGE left its reserves, but the Dogecoin network and native supply are unaffected.",
+      "source": "https://blockonomi.com/dogecoin-bridge-attacker-mints-2-septillion-tokens-in-seconds/"
     },
     "AVAX": {
       "status": "green",
@@ -63,10 +64,10 @@
       "source": ""
     },
     "NEAR": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No verified coin-specific negative news found.",
-      "source": ""
+      "status": "yellow",
+      "bias": "down",
+      "reason": "Weekend DoS attack on validators slowed block production; two emergency patches shipped, no full halt reported. Reports trace to one validator operator; full recovery not confirmed.",
+      "source": "https://www.tokenpost.com/news/technology/79232"
     },
     "LINK": {
       "status": "green",
@@ -93,7 +94,7 @@
     },
     {
       "time": "2026-12-21T23:50:00Z",
-      "name": "BoJ Meeting Minutes",
+      "name": "BoJ Meeting Minutes (Oct)",
       "impact": "medium",
       "markets": [
         "Gold",
@@ -136,7 +137,7 @@
     },
     {
       "time": "2026-12-23T13:30:00Z",
-      "name": "US Durable Goods (Nov) / Jobless Claims",
+      "name": "US Durable Goods Orders (Nov)",
       "impact": "medium",
       "markets": [
         "Gold",
