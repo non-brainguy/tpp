@@ -1,83 +1,80 @@
 {
-  "updated": "2026-12-21T16:12:11Z",
-  "valid_until": "2026-12-21T21:12:11Z",
-  "summary": "No verified new shock against allowed directions; BTC is weak near $45K on ETF outflows and rate-hike worries, NEAR and DOGE stay on caution, gold is near $3,637 as the 10-year yield tops 5% while Mideast attacks support, and US PCE is due Wed Dec 23.",
+  "updated": "2026-12-21T18:16:28Z",
+  "valid_until": "2026-12-21T23:16:28Z",
+  "summary": "No verified new shock against allowed directions; BTC slipped below $45K on ETF outflows and thin holiday trading, NEAR and DOGE stay on caution, gold and silver eased as the 10-year yield topped 5%, and US PCE is due Wed Dec 23.",
   "sources": [
-    "The Block",
-    "Yahoo Finance",
-    "Bloomberg via Energy Connects",
-    "Trading Economics",
-    "FXStreet",
-    "The Circuitry",
-    "The Company Chronicle",
     "crypto.news",
-    "CoinGabbar",
-    "ChainCatcher",
-    "Shattered",
+    "Cointelegraph",
+    "Kitco (headline)",
+    "Yahoo Finance",
+    "Reuters via Yahoo Finance (headline)",
+    "The Block (headline)",
+    "CoinGape",
+    "Crypto Times",
+    "Koin Bulteni",
     "CoinMarketCap",
-    "Investrade",
     "Newsquawk"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$3,637 (-1.1%) as the 10-year yield tops 5% and a January Fed hike is priced ~84%; Houthi strike on a Saudi port and Hormuz ship attacks support; US PCE on Wed.",
+      "reason": "Mixed flow: ~$3,637 (-1.1%) in the last readable quote (15:31 UTC); 10-year yield above 5% weighs, Iran/Houthi attacks in the Mideast support; US PCE on Wed.",
       "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$42.1 (-1.9%); stronger dollar, higher yields and Fed hike pricing weigh, no off-calendar shock; US PCE on Wed.",
-      "source": "https://tradingeconomics.com/commodity/silver"
+      "reason": "Eased with gold as Treasury yields breached 5%; no off-calendar shock found; US PCE on Wed.",
+      "source": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified new shock; ~$45.1K (-2.7%) after $902M weekly spot ETF outflows and rate-hike worries; Strategy bought 1,500 BTC last week.",
-      "source": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+      "reason": "No verified new shock; ~$44.9K (-4%) at ~18:00 UTC after $902M weekly spot ETF outflows, a failed hold above $47K and thin holiday trading.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock found; ~$1,483 at 13:22 UTC (-5.3%), falling with the market; a six-year dormant holder moved ~$152M in ETH to new addresses, no exchange deposit reported.",
-      "source": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
+      "reason": "No ETH network shock found; ~$1,480 (-4.4%), falling with the market; the ~$5M TAC bridge exploit is limited to a small TON-linked chain.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "SOL": {
       "status": "green",
       "bias": "down",
-      "reason": "No network problem found; ~$57.7 at 13:22 UTC (-5.5%), falling with the market.",
-      "source": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
+      "reason": "No network problem found; ~$57.2 (-4.7%), falling with the market.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "BNB": {
       "status": "green",
       "bias": "down",
-      "reason": "No new BNB-specific shock found; ~$438 at 13:22 UTC (-3.6%), falling with the market.",
-      "source": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
+      "reason": "No BNB-specific shock found; ~$438.6 (-2.9%), falling with the market.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday, Dogecoin blockchain itself not affected; DOGE down ~5.7% with the market.",
-      "source": "https://shattered.io/cross-chain-bridge-exploit-doge-gay-gala-4-9m-doge-3-5b-gala-minted-dec-21/"
+      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday; Dogecoin blockchain itself not affected.",
+      "source": "https://coingape.com/markets/dogecoin-price-forecast-amid-5-million-hacking-incident-on-doge-bridge/"
     },
     "AVAX": {
       "status": "green",
       "bias": "down",
-      "reason": "No negative coin-specific news found; ~$5.78 at 13:10 UTC (-5%), falling with the market.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+      "reason": "No negative coin-specific news found; market-wide weakness.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS attack slowed block production; two emergency patches shipped, but network-wide recovery is still not officially confirmed.",
-      "source": "https://www.coingabbar.com/en/near-dos-attack"
+      "reason": "Weekend DoS attack slowed but did not halt block production; patches shipped, network-wide recovery still not officially confirmed.",
+      "source": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
     },
     "LINK": {
       "status": "green",
       "bias": "down",
-      "reason": "No negative coin-specific news found; ~$7.72 at 13:10 UTC (-3.7%), falling with the market.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+      "reason": "No negative coin-specific news found; ~$7.64 (-3.7%), falling with the market.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "TRX": {
       "status": "green",
