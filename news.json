@@ -1,67 +1,65 @@
 {
-  "updated": "2026-12-21T14:12:22Z",
-  "valid_until": "2026-12-21T19:12:22Z",
-  "summary": "No verified new shock against allowed directions; crypto is down 3-6% with BTC near $45K and no single confirmed trigger, NEAR stays on caution because network-wide recovery is unconfirmed, DOGE after a $4.9M third-party bridge exploit; gold is near $3,630 and US PCE is due Wed Dec 23.",
+  "updated": "2026-12-21T16:12:11Z",
+  "valid_until": "2026-12-21T21:12:11Z",
+  "summary": "No verified new shock against allowed directions; BTC is weak near $45K on ETF outflows and rate-hike worries, NEAR and DOGE stay on caution, gold is near $3,637 as the 10-year yield tops 5% while Mideast attacks support, and US PCE is due Wed Dec 23.",
   "sources": [
+    "The Block",
     "Yahoo Finance",
-    "ChainCatcher",
-    "Al Jazeera",
-    "CoinDesk",
-    "Cointelegraph",
-    "crypto.news",
-    "TokenPost",
-    "CryptoTimes",
-    "Coin Insider",
+    "Bloomberg via Energy Connects",
+    "Trading Economics",
+    "FXStreet",
+    "The Circuitry",
     "The Company Chronicle",
-    "Kraken Status",
-    "Solana Status",
-    "U.Today",
-    "Kriptofoni",
-    "Newsquawk",
-    "Trading Economics"
+    "crypto.news",
+    "CoinGabbar",
+    "ChainCatcher",
+    "Shattered",
+    "CoinMarketCap",
+    "Investrade",
+    "Newsquawk"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: below $3,630 at 13:47 UTC (-0.85%); Hormuz ship attacks support, but Fed hike expectations and a 10-year yield near 5% weigh; US PCE on Wed.",
-      "source": "https://www.chaincatcher.com/en/article/2314560"
+      "reason": "Mixed flow: ~$3,637 (-1.1%) as the 10-year yield tops 5% and a January Fed hike is priced ~84%; Houthi strike on a Saudi port and Hormuz ship attacks support; US PCE on Wed.",
+      "source": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
     },
     "Silver": {
       "status": "yellow",
-      "bias": "neutral",
-      "reason": "Mixed flow: about $42.48 at 13:47 UTC (-1%); Fed hike expectations and high yields weigh while investors wait for US PCE on Wed.",
-      "source": "https://www.chaincatcher.com/en/article/2314560"
+      "bias": "down",
+      "reason": "~$42.1 (-1.9%); stronger dollar, higher yields and Fed hike pricing weigh, no off-calendar shock; US PCE on Wed.",
+      "source": "https://tradingeconomics.com/commodity/silver"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified new shock; ~$45.1K at 13:00 UTC (-3.1%) after $902M weekly spot ETF outflows and rate-hike worries; no single trigger confirmed.",
-      "source": "https://www.tokenpost.com/news/investing/79624"
+      "reason": "No verified new shock; ~$45.1K (-2.7%) after $902M weekly spot ETF outflows and rate-hike worries; Strategy bought 1,500 BTC last week.",
+      "source": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock found; ~$1,489 at 13:00 UTC (-4.4%), falling with the market; the $4.97M TAC bridge exploit is a third-party TON/TAC issue.",
-      "source": "https://www.tokenpost.com/news/investing/79624"
+      "reason": "No ETH network shock found; ~$1,483 at 13:22 UTC (-5.3%), falling with the market; a six-year dormant holder moved ~$152M in ETH to new addresses, no exchange deposit reported.",
+      "source": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
     },
     "SOL": {
       "status": "green",
       "bias": "down",
-      "reason": "No network problem found; ~$57.7 at 13:00 UTC (-4%), falling with the market.",
-      "source": "https://www.tokenpost.com/news/investing/79624"
+      "reason": "No network problem found; ~$57.7 at 13:22 UTC (-5.5%), falling with the market.",
+      "source": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
     },
     "BNB": {
       "status": "green",
       "bias": "down",
-      "reason": "No BNB-specific shock found; ~$439 at 13:00 UTC (-2.5%); Binance network removals from Dec 25 affect only five small tokens.",
-      "source": "https://www.tokenpost.com/news/investing/79624"
+      "reason": "No new BNB-specific shock found; ~$438 at 13:22 UTC (-3.6%), falling with the market.",
+      "source": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday, Dogecoin blockchain itself not affected; ~$0.048 (-4.3%) with the market.",
-      "source": "https://www.tokenpost.com/news/investing/79624"
+      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday, Dogecoin blockchain itself not affected; DOGE down ~5.7% with the market.",
+      "source": "https://shattered.io/cross-chain-bridge-exploit-doge-gay-gala-4-9m-doge-3-5b-gala-minted-dec-21/"
     },
     "AVAX": {
       "status": "green",
@@ -72,8 +70,8 @@
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS flood slowed block production; two emergency patches shipped and Figment resumed block production, but network-wide recovery is still unconfirmed.",
-      "source": "https://www.coininsider.org/news/near-emergency-security-patches-validator-attacks/"
+      "reason": "Weekend DoS attack slowed block production; two emergency patches shipped, but network-wide recovery is still not officially confirmed.",
+      "source": "https://www.coingabbar.com/en/near-dos-attack"
     },
     "LINK": {
       "status": "green",
@@ -84,8 +82,8 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified TRON network problem found.",
-      "source": "https://status.kraken.com/"
+      "reason": "No TRON outage found; ApeX paused its own USDT transfers on TRON on Dec 20, limited to that platform.",
+      "source": "https://coinmarketcap.com/cmc-ai/tron/latest-updates/"
     }
   },
   "events": [
@@ -142,15 +140,6 @@
       ]
     },
     {
-      "time": "2026-12-23T13:30:00Z",
-      "name": "US Initial Jobless Claims (some calendars list Dec 24)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
       "time": "2026-12-23T15:00:00Z",
       "name": "US New Home Sales (Nov)",
       "impact": "medium",
@@ -167,6 +156,15 @@
         "Gold",
         "Silver",
         "CRYPTO"
+      ]
+    },
+    {
+      "time": "2026-12-24T13:30:00Z",
+      "name": "US Initial Jobless Claims",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
       ]
     }
   ]
