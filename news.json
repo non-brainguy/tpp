@@ -1,98 +1,94 @@
 {
-  "updated": "2026-12-21T12:12:00Z",
-  "valid_until": "2026-12-21T17:12:00Z",
-  "summary": "No verified new shock against allowed directions; NEAR stays on caution because network-wide recovery from the weekend DoS flood is unconfirmed, and DOGE after a $4.9M third-party bridge exploit; BTC is soft near $45K, gold slipped to about $3,644 and US PCE is due Wed Dec 23.",
+  "updated": "2026-12-21T14:12:22Z",
+  "valid_until": "2026-12-21T19:12:22Z",
+  "summary": "No verified new shock against allowed directions; crypto is down 3-6% with BTC near $45K and no single confirmed trigger, NEAR stays on caution because network-wide recovery is unconfirmed, DOGE after a $4.9M third-party bridge exploit; gold is near $3,630 and US PCE is due Wed Dec 23.",
   "sources": [
     "Yahoo Finance",
-    "Reuters (via Business Recorder)",
-    "Trading Economics",
+    "ChainCatcher",
     "Al Jazeera",
+    "CoinDesk",
+    "Cointelegraph",
     "crypto.news",
-    "Koin Bulteni",
-    "CoinGape",
+    "TokenPost",
     "CryptoTimes",
+    "Coin Insider",
+    "The Company Chronicle",
     "Kraken Status",
+    "Solana Status",
+    "U.Today",
     "Kriptofoni",
-    "Newsquawk"
+    "Newsquawk",
+    "Trading Economics"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: $3,644 at 11:00 UTC (-0.8%); Hormuz ship attacks support, but ~84% odds of a January Fed hike and a 10-year yield near 5% weigh; US PCE on Wed.",
-      "source": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html"
+      "reason": "Mixed flow: below $3,630 at 13:47 UTC (-0.85%); Hormuz ship attacks support, but Fed hike expectations and a 10-year yield near 5% weigh; US PCE on Wed.",
+      "source": "https://www.chaincatcher.com/en/article/2314560"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: $42.71 at 11:00 UTC (-1.3%); Fed hike odds and high yields weigh while investors wait for US PCE on Wed.",
-      "source": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-december-21-110956047.html"
+      "reason": "Mixed flow: about $42.48 at 13:47 UTC (-1%); Fed hike expectations and high yields weigh while investors wait for US PCE on Wed.",
+      "source": "https://www.chaincatcher.com/en/article/2314560"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified new shock; near $45K after $902M weekly spot ETF outflows, rate-hike worries and ongoing quantum/AI security fears (no attack on Bitcoin shown).",
-      "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+      "reason": "No verified new shock; ~$45.1K at 13:00 UTC (-3.1%) after $902M weekly spot ETF outflows and rate-hike worries; no single trigger confirmed.",
+      "source": "https://www.tokenpost.com/news/investing/79624"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock found; near $1.5K, falling with the market.",
-      "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+      "reason": "No ETH network shock found; ~$1,489 at 13:00 UTC (-4.4%), falling with the market; the $4.97M TAC bridge exploit is a third-party TON/TAC issue.",
+      "source": "https://www.tokenpost.com/news/investing/79624"
     },
     "SOL": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No network problem found; around $58-59, moving with the market.",
-      "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html"
+      "bias": "down",
+      "reason": "No network problem found; ~$57.7 at 13:00 UTC (-4%), falling with the market.",
+      "source": "https://www.tokenpost.com/news/investing/79624"
     },
     "BNB": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No new BNB-specific shock or current withdrawal halt found; ~$445 at 06:15 UTC.",
-      "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html"
+      "bias": "down",
+      "reason": "No BNB-specific shock found; ~$439 at 13:00 UTC (-2.5%); Binance network removals from Dec 25 affect only five small tokens.",
+      "source": "https://www.tokenpost.com/news/investing/79624"
     },
     "DOGE": {
       "status": "yellow",
-      "bias": "neutral",
-      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday; the Dogecoin blockchain itself was not affected; ~$0.048.",
-      "source": "https://coingape.com/markets/dogecoin-price-forecast-amid-5-million-hacking-incident-on-doge-bridge/"
+      "bias": "down",
+      "reason": "Third-party doge.gay bridge exploited for ~$4.9M on Sunday, Dogecoin blockchain itself not affected; ~$0.048 (-4.3%) with the market.",
+      "source": "https://www.tokenpost.com/news/investing/79624"
     },
     "AVAX": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No negative coin-specific news found.",
-      "source": "https://status.kraken.com/"
+      "bias": "down",
+      "reason": "No negative coin-specific news found; ~$5.78 at 13:10 UTC (-5%), falling with the market.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS flood on validators slowed but did not halt block production; two emergency patches shipped, one patched validator ran normally, network-wide recovery not confirmed.",
-      "source": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
+      "reason": "Weekend DoS flood slowed block production; two emergency patches shipped and Figment resumed block production, but network-wide recovery is still unconfirmed.",
+      "source": "https://www.coininsider.org/news/near-emergency-security-patches-validator-attacks/"
     },
     "LINK": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No negative coin-specific news found.",
-      "source": "https://status.kraken.com/"
+      "bias": "down",
+      "reason": "No negative coin-specific news found; ~$7.72 at 13:10 UTC (-3.7%), falling with the market.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified TRON network problem found; ~$0.28 at 06:15 UTC.",
-      "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-december-21-2026-295626.html"
+      "reason": "No verified TRON network problem found.",
+      "source": "https://status.kraken.com/"
     }
   },
   "events": [
-    {
-      "time": "2026-12-21T13:30:00Z",
-      "name": "US Chicago Fed National Activity Index (Nov)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
     {
       "time": "2026-12-21T23:50:00Z",
       "name": "BoJ Meeting Minutes (Oct)",
@@ -147,7 +143,7 @@
     },
     {
       "time": "2026-12-23T13:30:00Z",
-      "name": "US Initial Jobless Claims",
+      "name": "US Initial Jobless Claims (some calendars list Dec 24)",
       "impact": "medium",
       "markets": [
         "Gold",
