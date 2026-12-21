@@ -1,24 +1,22 @@
 {
-  "updated": "2026-12-21T20:12:11Z",
-  "valid_until": "2026-12-22T01:12:11Z",
-  "summary": "No new verified shock against allowed directions since the last report; BTC holds near $45K after $902M weekly ETF outflows and is heading for a second straight annual loss, DOGE (third-party bridge exploit) and NEAR (weekend DoS slowdown) stay on caution, metals soft as 10-year yields top 5%, US PCE due Wed Dec 23.",
+  "updated": "2026-12-21T22:13:22Z",
+  "valid_until": "2026-12-22T03:13:22Z",
+  "summary": "No new verified shock in the last hours; BTC ~$45K under ETF outflows and holiday-thin trading, DOGE (third-party bridge exploit) and NEAR (weekend DoS slowdown) stay on caution, metals pressured by 5% 10-year yields vs. Middle East haven bid; US PCE/GDP due Wed Dec 23.",
   "sources": [
     "CoinDesk",
-    "Investing.com",
-    "Kitco (headline)",
-    "Yahoo Finance (headline)",
-    "TheReader.ai (Binance data)",
-    "Crypto Briefing",
+    "Yahoo Finance / Investing.com",
+    "Business Recorder (Reuters wire)",
     "Newsquawk (calendar)",
     "Trading Economics (calendar)",
-    "Cointelegraph"
+    "Cointelegraph",
+    "CoinStats (Binance delistings)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
       "reason": "Mixed flow: eased as the 10-year yield topped 5% ahead of Wednesday's PCE, while Iran/Houthi attacks in the Gulf and Red Sea keep a safe-haven bid; no new off-calendar shock.",
-      "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+      "source": "https://www.brecorder.com/news/40454677/gold-falls-as-yields-climb-on-rate-hike-bets"
     },
     "Silver": {
       "status": "yellow",
@@ -30,7 +28,7 @@
       "status": "green",
       "bias": "down",
       "reason": "No verified new shock; ~$44.8-45K (-3-4%) on $902M weekly spot ETF outflows, quantum-security worries and thin holiday trading; on track for first back-to-back annual loss.",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
     },
     "ETH": {
       "status": "green",
