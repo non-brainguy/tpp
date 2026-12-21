@@ -1,28 +1,156 @@
 {
-  "updated": "2026-12-21T00:12:00Z",
-  "valid_until": "2026-12-21T05:12:00Z",
-  "summary": "No verified shock news overnight; crypto drifts lower in thin weekend trade with extreme fear and BTC ETF outflows, while a 21-month-high dollar and hawkish Fed bets weigh on gold and silver; US PCE and Q3 GDP due Wed Dec 23.",
-  "sources": ["Kitco", "Cointelegraph", "The Sunday Crypto Desk", "The Company Chronicle", "Newsquawk", "Coin Alert News"],
+  "updated": "2026-12-21T02:11:00Z",
+  "valid_until": "2026-12-21T07:11:00Z",
+  "summary": "No verified shock against allowed directions; gold and silver bounce about 0.5-1% as Iran steps up tanker attacks while a strong dollar and near-5% yields weigh, and crypto stays soft on ETF outflows; US PCE and Q3 GDP due Wed Dec 23.",
+  "sources": [
+    "Reuters",
+    "The Nation Thailand",
+    "Goodreturns",
+    "Guardian Gold",
+    "crypto.news",
+    "CryptoTicker",
+    "Garliss economic calendar",
+    "FinancialJuice",
+    "LiteFinance"
+  ],
   "markets": {
-    "Gold":   {"status":"green", "bias":"down", "reason":"No shock news; dollar at a 21-month high and expectations of another Fed hike in January remain headwinds.", "source":"http://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high"},
-    "Silver": {"status":"green", "bias":"down", "reason":"No shock news; same strong-dollar / hawkish-rate pressure as gold.", "source":"http://www.kitco.com/news/article/2026-12-18/gold-and-silver-slide-us-dollar-rebounds-and-wall-street-extends-rally"},
-    "BTC":    {"status":"green", "bias":"down", "reason":"No verified shock; ~$46.5K, weekly spot ETF outflows ~$902M and Fear & Greed 13.", "source":"https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"},
-    "ETH":    {"status":"green", "bias":"neutral", "reason":"No ETH-specific negative news; ~$1,555, small ETF inflows, quantum-upgrade talk is long-term only.", "source":"https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; ~$60 moving with the market.", "source":"https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No Binance withdrawal issues; Dec 25 network support changes cover only small tokens.", "source":"https://coinalertnews.com/news/2026/12/18/binance-end-support-five-tokens"},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
+    "Gold": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Mixed flow: ~$3,670 (+0.5%) amid escalating Iran tanker attacks, but dollar index up eight weeks, 10y yield ~4.99% and ~83% odds of a January Fed hike weigh.",
+      "source": "https://wtvbam.com/2026/12/20/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk/"
+    },
+    "Silver": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Mixed flow: above $43 (~+1%) after two weekly losses; same strong-dollar and high-yield headwinds as gold.",
+      "source": "https://www.goodreturns.in/news/gold-rate-silver-rate-today-live-21-12-2026-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-prices-1555449.html"
+    },
+    "BTC": {
+      "status": "green",
+      "bias": "down",
+      "reason": "No verified shock; ~$46.3K after weekend bounce to $47.5K faded, weekly spot ETF outflows $902M and quantum-security worries.",
+      "source": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+    },
+    "ETH": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No ETH-specific shock; ~$1,540, small weekly ETF inflows; Gala bridge exploit (~$5M) is token-specific.",
+      "source": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-21-crypto-briefing"
+    },
+    "SOL": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No network problem found; ~$59.5, moving with the market. Gala token exploit is not a Solana network fault.",
+      "source": "https://cryptoticker.io/en/gala-games-bridge-hack-owner-key/"
+    },
+    "BNB": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No current Binance withdrawal halt found; early-December disruption was resolved.",
+      "source": "https://www.cryptotimes.io/2026/12/01/binance-restores-crypto-withdrawals-after-brief-technical-disruption/"
+    },
+    "DOGE": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No verified coin-specific negative news found.",
+      "source": ""
+    },
+    "AVAX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No verified coin-specific negative news found.",
+      "source": ""
+    },
+    "NEAR": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No verified coin-specific negative news found.",
+      "source": ""
+    },
+    "LINK": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No verified coin-specific negative news found.",
+      "source": ""
+    },
+    "TRX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No verified coin-specific negative news found.",
+      "source": ""
+    }
   },
   "events": [
-    {"time":"2026-12-21T01:15:00Z", "name":"China Loan Prime Rate (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
-    {"time":"2026-12-22T15:00:00Z", "name":"US Richmond Fed Index (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-23T13:30:00Z", "name":"US PCE Price Index (Nov)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-23T13:30:00Z", "name":"US GDP Q3 (Final)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-23T13:30:00Z", "name":"US Durable Goods (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-23T15:00:00Z", "name":"US New Home Sales (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-23T23:30:00Z", "name":"Tokyo CPI (Dec)", "impact":"medium", "markets":["Gold","Silver"]}
+    {
+      "time": "2026-12-21T13:30:00Z",
+      "name": "US Chicago Fed National Activity Index (Nov)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-21T23:50:00Z",
+      "name": "BoJ Meeting Minutes",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    },
+    {
+      "time": "2026-12-22T15:00:00Z",
+      "name": "US CB Consumer Confidence (Dec)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2026-12-22T15:00:00Z",
+      "name": "US Richmond Fed Index (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "name": "US PCE Price Index (Nov)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "name": "US GDP Q3 (Final)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "name": "US Durable Goods (Nov) / Jobless Claims",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-23T15:00:00Z",
+      "name": "US New Home Sales (Nov)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    }
   ]
 }
