@@ -1,61 +1,63 @@
 {
-  "updated": "2026-12-21T04:17:00Z",
-  "valid_until": "2026-12-21T09:17:00Z",
-  "summary": "No verified shock against allowed directions; NEAR is on caution after a weekend DoS attack on validators slowed block production and DOGE after a $4.9M third-party bridge exploit; gold and silver rebound on a softer dollar ahead of US PCE on Wed Dec 23.",
+  "updated": "2026-12-21T06:12:00Z",
+  "valid_until": "2026-12-21T11:12:00Z",
+  "summary": "No verified shock against allowed directions; NEAR stays on caution after a weekend DoS attack on validators and DOGE after a $4.9M third-party bridge exploit; crypto drifts lower while gold and silver are mixed ahead of US PCE on Wed Dec 23.",
   "sources": [
-    "Reuters (via KFGO)",
-    "Business Recorder",
-    "Market Index",
+    "CoinDesk",
+    "FXStreet",
+    "Trading Economics",
+    "Saxo",
+    "Goodreturns",
     "KuCoin News",
-    "PANews",
-    "TokenPost",
-    "NEAR status page",
-    "Blockonomi",
-    "Investrade calendar",
-    "Newsquawk"
+    "TechFlow",
+    "ChainCatcher",
+    "WEEX",
+    "Shattered.io",
+    "Finpip calendar",
+    "C. Scott Garliss calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$3,674 (+0.5%) on a softer dollar and Iran tanker attacks, but 10y yield ~4.99% and ~84% odds of a January Fed hike weigh.",
-      "source": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
+      "reason": "Mixed flow: ~$3,670 in early Asia; softer dollar and Middle East attacks (tankers, Houthi drone in Jeddah) support, 10y yield near 5% and ~84% odds of a January Fed hike weigh.",
+      "source": "https://www.fxstreet.com/news/swiss-franc-gains-as-us-dollar-loses-despite-hawkish-fed-signals-202612210548"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Mixed flow: ~$43.27 (+0.9%) on a softer dollar; same high-yield and Fed-hike headwinds as gold.",
-      "source": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data"
+      "reason": "Mixed flow: ~$42.9-43.3; same yield and Fed-hike headwinds as gold, partly offset by a softer dollar.",
+      "source": "https://tradingeconomics.com/commodity/silver"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$46K, weekend bounce faded after $902M weekly spot ETF outflows.",
-      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+      "reason": "No verified shock; ~$45.7K (-1.9%), drifting lower after $902M weekly spot ETF outflows.",
+      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No ETH network shock; ~$1.51-1.54K, drifting lower with BTC; recent bridge exploits are third-party.",
-      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+      "reason": "No ETH network shock; ~$1.51K (-2.4%) with the market, but spot ETFs ended an 11-week outflow streak (+$47.8M).",
+      "source": "https://www.kucoin.com/news/flash/ethereum-spot-etf-ends-11-week-net-outflow-with-47-83m-inflow-last-week"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No network problem found; moving with the market.",
-      "source": ""
+      "reason": "No network problem found; ~$59, moving with the market.",
+      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No current Binance withdrawal halt found; doge.gay exploit hit a third-party token on BNB Chain, not the chain itself.",
+      "reason": "No current Binance withdrawal halt found; the doge.gay exploit hit a third-party token on BNB Chain, not the chain itself.",
       "source": ""
     },
     "DOGE": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Third-party doge.gay bridge exploited for ~$4.9M; ~40M real DOGE left its reserves, but the Dogecoin network and native supply are unaffected.",
-      "source": "https://blockonomi.com/dogecoin-bridge-attacker-mints-2-septillion-tokens-in-seconds/"
+      "reason": "Third-party doge.gay bridge exploited for ~$4.9M; Dogecoin network and native supply are unaffected.",
+      "source": "https://shattered.io/cross-chain-bridge-exploit-doge-gay-gala-4-9m-doge-3-5b-gala-minted-dec-21/"
     },
     "AVAX": {
       "status": "green",
@@ -67,7 +69,7 @@
       "status": "yellow",
       "bias": "down",
       "reason": "Weekend DoS attack on validators slowed block production; two emergency patches shipped, no full halt reported. Reports trace to one validator operator; full recovery not confirmed.",
-      "source": "https://www.tokenpost.com/news/technology/79232"
+      "source": "https://www.chaincatcher.com/en/article/2314411"
     },
     "LINK": {
       "status": "green",
@@ -78,8 +80,8 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific negative news found.",
-      "source": ""
+      "reason": "No verified coin-specific negative news found. ~$0.27.",
+      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
     }
   },
   "events": [
@@ -145,12 +147,31 @@
       ]
     },
     {
+      "time": "2026-12-23T13:30:00Z",
+      "name": "US Initial Jobless Claims",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
       "time": "2026-12-23T15:00:00Z",
       "name": "US New Home Sales (Nov)",
       "impact": "medium",
       "markets": [
         "Gold",
         "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-24T01:05:00Z",
+      "name": "BoJ Governor Ueda speech",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
       ]
     }
   ]
