@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-21T22:13:22Z",
-  "valid_until": "2026-12-22T03:13:22Z",
-  "summary": "No new verified shock in the last hours; BTC ~$45K under ETF outflows and holiday-thin trading, DOGE (third-party bridge exploit) and NEAR (weekend DoS slowdown) stay on caution, metals pressured by 5% 10-year yields vs. Middle East haven bid; US PCE/GDP due Wed Dec 23.",
+  "updated": "2026-12-22T00:11:39Z",
+  "valid_until": "2026-12-22T05:11:39Z",
+  "summary": "No new verified shock overnight; BTC holds near $45K after Monday's sell-off and ETF outflows, gold near a three-week low (~$3,620) as 10-year yields stay above 5% and January Fed-hike bets rise; DOGE (bridge exploit) and NEAR (DoS slowdown) stay on caution ahead of Wednesday's US PCE/GDP.",
   "sources": [
+    "FXStreet",
+    "Bitcoin.com News",
     "CoinDesk",
-    "Yahoo Finance / Investing.com",
-    "Business Recorder (Reuters wire)",
-    "Newsquawk (calendar)",
-    "Trading Economics (calendar)",
-    "Cointelegraph",
-    "CoinStats (Binance delistings)"
+    "Crypto Times",
+    "CoinInsider",
+    "Coin Alert News (Binance notices)",
+    "Newsquawk / Trading Economics (calendar)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
-      "bias": "neutral",
-      "reason": "Mixed flow: eased as the 10-year yield topped 5% ahead of Wednesday's PCE, while Iran/Houthi attacks in the Gulf and Red Sea keep a safe-haven bid; no new off-calendar shock.",
-      "source": "https://www.brecorder.com/news/40454677/gold-falls-as-yields-climb-on-rate-hike-bets"
+      "bias": "down",
+      "reason": "Near a three-week low (~$3,620) as the 10-year yield holds above 5% and markets price ~83% odds of a January Fed hike; Gulf tensions give only limited haven support; PCE Wednesday.",
+      "source": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Eased with gold as Treasury yields breached 5%; no off-calendar shock found; US PCE on Wed.",
+      "reason": "Pressured with gold by >5% Treasury yields and Fed-hike bets; no off-calendar shock; US PCE Wednesday.",
       "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified new shock; ~$44.8-45K (-3-4%) on $902M weekly spot ETF outflows, quantum-security worries and thin holiday trading; on track for first back-to-back annual loss.",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+      "reason": "No verified shock; ~$45K after dipping to $44.7K on ~$270M liquidations and ~$1B weekly spot ETF outflows; thin holiday trading.",
+      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock; ~$1,475 (-3 to -4%) with the market, though spot ETH ETFs ended an 11-week outflow streak.",
-      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
+      "reason": "No ETH network shock; ~$1,480 (-3.6%) falling with the market.",
+      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
     },
     "SOL": {
       "status": "green",
       "bias": "down",
-      "reason": "No network problem found; ~$57 (-4 to -5%), falling with the market.",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      "reason": "No network problem found; ~$58 (-2%), falling with the market.",
+      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
     },
     "BNB": {
       "status": "green",
       "bias": "down",
-      "reason": "No BNB-specific shock found; Binance delistings on Dec 22 (GLMR, GNS, HEI, MOVR) do not involve tracked coins; market-wide weakness.",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      "reason": "No BNB-specific shock; recent Binance delistings/network removals (GLMR, GNS, HEI, MOVR; EUL on BSC) do not involve BNB itself; market-wide weakness.",
+      "source": "https://coinalertnews.com/news/2026/12/18/binance-end-support-five-tokens"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party Dogecoin bridge exploited for ~$5M (attacker minted fake bridged DOGE); Dogecoin blockchain itself not affected; DOGE ~-3%.",
+      "reason": "Third-party Dogecoin bridge exploit (~$5M) still on watch; Dogecoin chain itself unaffected; no new update found this run; DOGE ~$0.048 (-2%).",
       "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
     },
     "AVAX": {
@@ -63,8 +63,8 @@
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS attack slowed but did not halt block production; patches shipped, no new update found this run and full recovery not officially confirmed.",
-      "source": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
+      "reason": "Weekend DoS attack slowed block production; emergency patches shipped and some validators recovered, but full network recovery still not officially confirmed.",
+      "source": "https://www.coininsider.org/news/near-emergency-security-patches-validator-attacks/"
     },
     "LINK": {
       "status": "green",
@@ -75,21 +75,11 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No TRON outage found; ~$0.27 (-0.3%), holding up better than the market.",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      "reason": "No TRON outage found; ~$0.28 (-1%), holding up better than the market.",
+      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
     }
   },
   "events": [
-    {
-      "time": "2026-12-21T23:50:00Z",
-      "name": "BoJ Meeting Minutes (Oct)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver",
-        "CRYPTO"
-      ]
-    },
     {
       "time": "2026-12-22T15:00:00Z",
       "name": "US CB Consumer Confidence (Dec)",
