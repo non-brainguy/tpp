@@ -1,41 +1,39 @@
 {
-  "updated": "2026-12-22T02:11:36Z",
-  "valid_until": "2026-12-22T07:11:36Z",
-  "summary": "No new verified shock in the last hours; BTC holds near $45K after ~$1B weekly spot ETF outflows, gold stays near $3,600 under >5% 10-year yields and January Fed-hike bets; DOGE (third-party bridge exploit) and NEAR (DoS slowdown) remain on caution ahead of Wednesday's US PCE/GDP.",
+  "updated": "2026-12-22T04:11:44Z",
+  "valid_until": "2026-12-22T09:11:44Z",
+  "summary": "No new verified shock in the last hours; BTC ~$45K and ETH ~$1,490 drift lower in thin holiday trade, gold ~$3,600 and silver below $42 pressured by >5% 10-year yields and ~83% January Fed-hike odds; DOGE (third-party bridge exploit) and NEAR (DoS slowdown) stay on caution ahead of Wednesday's US PCE/GDP.",
   "sources": [
     "FXStreet",
-    "Crypto.news",
-    "Blockchain.News",
-    "Kitco",
+    "KuCoin News (daily market report)",
+    "ForkLog",
+    "Investinglive",
     "CoinDesk",
-    "The Block",
-    "Newsquawk",
-    "Coin Alert News (Binance notices)"
+    "Cointelegraph"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Near $3,600 (three-week low) as the 10-year yield holds above 5% and January Fed-hike bets rise; Hormuz tensions give limited support; PCE Wednesday.",
+      "reason": "Slightly above $3,600 near an 18-day low as the 10-year yield holds above 5% and January hike odds ~83%; ongoing Hormuz ship strikes give limited support; PCE Wednesday.",
       "source": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Pressured with gold by >5% Treasury yields and Fed-hike bets; no off-calendar shock; US PCE Wednesday.",
-      "source": "http://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+      "reason": "~$41.70, below $42 for a third session as the 10-year yield stays above 5% and January Fed-hike odds ~83%; no off-calendar shock; US PCE Wednesday.",
+      "source": "https://fxstreet.com/news/silver-price-forecast-xag-usd-falls-below-4200-as-10-year-us-yield-remains-above-5-202612220401"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$45K after failing to hold $47K, ~$900M-1B weekly spot ETF outflows; thin holiday trading.",
-      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
+      "reason": "No verified shock; ~$45K (-3% daily), weak after recent spot ETF outflows; thin holiday trading.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock; ~$1,480, falling with the market.",
-      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
+      "reason": "No ETH network shock; ~$1,490 (-3%), falling with the market.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     },
     "SOL": {
       "status": "green",
@@ -52,8 +50,8 @@
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party Dogecoin bridge exploit (~$5M) still on watch; Dogecoin chain itself unaffected; no new update found this run; DOGE ~$0.048 (-2%).",
-      "source": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      "reason": "Third-party doge.gay bridge exploit (~$4.9M unbacked DOGE minted) still on watch; Dogecoin chain itself unaffected; no new update this run.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
     },
     "AVAX": {
       "status": "green",
