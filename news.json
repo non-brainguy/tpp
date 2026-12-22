@@ -1,83 +1,82 @@
 {
-  "updated": "2026-12-22T20:15:00Z",
-  "valid_until": "2026-12-23T01:15:00Z",
-  "summary": "No new verified shock; gold at 3-week low (~$3,585) and silver -2.5% on 5% 10y yield and Jan Fed-hike bets despite ongoing Iran-Gulf tensions; crypto weak on BTC ETF outflows; US PCE and final Q3 GDP due Wed 13:30 UTC.",
+  "updated": "2026-12-22T22:15:00Z",
+  "valid_until": "2026-12-23T03:15:00Z",
+  "summary": "No verified shock; crypto rebounded late Tuesday (BTC ~$47-48k) after an Anthropic cryptography research note eased quantum fears, while gold (~$3,590) and silver stay weak on 5% 10y yields and Jan Fed-hike bets; US PCE and final Q3 GDP due Wed 13:30 UTC.",
   "sources": [
-    "Kitco",
-    "FXStreet",
     "CoinDesk",
-    "IG",
-    "The Company Chronicle",
-    "Seoul Economic Daily",
-    "Fox News",
-    "Finviz/Trading Economics (calendar)"
+    "Bitbo",
+    "BBN Times",
+    "FX Leaders",
+    "Kitco",
+    "Newsquawk (calendar)",
+    "Cointelegraph"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Gold ~$3,580-3,590, 3-week low, on 10y yield >5% and ~85% odds of Jan Fed hike; ongoing Iran war (IRGC strike on US base in Kuwait) adds safe-haven support but no new shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "Gold near $3,590, 3-week low, pressured by 10y yield ~5% and >80% odds of Jan Fed hike; Iran-Gulf tensions give some support but no new shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Silver ~-2.5% near $41 with gold on rising yields and Fed hike bets. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "Silver ~-2.5% near $41 with gold on rising yields, strong dollar (DXY ~106) and Fed hike bets. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike"
     },
     "BTC": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "BTC ~$45k, spot ETF outflows Mon (~-$217M), new US chip curbs on China weigh on risk; no exchange hack/stablecoin shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
+      "bias": "neutral",
+      "reason": "BTC jumped ~5-7% to ~$47-48k after Anthropic quantum/crypto research note eased encryption fears, offsetting Monday ETF outflows (~-$217M); no hack/stablecoin shock. Post-news spikes tend to partially reverse. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "ETH": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "ETH ~$1,465-1,480; ether ETFs third straight inflow day, but Bitmine reportedly paused buying; no ETH-specific shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "ETH rebounded to ~$1,560 with BTC; ether ETFs saw inflows; no ETH-specific shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "SOL": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "SOL ~$57, -1.2% 24h; No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "bias": "neutral",
+      "reason": "SOL ~$62 after late rebound; SOL Strategies sold ~70k SOL (~$4M) to repay debt (minor). No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "BNB": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "AVAX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "LINK": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     },
     "TRX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found); market weak with BTC ~45k and spot BTC ETF outflows. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found); crypto rebounded late Tue with BTC back near $47-48k. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
     }
   },
   "events": [
@@ -107,11 +106,31 @@
       ]
     },
     {
+      "time": "2026-12-23T23:30:00Z",
+      "name": "Japan Tokyo CPI (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-24T13:30:00Z",
+      "name": "US Initial Jobless Claims",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    },
+    {
       "time": "2026-12-25T08:00:00Z",
       "name": "Deribit BTC options expiry (~$9.9B)",
       "impact": "medium",
       "markets": [
-        "CRYPTO"
+        "BTC",
+        "ETH"
       ]
     }
   ]
