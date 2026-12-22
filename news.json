@@ -1,40 +1,42 @@
 {
-  "updated": "2026-12-22T10:11:00Z",
-  "valid_until": "2026-12-22T15:11:00Z",
-  "summary": "No new verified shock: BTC ranges near $45K (low ~$44.8K) and ETH ~$1,450 (-4.6%) amid ETF outflows, a firm dollar (DXY ~106.3) and >80% January Fed-hike odds, while gold (~$3,600) and silver stay pressured by a 10-year yield above 5%; Iran blockade rhetoric is ongoing, NEAR DoS and DOGE bridge exploit remain on caution ahead of Wednesday's US PCE/GDP.",
+  "updated": "2026-12-22T12:15:00Z",
+  "valid_until": "2026-12-22T17:15:00Z",
+  "summary": "No new verified shock in the last hours: BTC holds near $45K (Fear & Greed 12) after renewed ETF outflows, ETH ~$1,450, while gold (~$3,617) and silver (~$42) stay pressured by a 10-year yield above 5% and ~85% January Fed-hike odds; NEAR DoS aftermath and a DOGE-knockoff bridge exploit stay on caution ahead of Wednesday's US PCE/GDP.",
   "sources": [
     "CoinDesk",
     "FXStreet",
-    "Cryptonews",
-    "FX Leaders",
+    "FinanceFeeds",
+    "Cointelegraph",
     "Kitco",
-    "Al Jazeera",
+    "Newscord",
+    "Cryptonomist",
+    "KuCoin News",
     "ActionForex calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Near $3,600 (3-week low) as 10Y yield >5% and DXY ~106.3 weigh; Iran blockade rhetoric ongoing but no new shock; US PCE Wed 13:30 UTC.",
-      "source": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+      "reason": "Closed ~$3,617 (-1.1%) as 10Y yield >5% and ~85% Jan Fed-hike odds weigh; no new shock; US PCE Wed 13:30 UTC.",
+      "source": "https://newscord.org/article/gold-and-silver-fall-as-us-treasury-yields-top-5--Story_20261222_GoldFundSlips08asUSYa1e86c90"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Down two days with gold under rising yields and a strong dollar; no off-calendar shock.",
+      "reason": "~$42 (-1.9%) with gold under rising yields; no off-calendar shock.",
       "source": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; range-bound near $45K after dipping to ~$44.8K on ETF outflows and hike bets; ~$10-12B options expiry Dec 25 in thin holiday trade.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
+      "reason": "No verified shock; ~$44.8-45K after ETF outflows ($115-217M Mon) and extreme fear; Dec 25 options expiry in thin holiday trade.",
+      "source": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No network shock; ~-4.6% to ~$1,450, below key moving averages.",
-      "source": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce/"
+      "reason": "No network shock; ~$1,450 below key EMAs; ether ETFs saw small inflows.",
+      "source": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
     },
     "SOL": {
       "status": "green",
@@ -45,13 +47,13 @@
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Little changed; Binance delistings (GLMR, GNS, HEI, MOVR) do not involve BNB.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "Little changed; only a small MYTHToken exploit on BNB Chain (~$0.8M), not BNB itself; Binance delistings don't involve BNB.",
+      "source": "https://en.cryptonomist.ch/2026/12/22/cryptocurrency-hack-weekend/"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party doge.gay bridge exploit (~$4.9M fake DOGE minted, Dec 20) still on watch; Dogecoin chain unaffected; DOGE -3% with market.",
+      "reason": "Weekend Dogecoin-knockoff bridge exploit (~$2-5M) still on watch; Dogecoin chain itself unaffected; weak with market.",
       "source": "https://coinalertnews.com/news/2026/12/20/fake-doge-bridge-exploit-millions"
     },
     "AVAX": {
@@ -63,8 +65,8 @@
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS attack slowed block production; emergency patches deployed, no confirmed full-recovery update found.",
-      "source": "https://www.kucoin.com/news/flash/near-network-faces-dos-attacks-over-weekend-emergency-patches-deployed"
+      "reason": "Weekend validator DoS slowed blocks; two CODE_RED patches shipped, no confirmed full-recovery report found.",
+      "source": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
     },
     "LINK": {
       "status": "green",
