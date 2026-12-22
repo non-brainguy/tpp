@@ -1,80 +1,81 @@
 {
-  "updated": "2026-12-22T16:10:00Z",
-  "valid_until": "2026-12-22T21:10:00Z",
-  "summary": "No verified shock news; gold broke below $3,600 and silver fell ~2.5% as 10y yield tops 5% and Fed-hike bets persist, crypto weak on ETF outflows; US PCE and final Q3 GDP due Wed 13:30 UTC.",
+  "updated": "2026-12-22T18:15:00Z",
+  "valid_until": "2026-12-22T23:15:00Z",
+  "summary": "No verified shock news; gold near 3-week low (~$3,585) and silver -2.5% on 5% 10y yield, strong dollar and Jan Fed-hike bets, crypto weak on ETF outflows (F&G 12); US PCE and final Q3 GDP due Wed 13:30 UTC.",
   "sources": [
-    "Kitco (headline)",
-    "FX Leaders",
+    "Kitco/Reuters",
     "IG",
-    "Cointelegraph",
-    "Trading Economics",
-    "PeckShield (via Cryptonews)"
+    "FinanceFeeds",
+    "The Crypto Basic",
+    "FXStreet",
+    "FinancialJuice",
+    "Wikipedia (Binance hack status)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Gold below $3,600 on 10y yield >5%, DXY near 21-month high and Jan Fed-hike bets; no geopolitical shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+      "reason": "Spot gold ~$3,585, lowest since Dec 2, on DXY near 21-month high, 10y yield >5% and ~85% odds of Jan Fed hike; no geopolitical shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Silver down ~2.5% with gold on rising yields and strong dollar. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+      "reason": "Silver down ~2.5% near $41 with gold on rising yields and strong dollar. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.kitco.com/news/off-the-wire/2026-12-22/gold-extends-losses-dollar-firms-ahead-us-inflation-data"
     },
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Spot BTC ETF outflows (~$217M Mon, ~$902M last week, ~$7.7B YTD); no hack/exchange shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "BTC ~$45k after spot ETF outflows resumed Monday (Dec ~-$1.8B); no hack/exchange shock (Binance Oct hack is old news). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "ETH": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "ETH weak with market; no verified ETH-specific shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
+      "reason": "ETH back near $1,500, ether funds third straight inflow day; no ETH-specific shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/"
     },
     "SOL": {
       "status": "yellow",
       "bias": "down",
-      "reason": "SOL spot ETFs saw net outflows; no outage or hack. No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
-      "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
+      "reason": "SOL slipped to ~$58; whale reportedly moved 540k SOL to exchanges (single source); no outage or hack. No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://thecryptobasic.com/2026/12/22/crypto-price-analysis-eth-xrp-ondo-sol-and-hbar-dec-22-xrp-falls-as-buyers-fail-to-hold-76-cents-solana-slips-to-57-9-ondo-falls-22-as-ethereum-regains-1500/"
     },
     "BNB": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "AVAX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "LINK": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     },
     "TRX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
       "source": "https://www.ig.com/uk/news/bitcoin-price-struggles-near-45-000-as-etf-outflows-deepen-bearish-pressure-261222"
     }
   },
