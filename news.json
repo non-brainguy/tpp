@@ -1,21 +1,22 @@
 {
-  "updated": "2026-12-22T00:11:39Z",
-  "valid_until": "2026-12-22T05:11:39Z",
-  "summary": "No new verified shock overnight; BTC holds near $45K after Monday's sell-off and ETF outflows, gold near a three-week low (~$3,620) as 10-year yields stay above 5% and January Fed-hike bets rise; DOGE (bridge exploit) and NEAR (DoS slowdown) stay on caution ahead of Wednesday's US PCE/GDP.",
+  "updated": "2026-12-22T02:11:36Z",
+  "valid_until": "2026-12-22T07:11:36Z",
+  "summary": "No new verified shock in the last hours; BTC holds near $45K after ~$1B weekly spot ETF outflows, gold stays near $3,600 under >5% 10-year yields and January Fed-hike bets; DOGE (third-party bridge exploit) and NEAR (DoS slowdown) remain on caution ahead of Wednesday's US PCE/GDP.",
   "sources": [
     "FXStreet",
-    "Bitcoin.com News",
+    "Crypto.news",
+    "Blockchain.News",
+    "Kitco",
     "CoinDesk",
-    "Crypto Times",
-    "CoinInsider",
-    "Coin Alert News (Binance notices)",
-    "Newsquawk / Trading Economics (calendar)"
+    "The Block",
+    "Newsquawk",
+    "Coin Alert News (Binance notices)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Near a three-week low (~$3,620) as the 10-year yield holds above 5% and markets price ~83% odds of a January Fed hike; Gulf tensions give only limited haven support; PCE Wednesday.",
+      "reason": "Near $3,600 (three-week low) as the 10-year yield holds above 5% and January Fed-hike bets rise; Hormuz tensions give limited support; PCE Wednesday.",
       "source": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
     },
     "Silver": {
@@ -27,14 +28,14 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$45K after dipping to $44.7K on ~$270M liquidations and ~$1B weekly spot ETF outflows; thin holiday trading.",
-      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+      "reason": "No verified shock; ~$45K after failing to hold $47K, ~$900M-1B weekly spot ETF outflows; thin holiday trading.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock; ~$1,480 (-3.6%) falling with the market.",
-      "source": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+      "reason": "No ETH network shock; ~$1,480, falling with the market.",
+      "source": "https://crypto.news/bitcoin-price-45000-christmas-rally-bull-trap"
     },
     "SOL": {
       "status": "green",
