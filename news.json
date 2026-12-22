@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-22T06:11:50Z",
-  "valid_until": "2026-12-22T11:11:50Z",
-  "summary": "No new verified shock overnight; BTC stalls near $45.5K with ETH ~$1,460-1,500 in thin holiday trade after ~$902M weekly ETF outflows, while gold (~$3,598) and silver stay pressured by a 5% 10-year yield, DXY ~106.3 and >80% January Fed-hike odds; DOGE bridge exploit and NEAR DoS remain on caution ahead of Wednesday's US PCE/GDP.",
+  "updated": "2026-12-22T08:12:00Z",
+  "valid_until": "2026-12-22T13:12:00Z",
+  "summary": "No new verified shock: BTC slipped below $45K (~$44.8K) and ETH to ~$1,450 on continued spot ETF outflows ($216.7M Monday) and a firm dollar, while gold (~$3,600, near a 3-week low) and silver (<$42) stay pressured by a 10-year yield above 5% and ~83% January Fed-hike odds; NEAR DoS and DOGE bridge exploit stay on caution ahead of Wednesday's US PCE/GDP.",
   "sources": [
     "CoinDesk",
-    "FX Leaders",
-    "KuCoin News (daily market report)",
-    "ForkLog",
-    "Reuters (via Investing.com)"
+    "Investing.com",
+    "FXStreet",
+    "The Crypto Basic",
+    "ActionForex calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$3,598 (-0.35%), second down day as the 10-year yield closed at 5.008% and DXY nears a 21-month high; >80% January hike odds; US PCE Wednesday.",
-      "source": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+      "reason": "Near a 3-week low around $3,600 as DXY ~106.25 and ~83% January hike odds weigh; no off-calendar shock; US PCE Wednesday 13:30 UTC.",
+      "source": "https://fxstreet.com/news/forex-today-us-dollar-holds-firm-on-fed-rate-hike-bets-markets-await-us-adp-employment-data-202612220654"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Down for a second day alongside gold on high yields, firm dollar and Fed-hike odds; no off-calendar shock; US PCE Wednesday.",
-      "source": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+      "reason": "Below $42 with the 10-year US yield above 5%; moving with gold; no off-calendar shock.",
+      "source": "https://fxstreet.com/news/silver-price-forecast-xag-usd-falls-below-4200-as-10-year-us-yield-remains-above-5-202612220401"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "No verified shock; ~$45.5K flat, third lower high since Dec 9, ~$902M spot ETF outflows last week; $9.9B options expiry Dec 25.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No verified shock; slipped below $45K (~$44.8K, -2%) on $216.7M Monday ETF outflows; ~$10-12B options expiry Dec 25 in thin holiday trade.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550"
     },
     "ETH": {
       "status": "green",
       "bias": "down",
-      "reason": "No ETH network shock; down 1-4% to ~$1,460-1,500; early buyer moved ~100K ETH to new addresses (no sale reported).",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No network shock; down ~3-4% to ~$1,450 with the market, though ETH ETFs logged a third day of inflows.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550"
     },
     "SOL": {
       "status": "green",
       "bias": "down",
-      "reason": "No network problem found; down 1-2% with the market.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No outage found; down ~4% with the market.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Little changed; recent Binance delistings (GLMR, GNS, HEI, MOVR) do not involve BNB.",
+      "reason": "Little changed; Binance delistings (GLMR, GNS, HEI, MOVR) do not involve BNB.",
       "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Third-party doge.gay bridge exploit (~$4.9M unbacked DOGE minted) still on watch; Dogecoin chain itself unaffected; no new update.",
-      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
+      "reason": "Third-party doge.gay bridge exploit (~$4.9M fake DOGE minted, Dec 20) still on watch; Dogecoin chain unaffected; DOGE -3% with market.",
+      "source": "https://coinalertnews.com/news/2026/12/20/fake-doge-bridge-exploit-millions"
     },
     "AVAX": {
       "status": "green",
       "bias": "down",
-      "reason": "No negative coin-specific news found; market-wide weakness.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No coin-specific negative news found; market-wide weakness.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Weekend DoS attack slowed block production; emergency patches shipped but full network recovery still not officially confirmed.",
+      "reason": "Weekend DoS attack slowed block production; emergency patches deployed, no confirmed full-recovery update found.",
       "source": "https://www.kucoin.com/news/flash/near-network-faces-dos-attacks-over-weekend-emergency-patches-deployed"
     },
     "LINK": {
       "status": "green",
       "bias": "down",
-      "reason": "No negative coin-specific news found; falling with the market.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No coin-specific negative news found; falling with the market.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No TRON outage found; little changed, holding up better than the market.",
+      "reason": "No TRON outage found; little changed.",
       "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
     }
   },
@@ -87,17 +87,18 @@
       ]
     },
     {
-      "time": "2026-12-22T15:00:00Z",
-      "name": "US Richmond Fed Index (Dec)",
+      "time": "2026-12-22T23:50:00Z",
+      "name": "BoJ Meeting Minutes",
       "impact": "medium",
       "markets": [
         "Gold",
-        "Silver"
+        "Silver",
+        "CRYPTO"
       ]
     },
     {
       "time": "2026-12-23T13:30:00Z",
-      "name": "US PCE Price Index (Nov)",
+      "name": "US PCE Price Index / Personal Income & Spending (Nov)",
       "impact": "medium",
       "markets": [
         "ALL"
@@ -130,16 +131,6 @@
       ]
     },
     {
-      "time": "2026-12-24T01:05:00Z",
-      "name": "BoJ Governor Ueda speech (time not reconfirmed)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver",
-        "CRYPTO"
-      ]
-    },
-    {
       "time": "2026-12-24T13:30:00Z",
       "name": "US Initial Jobless Claims",
       "impact": "medium",
@@ -149,8 +140,18 @@
       ]
     },
     {
+      "time": "2026-12-24T23:30:00Z",
+      "name": "Tokyo CPI (Dec) / Japan Unemployment",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    },
+    {
       "time": "2026-12-25T08:00:00Z",
-      "name": "Deribit BTC options expiry (~$9.9B)",
+      "name": "Deribit BTC/ETH options expiry (~$10-12B)",
       "impact": "medium",
       "markets": [
         "BTC",
