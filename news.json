@@ -1,108 +1,86 @@
 {
-  "updated": "2026-12-22T12:15:00Z",
-  "valid_until": "2026-12-22T17:15:00Z",
-  "summary": "No new verified shock in the last hours: BTC holds near $45K (Fear & Greed 12) after renewed ETF outflows, ETH ~$1,450, while gold (~$3,617) and silver (~$42) stay pressured by a 10-year yield above 5% and ~85% January Fed-hike odds; NEAR DoS aftermath and a DOGE-knockoff bridge exploit stay on caution ahead of Wednesday's US PCE/GDP.",
+  "updated": "2026-12-22T14:10:00Z",
+  "valid_until": "2026-12-22T19:10:00Z",
+  "summary": "No verified shock news; metals pressured by >5% Treasury yields and crypto weak on ETF outflows, with US PCE and final Q3 GDP due Wed 13:30 UTC.",
   "sources": [
-    "CoinDesk",
-    "FXStreet",
-    "FinanceFeeds",
-    "Cointelegraph",
-    "Kitco",
-    "Newscord",
-    "Cryptonomist",
-    "KuCoin News",
-    "ActionForex calendar"
+    "BBN Times",
+    "Guardian Gold (Kitco/Reuters data)",
+    "Trading Economics",
+    "CryptoCoin.News hack tracker",
+    "SoSoValue (via BBN Times)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Closed ~$3,617 (-1.1%) as 10Y yield >5% and ~85% Jan Fed-hike odds weigh; no new shock; US PCE Wed 13:30 UTC.",
-      "source": "https://newscord.org/article/gold-and-silver-fall-as-us-treasury-yields-top-5--Story_20261222_GoldFundSlips08asUSYa1e86c90"
+      "reason": "Gold near 3-week low as 10y yield >5% and Fed-tightening bets weigh; US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-22-12-2026/"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$42 (-1.9%) with gold under rising yields; no off-calendar shock.",
-      "source": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+      "reason": "Silver down ~2% with gold on rising yields; US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-22-12-2026/"
     },
     "BTC": {
-      "status": "green",
+      "status": "yellow",
       "bias": "down",
-      "reason": "No verified shock; ~$44.8-45K after ETF outflows ($115-217M Mon) and extreme fear; Dec 25 options expiry in thin holiday trade.",
-      "source": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/"
+      "reason": "Spot BTC ETF outflows resumed (~$217M Mon, ~$902M last week); no hack/exchange shock. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "ETH": {
-      "status": "green",
-      "bias": "down",
-      "reason": "No network shock; ~$1,450 below key EMAs; ether ETFs saw small inflows.",
-      "source": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "ETH -4.6%/24h but spot ETH ETFs saw small inflows; small Ethereum DeFi exploit (Panoptic, $405K) not systemic. US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "SOL": {
-      "status": "green",
+      "status": "yellow",
       "bias": "down",
-      "reason": "No outage found; ~-3.9% to ~$56.8 with the market.",
-      "source": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce/"
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "BNB": {
-      "status": "green",
+      "status": "yellow",
       "bias": "neutral",
-      "reason": "Little changed; only a small MYTHToken exploit on BNB Chain (~$0.8M), not BNB itself; Binance delistings don't involve BNB.",
-      "source": "https://en.cryptonomist.ch/2026/12/22/cryptocurrency-hack-weekend/"
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "DOGE": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "Weekend Dogecoin-knockoff bridge exploit (~$2-5M) still on watch; Dogecoin chain itself unaffected; weak with market.",
-      "source": "https://coinalertnews.com/news/2026/12/20/fake-doge-bridge-exploit-millions"
+      "bias": "neutral",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "AVAX": {
-      "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative news found; market-wide weakness.",
-      "source": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce/"
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "NEAR": {
       "status": "yellow",
-      "bias": "down",
-      "reason": "Weekend validator DoS slowed blocks; two CODE_RED patches shipped, no confirmed full-recovery report found.",
-      "source": "https://www.cryptotimes.io/2026/12/21/near-network-slows-amid-reported-dos-attack-emergency-patches-released/"
+      "bias": "neutral",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "LINK": {
-      "status": "green",
-      "bias": "down",
-      "reason": "No coin-specific negative news found; falling with the market.",
-      "source": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce/"
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     },
     "TRX": {
-      "status": "green",
+      "status": "yellow",
       "bias": "neutral",
-      "reason": "No TRON outage found; little changed.",
-      "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "reason": "No verified coin-specific shock; market weak (BTC ~45k, spot BTC ETF outflows ~$217M Mon, F&G 12). US PCE + final Q3 GDP Wed 13:30 UTC (<24h); expect volatility, keep stops.",
+      "source": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"
     }
   },
   "events": [
     {
-      "time": "2026-12-22T15:00:00Z",
-      "name": "US CB Consumer Confidence (Dec)",
-      "impact": "medium",
-      "markets": [
-        "ALL"
-      ]
-    },
-    {
-      "time": "2026-12-22T23:50:00Z",
-      "name": "BoJ Meeting Minutes",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver",
-        "CRYPTO"
-      ]
-    },
-    {
       "time": "2026-12-23T13:30:00Z",
-      "name": "US PCE Price Index / Personal Income & Spending (Nov)",
+      "name": "US Core PCE / Personal Income & Spending (Nov)",
       "impact": "medium",
       "markets": [
         "ALL"
@@ -126,40 +104,11 @@
       ]
     },
     {
-      "time": "2026-12-23T15:00:00Z",
-      "name": "US New Home Sales (Nov)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-24T13:30:00Z",
-      "name": "US Initial Jobless Claims",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-24T23:30:00Z",
-      "name": "Tokyo CPI (Dec) / Japan Unemployment",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver",
-        "CRYPTO"
-      ]
-    },
-    {
       "time": "2026-12-25T08:00:00Z",
-      "name": "Deribit BTC/ETH options expiry (~$10-12B)",
+      "name": "Deribit BTC options expiry (~$9.9B)",
       "impact": "medium",
       "markets": [
-        "BTC",
-        "ETH"
+        "CRYPTO"
       ]
     }
   ]
