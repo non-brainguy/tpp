@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-23T20:12:00Z",
-  "valid_until": "2026-12-24T01:12:00Z",
-  "summary": "Quiet pre-Christmas evening: BTC ~$47k and ETH ~$1.5k after hot PCE (core 3.4%) lifted January Fed-hike odds to ~85%; gold ~$3,580-3,600 pressured by 5%+ 10y yields; only small DeFi exploits, no verified exchange, stablecoin or geopolitical shock; ~$10.6B Deribit expiry Dec 25.",
+  "updated": "2026-12-23T22:20:00Z",
+  "valid_until": "2026-12-24T03:20:00Z",
+  "summary": "Quiet pre-Christmas session: BTC ~$46-48k and gold ~$3,580-3,600 still pressured by 5%+ yields and Jan Fed-hike bets after hot PCE; no verified exchange, stablecoin or geopolitical shock; Turkish exchange Paribu hot-wallet incident (unverified by major outlets) and ~$10B Deribit expiry Dec 25.",
   "sources": [
     "CoinDesk",
     "Cointelegraph",
     "Kitco",
-    "Yahoo Finance / Sunday Guardian (gold)",
-    "Crypto Times / crypto.news (Solana DeFi)",
-    "Newsquawk"
+    "The Block",
+    "Zypto Today in Crypto",
+    "Khaleej Times (Reuters wire)"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "down",
       "reason": "~$3,580-3,600 under 5%+ 10y yields and ~85% Jan Fed-hike odds after hot PCE; no shock, thin holiday liquidity.",
-      "source": "https://sundayguardianlive.com/trending/gold-price-today-december-23-why-is-gold-trading-near-3600-us-pce-inflation-data-treasury-yields-above-5-and-fed-rate-hike-bets-weigh-on-prices-check-22k-24k-gold-rates-in-india-339974/"
+      "source": "https://www.khaleejtimes.com/business/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
     },
     "Silver": {
       "status": "green",
@@ -26,8 +26,8 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$47k after faded $49k spike; ETF outflows (~$2B in Dec) and Jan hike bets vs. short squeeze; $9.3B BTC options expire Dec 25 (max pain $60k). No verified shock.",
-      "source": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+      "reason": "~$46-48k; ETF outflows and Jan hike bets vs. short covering; ~$10B Deribit BTC/ETH expiry Dec 25. No verified shock.",
+      "source": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows"
     },
     "ETH": {
       "status": "green",
