@@ -1,109 +1,87 @@
 {
-  "updated": "2026-12-23T12:10:00Z",
-  "valid_until": "2026-12-23T17:10:00Z",
-  "summary": "No new verified shock; crypto drifts lower after Tuesday's bounce amid ETF outflows, gold and silver stay pressured by January Fed-hike bets and 5% yields; US PCE, final Q3 GDP and durable goods due 13:30 UTC in holiday-thin liquidity.",
+  "updated": "2026-12-23T14:12:00Z",
+  "valid_until": "2026-12-23T19:12:00Z",
+  "summary": "US November core PCE came in at 3.4% y/y as expected (headline 3.8%, a tick hot), pushing the 10y yield back above 5% and keeping Fed-hike bets alive; no verified crypto or geopolitical shock, holiday-thin liquidity into Christmas.",
   "sources": [
-    "FXStreet",
+    "investingLive (BEA data)",
+    "Quartz",
+    "CNBC",
+    "Bloomberg",
     "Kitco",
     "Khaleej Times (Reuters)",
-    "The Edge Malaysia (Bloomberg)",
-    "Trading Economics",
-    "CoinStats (Binance notice)"
+    "FXStreet",
+    "Cointelegraph",
+    "CryptoTicker"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "No new shock; gold near $3,600-3,650 under ~85% January Fed-hike odds, 10y yield above 5% and a dollar near 21-month highs; Middle East tensions give some support. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
-      "source": "https://www.khaleejtimes.com/business/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data"
+      "reason": "Core PCE 3.4% y/y in line but headline 3.8% a tick hot; 10y yield back above 5% and January Fed-hike bets keep pressure on gold near $3,600. No shock; holiday-thin liquidity can exaggerate moves.",
+      "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Silver near $42, tracking gold lower on Fed-hike bets and high yields; no new shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
-      "source": "https://www.khaleejtimes.com/business/gold-slips-on-hawkish-fed-rate-outlook-ahead-of-us-inflation-data"
+      "reason": "Tracks gold lower on 5%+ yields and Fed-hike bets after a slightly hot headline PCE; no shock, thin pre-Christmas liquidity.",
+      "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
     },
     "BTC": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "BTC ~$47k, pulling back from a brief ~$49k spike after Tuesday's 6% bounce; steady spot ETF outflows and stronger dollar weigh; Satoshi-coin talk is speculation only, no verified hack or exchange shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "BTC ~$47k, ranging after Tuesday's bounce; ETF outflows and higher yields weigh but no verified hack, exchange or regulatory shock. Deribit year-end expiry Dec 25.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "ETH": {
-      "status": "yellow",
+      "status": "green",
       "bias": "down",
-      "reason": "ETH ~$1,500-1,550, sellers in control after a brief spike near $1,600 as ETF outflows return; no ETH-specific shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "ETH ~$1,500, sellers in control as ETF outflows return; no ETH-specific shock found.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "SOL": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified SOL-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "BNB": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified BNB-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "DOGE": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified DOGE-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "AVAX": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified AVAX-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "NEAR": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified NEAR-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "LINK": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified LINK-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     },
     "TRX": {
-      "status": "yellow",
+      "status": "green",
       "bias": "neutral",
-      "reason": "No verified TRX-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto drifts lower after Tuesday's bounce amid ETF outflows and a firm dollar. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~1h20m), holiday-thin liquidity: expect sharp moves, keep stops.",
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
       "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
     }
   },
   "events": [
-    {
-      "time": "2026-12-23T13:30:00Z",
-      "name": "US Core PCE / Personal Income & Spending (Nov)",
-      "impact": "medium",
-      "markets": [
-        "ALL"
-      ]
-    },
-    {
-      "time": "2026-12-23T13:30:00Z",
-      "name": "US GDP Q3 (Final)",
-      "impact": "medium",
-      "markets": [
-        "ALL"
-      ]
-    },
-    {
-      "time": "2026-12-23T13:30:00Z",
-      "name": "US Durable Goods Orders (Nov)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
     {
       "time": "2026-12-23T15:00:00Z",
       "name": "US New Home Sales (Nov)",
