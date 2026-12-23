@@ -1,81 +1,80 @@
 {
-  "updated": "2026-12-23T02:10:00Z",
-  "valid_until": "2026-12-23T07:10:00Z",
-  "summary": "No new verified shock in the last hours; BTC holds ~$47.7k after the Asia-session short squeeze, gold (~$3,590-3,600) and silver stay pressured by ~5% 10y yields and Fed-hike bets despite ongoing Hormuz tanker attacks; US PCE, final Q3 GDP and durable goods due 13:30 UTC.",
+  "updated": "2026-12-23T04:10:00Z",
+  "valid_until": "2026-12-23T09:10:00Z",
+  "summary": "No new verified shock in the last hours; BTC eased back to ~$47.2-47.9k after the quantum-research squeeze (Fear & Greed 10), gold steadies near $3,600 under ~5% 10y yields and Fed-hike bets while Hormuz/Houthi attacks continue; US PCE, final Q3 GDP and durable goods due 13:30 UTC.",
   "sources": [
-    "Investing.com/Yahoo Finance",
     "FXStreet",
-    "ABC News (markets live)",
-    "Straits.live",
-    "Cryptonews",
-    "CoinStats (Binance notice)"
+    "KuCoin daily market report",
+    "Seatrade Maritime",
+    "PeckShield (via Cointelegraph/Yahoo)",
+    "Newsquawk/Trading Economics calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Gold ~$3,590-3,600 near 3-week low; 10y yield ~5.01% and ~83% odds of a January Fed hike weigh; Hormuz tanker/mine attacks and Brent ~$94 add only limited support; no new shock. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312"
+      "reason": "Gold steady near $3,600 after bounce from $3,568 monthly low; 10y yield >5% and >80% odds of a January Fed hike weigh, Hormuz/Houthi attacks give limited support; no new shock. US PCE + final Q3 GDP 13:30 UTC (<10h): expect volatility, keep stops.",
+      "source": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Silver following gold lower on high yields and strong dollar; no new shock. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312"
+      "reason": "Silver tracking gold under high yields and firm dollar; no new shock. US PCE + final Q3 GDP 13:30 UTC (<10h): expect volatility, keep stops.",
+      "source": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348"
     },
     "BTC": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "BTC ~$47.7k after ~6% Asia-session jump (briefly >$49k) on Anthropic quantum-cryptography note and ~$340M short liquidations; ETF outflows and Fed-hike bets are headwinds; spikes often partly reverse. No hack/exchange/stablecoin shock. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "BTC ~$47.2-47.9k, giving back part of the ~$50k spike on Anthropic quantum-defense research; Fear & Greed 10, ETF outflows and Fed-hike bets are headwinds; no verified hack or exchange shock. PCE 13:30 UTC.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
     },
     "ETH": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "ETH ~$1,540 (+3.6%) rebounding with BTC; no ETH-specific shock. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "ETH ~$1,547 (+4%) holding the rebound with BTC; no ETH-specific shock. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
     },
     "SOL": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "SOL ~$60 (+3.9%). No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "BNB": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "BNB ~$459 (+4.1%). No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "DOGE": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "DOGE ~$0.0507 (+6.7%). No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "AVAX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "NEAR": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "LINK": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     },
     "TRX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance Dec 25 network removals do not affect it); crypto holding the Asia-session rebound. US PCE + final Q3 GDP 13:30 UTC today (<12h); expect volatility, keep stops.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting found; December hack losses down 60% per PeckShield); crypto holding part of the rebound, Fear & Greed 10. US PCE + final Q3 GDP 13:30 UTC: expect volatility, keep stops.",
+      "source": ""
     }
   },
   "events": [
