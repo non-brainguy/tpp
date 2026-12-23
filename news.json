@@ -1,96 +1,86 @@
 {
-  "updated": "2026-12-23T14:12:00Z",
-  "valid_until": "2026-12-23T19:12:00Z",
-  "summary": "US November core PCE came in at 3.4% y/y as expected (headline 3.8%, a tick hot), pushing the 10y yield back above 5% and keeping Fed-hike bets alive; no verified crypto or geopolitical shock, holiday-thin liquidity into Christmas.",
+  "updated": "2026-12-23T16:15:00Z",
+  "valid_until": "2026-12-23T21:15:00Z",
+  "summary": "Post-PCE (core 3.4% y/y) gold holds near $3,600 under 5%+ yields and Fed-hike bets; BTC bounced ~5% to ~$47k on short covering despite ETF outflows and extreme fear; no verified hack, exchange or geopolitical shock, thin holiday liquidity.",
   "sources": [
-    "investingLive (BEA data)",
-    "Quartz",
-    "CNBC",
-    "Bloomberg",
+    "USAGOLD",
     "Kitco",
-    "Khaleej Times (Reuters)",
-    "FXStreet",
+    "FinanceFeeds",
+    "TechBullion (CoinGecko/Farside)",
+    "The Daily Scout (CoinDesk/CoinGlass)",
     "Cointelegraph",
-    "CryptoTicker"
+    "KuCoin News",
+    "Newsquawk calendar"
   ],
   "markets": {
     "Gold": {
-      "status": "yellow",
+      "status": "green",
       "bias": "down",
-      "reason": "Core PCE 3.4% y/y in line but headline 3.8% a tick hot; 10y yield back above 5% and January Fed-hike bets keep pressure on gold near $3,600. No shock; holiday-thin liquidity can exaggerate moves.",
-      "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+      "reason": "Flat near $3,600 after in-line core PCE (3.4% y/y); 10y above 5% and Fed-hike bets weigh, but no shock. Thin holiday liquidity, no LBMA auction Dec 25.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
     },
     "Silver": {
-      "status": "yellow",
+      "status": "green",
       "bias": "down",
-      "reason": "Tracks gold lower on 5%+ yields and Fed-hike bets after a slightly hot headline PCE; no shock, thin pre-Christmas liquidity.",
-      "source": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+      "reason": "~$41.6, -0.8%, underperforming gold on rate-hike bets; no shock, thin holiday liquidity.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
     },
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "BTC ~$47k, ranging after Tuesday's bounce; ETF outflows and higher yields weigh but no verified hack, exchange or regulatory shock. Deribit year-end expiry Dec 25.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "~$47.3k (+5%) after short-covering rally briefly above $49k; ETF outflows continue ($77M Dec 22), F&G 10. No verified hack/exchange/regulatory shock. Deribit expiry Dec 25.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "ETH": {
       "status": "green",
-      "bias": "down",
-      "reason": "ETH ~$1,500, sellers in control as ETF outflows return; no ETH-specific shock found.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "bias": "neutral",
+      "reason": "~$1,525 (+4-5%) with the market bounce; ETH ETFs back to outflows ($32.5M). No ETH-specific shock.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting found; Binance's Dec 25 delistings do not include it). Crypto soft in holiday-thin liquidity with ETF outflows and a firm dollar.",
-      "source": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     }
   },
   "events": [
-    {
-      "time": "2026-12-23T15:00:00Z",
-      "name": "US New Home Sales (Nov)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
     {
       "time": "2026-12-23T23:30:00Z",
       "name": "Japan Tokyo CPI (Dec) / Unemployment (Nov)",
