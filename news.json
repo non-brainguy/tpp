@@ -1,80 +1,82 @@
 {
-  "updated": "2026-12-23T06:10:00Z",
-  "valid_until": "2026-12-23T11:10:00Z",
-  "summary": "No new verified shock in the last hours; crypto stays in extreme fear with BTC ETF outflows, gold holds near $3,600 under January Fed-hike bets; US PCE, final Q3 GDP and durable goods due 13:30 UTC, holiday-thin liquidity into Christmas.",
+  "updated": "2026-12-23T08:10:00Z",
+  "valid_until": "2026-12-23T13:10:00Z",
+  "summary": "No new verified shock; crypto bounced ~5% overnight on a short squeeze but stays in extreme fear with ETF outflows, gold dips below $3,600 on January Fed-hike bets and 5% yields; US PCE, final Q3 GDP and durable goods due 13:30 UTC in holiday-thin liquidity.",
   "sources": [
+    "crypto.news",
+    "TechBullion (CoinGecko/Farside data)",
+    "FX Leaders",
+    "FXStreet",
+    "Khaleej Times (Reuters)",
     "Newsquawk",
-    "KuCoin/Odaily",
-    "BBN Times",
-    "CoinStats (Binance notice)",
-    "Trading Economics"
+    "CoinStats (Binance notice)"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "No new shock; gold ~$3,600 near monthly lows as ~85% odds of a January Fed hike and high yields weigh, Hormuz/Middle East tension offers limited support. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+      "reason": "No new shock; gold slipped below $3,600 (third daily drop) as ~83% January Fed-hike odds, 10y yield >5% and DXY ~106 weigh; ongoing Hormuz tanker attacks lift oil/inflation fears rather than haven demand. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://www.fxleaders.com/news/2026/12/23/gold-price-forecast-xauusd-pce-inflation-data-3600-support/"
     },
     "Silver": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Tracking gold under Fed-hike bets and firm dollar; no new shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+      "reason": "Silver ~$41, tracking gold lower under Fed-hike bets, high yields and a firm dollar; no new shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://www.fxleaders.com/news/2026/12/23/gold-price-forecast-xauusd-pce-inflation-data-3600-support/"
     },
     "BTC": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "BTC holding mid/high-$40k range; extreme fear and BTC ETF outflows (~$142M, third day) are headwinds, no verified hack or exchange shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://www.kucoin.com/news/flash/odaily-bitcoin-miner-signals-and-etf-flows-highlight-market-dynamics-on-dec-23"
+      "reason": "BTC rebounded ~5% to ~$47k on ~$360M short liquidations, but spot ETFs had a 6th outflow day in 7 ($77M) and Fear & Greed is 10; no verified hack or exchange shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "ETH ~$1,550 steady; ETH spot ETFs saw inflows (~$85M) while BTC funds bled; no ETH-specific shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://www.kucoin.com/news/flash/odaily-bitcoin-miner-signals-and-etf-flows-highlight-market-dynamics-on-dec-23"
+      "reason": "ETH up ~5% to ~$1,520 with the market bounce; spot ETH ETFs flipped to a $32.5M outflow after prior inflows; no ETH-specific shock. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
     },
     "SOL": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "BNB": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "DOGE": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "AVAX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "NEAR": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "LINK": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     },
     "TRX": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto in extreme fear with BTC ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~7h): expect volatility, keep stops.",
-      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
+      "reason": "No verified coin-specific shock (no hack, outage or delisting of this coin found; Binance's Dec 25 network delistings cover only EUL, HYPER, MAV, ZBT, ACE). Crypto bounced overnight on a short squeeze but sentiment remains extreme fear (F&G ~10) with ETF outflows. US PCE + final Q3 GDP + durable goods at 13:30 UTC (~5h): expect volatility, keep stops.",
+      "source": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum"
     }
   },
   "events": [
@@ -97,6 +99,15 @@
     {
       "time": "2026-12-23T13:30:00Z",
       "name": "US Durable Goods Orders (Nov)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-23T15:00:00Z",
+      "name": "US New Home Sales (Nov)",
       "impact": "medium",
       "markets": [
         "Gold",
