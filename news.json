@@ -1,83 +1,82 @@
 {
-  "updated": "2026-12-23T16:15:00Z",
-  "valid_until": "2026-12-23T21:15:00Z",
-  "summary": "Post-PCE (core 3.4% y/y) gold holds near $3,600 under 5%+ yields and Fed-hike bets; BTC bounced ~5% to ~$47k on short covering despite ETF outflows and extreme fear; no verified hack, exchange or geopolitical shock, thin holiday liquidity.",
+  "updated": "2026-12-23T18:12:00Z",
+  "valid_until": "2026-12-23T23:12:00Z",
+  "summary": "Gold slips below $3,580 and silver ~-1.7% as 10y yield tops 5% after hot PCE and Jan hike bets; BTC's quantum-relief rally to $49.5k faded back near $46.8k; no verified hack, exchange or geopolitical shock (small $13.6M Paribu hot-wallet breach only), thin holiday liquidity.",
   "sources": [
-    "USAGOLD",
     "Kitco",
-    "FinanceFeeds",
-    "TechBullion (CoinGecko/Farside)",
-    "The Daily Scout (CoinDesk/CoinGlass)",
-    "Cointelegraph",
+    "Bitcoin.com News",
     "KuCoin News",
+    "crypto.news / CoinSpectator",
+    "Shattered (CoinGlass/Fortune)",
+    "Cointelegraph",
     "Newsquawk calendar"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "down",
-      "reason": "Flat near $3,600 after in-line core PCE (3.4% y/y); 10y above 5% and Fed-hike bets weigh, but no shock. Thin holiday liquidity, no LBMA auction Dec 25.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
+      "reason": "~$3,576 (-0.6%) under 5%+ 10y yield and Fed-hike bets after core PCE 3.4%; lower oil/Iran de-escalation trims haven demand. No shock.",
+      "source": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
     },
     "Silver": {
       "status": "green",
       "bias": "down",
-      "reason": "~$41.6, -0.8%, underperforming gold on rate-hike bets; no shock, thin holiday liquidity.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
+      "reason": "~$40.7 (-1.7%), underperforming gold on rate-hike bets; no shock, thin holiday liquidity.",
+      "source": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
     },
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$47.3k (+5%) after short-covering rally briefly above $49k; ETF outflows continue ($77M Dec 22), F&G 10. No verified hack/exchange/regulatory shock. Deribit expiry Dec 25.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "~$46.8k: short-squeeze high $49.5k faded after hotter PCE; ETF outflows continue, F&G 10. No verified hack/exchange/regulatory shock. ~$10-12B options expiry Dec 25.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$1,525 (+4-5%) with the market bounce; ETH ETFs back to outflows ($32.5M). No ETH-specific shock.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "~$1,510 (+3.5%) with the market; ETH ETFs back to outflows. No ETH-specific shock.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No verified coin-specific shock (no major hack, outage or delisting; Binance Dec 25 delistings do not include it). Market bounced but sentiment in extreme fear, holiday-thin liquidity.",
-      "source": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      "reason": "No verified coin-specific shock (no major hack, outage or delisting). Market's quantum-relief bounce faded after PCE; F&G extreme fear, holiday-thin liquidity.",
+      "source": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
     }
   },
   "events": [
@@ -124,6 +123,15 @@
       "markets": [
         "BTC",
         "ETH"
+      ]
+    },
+    {
+      "time": "2026-12-26T00:00:00Z",
+      "name": "Boxing Day - UK/European markets closed",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
       ]
     }
   ]
