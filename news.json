@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T06:12:00Z",
-  "valid_until": "2026-12-24T11:12:00Z",
-  "summary": "No verified shock news: BTC ~$47k and ETH ~$1,520 gave back part of Tuesday's rally after sticky core PCE (3.4% y/y) kept Fed hike bets alive, gold held ~$3,620 despite a firmer dollar and 5% 10y yields, and thin holiday liquidity precedes a ~$9B Deribit BTC options expiry on Dec 25.",
-  "sources": ["Babypips", "Cointelegraph", "KuCoin News", "The Crypto Desk", "BBN Times", "Newsquawk", "CoinStats (Binance notices)"],
+  "updated": "2026-12-24T08:15:00Z",
+  "valid_until": "2026-12-24T13:15:00Z",
+  "summary": "No verified shock news: BTC holds ~$47k with spot ETF flows turning slightly positive (+$19.8M on Dec 23) ahead of the ~$9.6B Deribit options expiry on Dec 25 in thin holiday liquidity, silver rebounds toward $42.50 and gold steadies near $3,600-3,650 despite Fed hike bets, and Binance's new monitoring-tag list includes none of the tracked coins.",
+  "sources": ["FXStreet", "crypto.news (Farside data)", "DailyCoin", "BeInCrypto", "BBN Times", "Rio Times", "Thrive in Markets calendar"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Gold closed +0.56% near $3,620 after PCE; firmer dollar and 5% yields vs. Middle East shipping risk keep news flow balanced. No shock.", "source":"https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"No silver-specific news; same macro mix as gold (hawkish Fed pricing vs. geopolitical support).", "source":"https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC fell ~3% to ~$47k after sticky PCE and continued ETF outflows; ~$9B Deribit quarterly expiry on Dec 25 08:00 UTC in thin holiday liquidity may cause sharp moves. No shock news.", "source":"https://thecryptodesk.substack.com/p/the-crypto-desk-wednesday-23-december"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"ETH ~$1,520 (-1.5%), ETH ETF outflows; Dec 25 options expiry and holiday liquidity can amplify moves. Izar post-quantum upgrade debate is not a shock.", "source":"https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Only governance news (SIMD-0674 validator location draft); no outage or hack.", "source":"https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No negative BNB news; Binance Dec 25 network delistings affect only small tokens (EUL, HYPER, MAV, ZBT, ACE).", "source":"https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"},
+    "Gold":   {"status":"green", "bias":"neutral", "reason":"Gold steadying near $3,600-3,650 after a monthly low; Fed hike bets and 5% yields vs. softer dollar today keep news flow balanced. No shock.", "source":"https://www.fxstreet.com/news/silver-price-forecast-xag-usd-extends-recovery-to-near-4250-ahead-of-christmas-eve-202612240631"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Silver up ~1% to ~$42.50, rebounding from a four-week low; expected January Fed hike remains a headwind. No shock.", "source":"https://www.fxstreet.com/news/silver-price-forecast-xag-usd-extends-recovery-to-near-4250-ahead-of-christmas-eve-202612240631"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$47k; ETF outflow streak snapped (+$19.8M Dec 23) but week still -$274M; ~$9.6B Deribit expiry Dec 25 08:00 UTC in holiday liquidity may cause sharp moves. No shock news.", "source":"https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,500; no ETH-specific shock, but the Dec 25 options expiry and thin holiday liquidity can amplify moves.", "source":"https://dailycoin.com/bitcoins-49-5k-rebound-faces-9-6b-christmas-options-test"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No outage, hack or delisting news.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance monitoring tag added to 8 small tokens (BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR, WAXP); no negative BNB news.", "source":"https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/"},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
@@ -19,6 +19,6 @@
   "events": [
     {"time":"2026-12-24T13:30:00Z", "name":"US Initial Jobless Claims (week of Dec 19)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
     {"time":"2026-12-24T18:00:00Z", "name":"US markets early close (Christmas Eve)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-25T08:00:00Z", "name":"Deribit quarterly BTC/ETH options expiry (~$9B BTC)", "impact":"medium", "markets":["BTC","ETH"]}
+    {"time":"2026-12-25T08:00:00Z", "name":"Deribit quarterly BTC/ETH options expiry (~$9.6B BTC)", "impact":"medium", "markets":["BTC","ETH"]}
   ]
 }
