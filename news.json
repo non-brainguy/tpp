@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-24T20:15:00Z",
-  "valid_until": "2026-12-25T01:15:00Z",
-  "summary": "Quiet Christmas Eve close: BTC holds near $48-49K after a ~2.5% gain, US stocks closed higher, US-China truce extended but Trump will sign an AI-chip export bill China threatens to answer; no verified shock news and no high-impact data in the next 72 hours.",
-  "sources": ["CoinDesk", "StockTitan", "CoinStats", "FXStreet", "BBN Times"],
+  "updated": "2026-12-24T22:10:00Z",
+  "valid_until": "2026-12-25T03:10:00Z",
+  "summary": "Quiet Christmas Eve: BTC near $49K after a ~5% daily gain with a small return to ETF inflows, gold holds above $3,600 under a hawkish Fed; no verified shock news, and only the Dec 25 options expiry and Tokyo CPI in the next 72 hours.",
+  "sources": ["FinanceFeeds", "Benzinga", "FXStreet", "Crypto.news", "CryptoTicker", "USAGold", "CoinStats"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Holding above $3,600 in thin holiday trade; hawkish Fed hike bets cap upside while US-China chip-bill tension offers mild safe-haven support.", "source":"https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"Tracking gold in illiquid holiday trade; no specific shock news.", "source":""},
-    "BTC":    {"status":"green", "bias":"up", "reason":"Up ~2.5% to around $48-49K on Christmas Eve, but still ~18% lower in December; ~$10.6B options expiry Dec 25 08:00 UTC may add volatility.", "source":"https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"},
-    "ETH":    {"status":"green", "bias":"neutral", "reason":"Around $1,530, small gain; no protocol or exchange issues reported.", "source":"https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Around $60 with the market; SOL Strategies reportedly sold 35% of its SOL since September (treasury selling pressure), no network issues.", "source":"https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance Dec 25 network-support removals affect only small tokens (EUL, HYPER, MAV, ZBT, ACE), not BNB.", "source":"https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "Gold":   {"status":"green", "bias":"neutral", "reason":"Holding above $3,600 in thin holiday trade; 10Y yield near 5% and Fed hike bets cap upside, no shock news.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-22-2026/"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Tracking gold in illiquid holiday trade; no specific news.", "source":""},
+    "BTC":    {"status":"green", "bias":"up", "reason":"Near $49K, up ~5% in 24h with the first net ETF inflow in three sessions; ~$10B Deribit options expiry Dec 25 08:00 UTC may add volatility in thin liquidity.", "source":"https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/"},
+    "ETH":    {"status":"green", "bias":"neutral", "reason":"Around $1,530-1,580; Ether ETFs still seeing outflows, no protocol or exchange issues.", "source":"https://benzinga.com/crypto/cryptocurrency/26/12/64424824/bitcoin-ethereum-xrp-dogecoin-crypto-market-13"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"Around $59-60 with the market; no network issues reported.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance Dec 25 network-support removals affect only small tokens, not BNB.", "source":"https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"Near $0.05; no coin-specific news.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"Steady near $0.28; no coin-specific news.", "source":""}
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
   },
   "events": [
     {"time":"2026-12-24T23:30:00Z", "name":"Japan Tokyo CPI (Dec) & Unemployment (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$10.6B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]}
+    {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$10B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]}
   ]
 }
