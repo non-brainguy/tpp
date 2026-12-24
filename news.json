@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T14:15:00Z",
-  "valid_until": "2026-12-24T19:15:00Z",
-  "summary": "Quiet Christmas Eve with no verified shock news: BTC ~$47.5k in extreme fear (F&G 13) ahead of the ~$9-10B Deribit BTC/ETH options expiry on Dec 25 08:00 UTC, while gold recovers toward ~$3,600 from a monthly low as a softer dollar offsets hawkish Fed hike bets after hot core PCE.",
-  "sources": ["CoinDesk", "CryptoTicker", "FXStreet", "Kitco", "CNBC", "TMGM", "Thrive in Markets calendar"],
+  "updated": "2026-12-24T16:20:00Z",
+  "valid_until": "2026-12-24T21:20:00Z",
+  "summary": "Quiet Christmas Eve with no verified shock news: BTC rebounded to ~$48k in extreme fear (F&G 13) ahead of the ~$10B Deribit BTC/ETH options expiry on Dec 25 08:00 UTC, while gold (~$3,640) and silver (~$42.5) extend gains on a softer dollar and a six-month US-China trade truce extension, capped by ~85% odds of a January Fed hike.",
+  "sources": ["Kitco", "FXStreet", "TechBullion/Farside", "KuCoin daily report", "Newsquawk calendar", "CryptoTicker"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Gold ~$3,600 bouncing from a monthly low on a softer USD; Fed hike bets after 3.4% core PCE cap upside. Middle East risk (Houthi-Saudi, Hormuz) persists but no new shock; Trump said no immediate plan to attack Iran.", "source":"https://fxstreet.com/news/gold-extends-recovery-from-monthly-low-as-bulls-shrug-off-fed-hike-bets-amid-softer-usd-202612240351"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"Tracks gold in thin holiday trade; precious metals recovered on Dec 23. No silver-specific shock.", "source":"https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$47.5k, extreme fear; ~$9.3B BTC options expire Dec 25 08:00 UTC with puts clustered at $40k/$35k - sharp moves possible in holiday liquidity. ETF flows turned slightly positive on Dec 23. No shock news.", "source":"https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,540; ETH options also expire Dec 25 08:00 UTC, thin liquidity can amplify moves. No ETH-specific shock.", "source":"https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Moves with the market; no outage, hack or delisting news.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No negative BNB/Binance news; Binance network/token removals do not affect BNB.", "source":""},
+    "Gold":   {"status":"green", "bias":"up", "reason":"Spot ~$3,640 (+0.5%) as the dollar rally stalls and US-China extend trade truce to July 2027; hot core PCE (3.4%) and ~85% Jan hike odds plus 5% 10y yield cap upside. Hormuz tanker risk persists, no new shock.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
+    "Silver": {"status":"green", "bias":"up", "reason":"Silver ~$42.5 (+1.3%) outperforming gold on softer USD and improved risk sentiment; thin holiday liquidity.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC back near $48k, extreme fear (F&G 13); ~$10B BTC/ETH options expire Dec 25 08:00 UTC in holiday liquidity - sharp moves possible. Spot ETFs +$19.8M on Dec 23; no shock news.", "source":"https://techbullion.com/crypto-markets-today-bitcoin-etf-inflows-sanctions-24-december-2026/"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,570 (+~3%); ETH ETFs -$13.7M on Dec 23. ETH options also expire Dec 25 08:00 UTC. No ETH-specific shock.", "source":"https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-pi-crypto-european-wrap-24-december-202612241154"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"Moves with the market; only small third-party DeFi exploits (~$0.4M), no network outage or delisting.", "source":"https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/"},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No negative BNB/Binance news; Binance's Dec 25 removal of some tokens/networks does not affect BNB.", "source":""},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
@@ -18,6 +18,7 @@
   },
   "events": [
     {"time":"2026-12-24T18:00:00Z", "name":"US markets early close (Christmas Eve)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-25T08:00:00Z", "name":"Deribit BTC/ETH options expiry (~$9-10B)", "impact":"medium", "markets":["BTC","ETH"]}
+    {"time":"2026-12-24T23:30:00Z", "name":"Japan Tokyo CPI (Dec) & Unemployment (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-25T08:00:00Z", "name":"Deribit BTC/ETH options expiry (~$10B)", "impact":"medium", "markets":["BTC","ETH"]}
   ]
 }
