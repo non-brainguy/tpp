@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T06:15:00Z",
-  "valid_until": "2026-12-25T11:15:00Z",
-  "summary": "Quiet Christmas Day with US markets and spot ETFs closed: BTC near $49K, gold steady near $3,640; no verified shock news, the main near-term catalyst is the ~$11B Deribit BTC/ETH options expiry at 08:00 UTC in thin holiday liquidity.",
-  "sources": ["Tokenpost", "KuCoin News", "Kitco", "CoinAlertNews (Binance notice)", "Finviz calendar", "CryptoTicker"],
+  "updated": "2026-12-25T08:15:00Z",
+  "valid_until": "2026-12-25T13:15:00Z",
+  "summary": "Quiet Christmas Day with US/UK markets closed: BTC just under $50K as the ~$11B Deribit quarterly options expiry passed at 08:00 UTC, gold flat near $3,636; no verified shock news and no major scheduled data in the next 72 hours.",
+  "sources": ["Global View (market desk)", "Tokenpost", "Kitco", "Thrive in Markets calendar", "Federal Reserve calendar (via search)"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Steady near $3,640 after Christmas Eve gain (US-China truce extension, softer dollar) offset by ~5% 10Y yields and January hike pricing; no shock news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"Near $42.5 after +1.3% on Christmas Eve; holiday-thin markets, no specific news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
-    "BTC":    {"status":"green", "bias":"neutral", "reason":"Near $49K; ~$9.6B Deribit options expire 08:00 UTC with ETFs closed - thin-liquidity swings possible, no shock news.", "source":"https://www.tokenpost.com/news/investing/82160"},
-    "ETH":    {"status":"green", "bias":"neutral", "reason":"~$1.36B ETH options expire 08:00 UTC; no ETH-specific shock news.", "source":"https://www.tokenpost.com/news/investing/82160"},
+    "Gold":   {"status":"green", "bias":"neutral", "reason":"Flat near $3,636 with markets closed for Christmas; US-China chip-bill friction is mild, no shock news.", "source":"https://global-view.com/market-desk/overnight-bitcoin-options-expiry-christmas/"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Holiday-closed market, no specific news.", "source":"https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"},
+    "BTC":    {"status":"green", "bias":"neutral", "reason":"Near $49.8K; quarterly options expiry passed 08:00 UTC, ~$119M shorts liquidated in 24h; thin holiday liquidity, no shock news.", "source":"https://global-view.com/market-desk/overnight-bitcoin-options-expiry-christmas/"},
+    "ETH":    {"status":"green", "bias":"neutral", "reason":"ETH options expiry passed at 08:00 UTC; no ETH-specific shock news.", "source":"https://www.tokenpost.com/news/investing/82160"},
     "SOL":    {"status":"green", "bias":"neutral", "reason":"No network or coin-specific issues found.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance ends some small-token deposits on BSC at 08:00 UTC (EUL only) - routine, does not affect BNB.", "source":"https://coinalertnews.com/news/2026/12/18/binance-end-support-five-tokens"},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No new Binance incidents; only routine small-token delistings.", "source":""},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
@@ -17,7 +17,6 @@
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
   },
   "events": [
-    {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$11B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]},
     {"time":"2026-12-28T00:00:00Z", "name":"UK bank holiday (Boxing Day observed) - thin liquidity", "impact":"medium", "markets":["Gold","Silver"]}
   ]
 }
