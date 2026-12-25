@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T04:15:00Z",
-  "valid_until": "2026-12-25T09:15:00Z",
-  "summary": "Christmas Day with US markets closed and thin liquidity: BTC near $48-49K after a Christmas Eve bounce, gold steady near $3,640; no verified shock news, the main catalyst is the ~$10B Deribit BTC/ETH options expiry at 08:00 UTC.",
-  "sources": ["investingLive", "PANews", "KuCoin News", "Thrive in Markets calendar", "Federal Reserve calendar"],
+  "updated": "2026-12-25T06:15:00Z",
+  "valid_until": "2026-12-25T11:15:00Z",
+  "summary": "Quiet Christmas Day with US markets and spot ETFs closed: BTC near $49K, gold steady near $3,640; no verified shock news, the main near-term catalyst is the ~$11B Deribit BTC/ETH options expiry at 08:00 UTC in thin holiday liquidity.",
+  "sources": ["Tokenpost", "KuCoin News", "Kitco", "CoinAlertNews (Binance notice)", "Finviz calendar", "CryptoTicker"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Spot gold steady near $3,640 (+0.4%) in holiday-closed markets; no shock news.", "source":"https://panews.io/articles/01a2aaed-2df1-73f9-9fa8-0441f5c78ec1"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"Tracks gold in illiquid holiday trade; no specific news.", "source":""},
-    "BTC":    {"status":"green", "bias":"neutral", "reason":"Near $48-49K after Christmas Eve bounce; ~$9.2B Deribit options expire 08:00 UTC, spot ETFs closed until Monday - gap/thin-liquidity swings possible.", "source":"https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/"},
-    "ETH":    {"status":"green", "bias":"neutral", "reason":"Near $1,520-1,560; ~$1.3B ETH options expire 08:00 UTC and ~1.6M ETH queued to exit staking; small Butter Network approval exploit (~$2.8M) does not affect ETH itself.", "source":"https://panews.io/articles/01a2aaed-2df1-73f9-9fa8-0441f5c78ec1"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Forward Industries keeps moving SOL to market makers while unwinding leverage (mild supply overhang); no network issues.", "source":"https://panews.io/articles/01a2aaed-2df1-73f9-9fa8-0441f5c78ec1"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No Binance or BNB Chain issues; Butter Network exploit on BSC is small and protocol-specific.", "source":""},
+    "Gold":   {"status":"green", "bias":"neutral", "reason":"Steady near $3,640 after Christmas Eve gain (US-China truce extension, softer dollar) offset by ~5% 10Y yields and January hike pricing; no shock news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Near $42.5 after +1.3% on Christmas Eve; holiday-thin markets, no specific news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
+    "BTC":    {"status":"green", "bias":"neutral", "reason":"Near $49K; ~$9.6B Deribit options expire 08:00 UTC with ETFs closed - thin-liquidity swings possible, no shock news.", "source":"https://www.tokenpost.com/news/investing/82160"},
+    "ETH":    {"status":"green", "bias":"neutral", "reason":"~$1.36B ETH options expire 08:00 UTC; no ETH-specific shock news.", "source":"https://www.tokenpost.com/news/investing/82160"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No network or coin-specific issues found.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance ends some small-token deposits on BSC at 08:00 UTC (EUL only) - routine, does not affect BNB.", "source":"https://coinalertnews.com/news/2026/12/18/binance-end-support-five-tokens"},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
@@ -17,7 +17,7 @@
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
   },
   "events": [
-    {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$10B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]},
+    {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$11B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]},
     {"time":"2026-12-28T00:00:00Z", "name":"UK bank holiday (Boxing Day observed) - thin liquidity", "impact":"medium", "markets":["Gold","Silver"]}
   ]
 }
