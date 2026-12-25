@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T20:15:00Z",
-  "valid_until": "2026-12-26T01:15:00Z",
-  "summary": "Christmas evening stays quiet: BTC holds near $50K after options expiry, short liquidations and Dec 24 ETF inflows; gold/silver closed; no verified shock news and no high-impact data in the next 72 hours.",
+  "updated": "2026-12-25T22:15:00Z",
+  "valid_until": "2026-12-26T03:15:00Z",
+  "summary": "Quiet Christmas night: BTC hovers near $50K after short-squeeze spike, options expiry and Dec 24 ETF inflows; metals closed; no verified shock news and no high-impact data in the next 72 hours.",
   "sources": [
-    "CoinGape",
-    "CryptoTicker",
+    "Cointelegraph",
+    "NewsBTC",
     "Kitco",
-    "Thrive in Markets calendar",
-    "Binance announcements"
+    "CoinStats (Binance notices)",
+    "Thrive in Markets calendar"
   ],
   "markets": {
     "Gold": {
@@ -25,32 +25,32 @@
     "BTC": {
       "status": "green",
       "bias": "up",
-      "reason": "Holding ~$50K after $10.8B options expiry, short squeeze and $282M Dec 24 ETF inflows; thin holiday liquidity, 4h RSI near overbought.",
-      "source": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+      "reason": "Near $50K after short liquidations, options expiry and $282M Dec 24 ETF inflows; thin holiday liquidity, quick rejection above $50.2K.",
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Near $1,590-1,600, lagging BTC; no ETH-specific shock news.",
-      "source": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+      "reason": "Around $1,590-1,600, lagging BTC; no ETH-specific shock news.",
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
       "reason": "No network issues or coin-specific news found.",
-      "source": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No new Binance incidents, withdrawal halts or delistings affecting tracked coins.",
-      "source": ""
+      "reason": "Dec 25 Binance network changes affect only minor tokens; no incidents or withdrawal halts.",
+      "source": "https://coinstats.app/news/79645b6eca7a3e3cb3217269508b9feb722044d787aeb18df9a6f37a274e3c26_Binance-Sets-December-25-Deadline-to-End-Support-for-Five-Tokens-Across-Six-Networks/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
       "reason": "No coin-specific news found.",
-      "source": ""
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     },
     "AVAX": {
       "status": "green",
@@ -68,19 +68,19 @@
       "status": "green",
       "bias": "neutral",
       "reason": "No coin-specific news found.",
-      "source": ""
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
       "reason": "No coin-specific news found.",
-      "source": ""
+      "source": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
     }
   },
   "events": [
     {
       "time": "2026-12-28T00:00:00Z",
-      "name": "UK bank holiday (Boxing Day observed) - thin liquidity",
+      "name": "UK bank holiday (London closed)",
       "impact": "medium",
       "markets": [
         "Gold",
