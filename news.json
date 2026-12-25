@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-25T00:15:00Z",
-  "valid_until": "2026-12-25T05:15:00Z",
-  "summary": "Christmas Day, thin holiday liquidity: BTC near $49-50K after a ~5% Christmas Eve rally, gold rebounded to about $3,650 despite hot core PCE; no verified shock news, the only scheduled catalyst is the ~$10B Deribit options expiry at 08:00 UTC.",
-  "sources": ["Kitco", "USAGold", "FXDailyReport", "The Coin Republic", "FinanceFeeds", "KuCoin News", "Thrive in Markets calendar"],
+  "updated": "2026-12-25T02:15:00Z",
+  "valid_until": "2026-12-25T07:15:00Z",
+  "summary": "Christmas Day, thin holiday liquidity and US markets closed: BTC stalled just under $50K after a Christmas Eve rally, gold steady near $3,650; no verified shock news, the main scheduled catalyst is the ~$10B Deribit BTC options expiry at 08:00 UTC.",
+  "sources": ["CoinDesk", "The Desk (Substack)", "CryptoTicker", "Kitco", "Thrive in Markets calendar", "Mallory"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"neutral", "reason":"Rebounded to ~$3,650 on a softer dollar in holiday trade; hot core PCE (3.4%) and Fed hike bets cap upside, no shock news.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"},
-    "Silver": {"status":"green", "bias":"neutral", "reason":"Up ~1.4% near $42.5 with gold; illiquid holiday trade, no specific news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"},
-    "BTC":    {"status":"green", "bias":"up", "reason":"Up ~5% to near $50K as quantum-security fears ease and ETF inflows return; ~$10B Deribit options settle 07:30-08:00 UTC today, may cause swings in thin liquidity.", "source":"https://fxdailyreport.com/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1/"},
-    "ETH":    {"status":"green", "bias":"neutral", "reason":"Up ~4% near $1,600 with the market, but Ether ETFs still see outflows; no protocol or exchange issues.", "source":"https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Climbing with the broader market; no network issues reported.", "source":"https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"Binance Dec 25 network-support removals affect only small tokens, not BNB; no new exchange issues found.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
+    "Gold":   {"status":"green", "bias":"neutral", "reason":"Steady near $3,650 in closed/holiday markets; hot PCE and Fed hike bets cap upside, no shock news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Follows gold near $42.5 in illiquid holiday trade; no specific news.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"},
+    "BTC":    {"status":"green", "bias":"up", "reason":"Rallied ~5% on Christmas Eve but failed to reclaim $50K; ~$10B Deribit options (max put OI $40K) expire 08:00 UTC, swings possible in thin liquidity.", "source":"https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"},
+    "ETH":    {"status":"green", "bias":"neutral", "reason":"Near $1,570 with the market, but spot Ether ETFs still see outflows; no protocol or exchange issues.", "source":"https://thedeskpicks.substack.com/p/crypto-chatter-thursday-december-bef"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"Around $61, moving with BTC; SOL Strategies selling part of its holdings, no network issues.", "source":"https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No BNB-specific or Binance exchange issues found.", "source":""},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"Dec 20 doge.gay bridge exploit (~$4.9M) hit wrapped DOGE only; Dogecoin chain unaffected, no fresh news.", "source":"https://mallory.ai/stories/01a2a863-72a2-7e6b-83db-ac27f66294fd"},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
     "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news found.", "source":""}
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"Flat near $0.28; no coin-specific news found.", "source":""}
   },
   "events": [
     {"time":"2026-12-25T08:00:00Z", "name":"BTC/ETH quarterly options expiry (~$10B, Deribit)", "impact":"medium", "markets":["BTC","ETH"]},
