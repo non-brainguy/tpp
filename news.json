@@ -1,21 +1,20 @@
 {
-  "updated": "2026-12-26T14:11:00Z",
-  "valid_until": "2026-12-26T19:11:00Z",
-  "summary": "No new shocks in the last hours: BTC flat near $49K, Coinbase Christmas exploit remains contained but its ETH stash is an overhang, metals closed until Monday, US-Cuba tensions elevated but no military action; FOMC minutes Wed Dec 30.",
+  "updated": "2026-12-26T16:15:00Z",
+  "valid_until": "2026-12-26T21:15:00Z",
+  "summary": "Quiet holiday weekend: BTC ~$49K in extreme fear with no new shock, Coinbase Christmas exploit contained but exploiter's ETH remains an overhang, metals closed until Monday; no high-impact data in the next 72h (FOMC minutes Wed Dec 30).",
   "sources": [
+    "CryptoTicker",
+    "The Cryptonomist",
     "Cointelegraph",
     "Kitco",
-    "CryptoTicker",
-    "CryptoSlate",
     "Trading Economics",
-    "KuCoin News",
-    "Al Jazeera"
+    "Tribune/Al Jazeera (Cuba)"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed for the weekend; Christmas Eve gains on softer dollar offset by 5%+ 10Y yields and Fed hike bets; Cuba tensions a background risk only.",
+      "reason": "Market closed for the weekend; Christmas Eve gains on softer dollar offset by high Treasury yields and Fed hike bets; US-Cuba tensions background risk only.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "Silver": {
@@ -27,14 +26,14 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "Holding ~$49K after failing to keep $50K; Glassnode warns ~$41K December low could be retested; no new shock.",
-      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      "reason": "Holding ~$49K after failing to keep $50K; Fear & Greed 15; no new shock in the last hours.",
+      "source": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase Christmas exploiter holds ~38-42K ETH (sell overhang); unconfirmed report of a Lido operator (Launchnodes) breach forcing validator exits.",
-      "source": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      "reason": "Coinbase Christmas deposit-bug exploit (est. ~$80-86M, unconfirmed) contained per Coinbase, but exploiter's ETH holdings are a potential sell overhang.",
+      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
     },
     "SOL": {
       "status": "green",
@@ -83,6 +82,15 @@
     {
       "time": "2026-12-28T15:30:00Z",
       "name": "US Dallas Fed Manufacturing Index (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-29T14:00:00Z",
+      "name": "US S&P/Case-Shiller Home Price Index (Oct)",
       "impact": "medium",
       "markets": [
         "Gold",
