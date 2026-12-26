@@ -1,33 +1,32 @@
 {
-  "updated": "2026-12-26T00:20:00Z",
-  "valid_until": "2026-12-26T05:20:00Z",
-  "summary": "Quiet post-Christmas session: BTC holds near $50K after holiday short squeeze and ETF inflows, metals closed for the holiday, no verified shock news and no high-impact data in the next 72 hours (FOMC minutes Dec 30).",
+  "updated": "2026-12-26T02:15:00Z",
+  "valid_until": "2026-12-26T07:15:00Z",
+  "summary": "Quiet weekend after Christmas: BTC near $49.5K, metals closed until Monday, no verified shock news and no high-impact data in the next 72 hours (FOMC minutes Dec 30).",
   "sources": [
-    "Trending Topics",
     "Cointelegraph",
     "Kitco",
-    "Federal Reserve calendar (via Regards of Wall Street)",
     "Thrive in Markets calendar",
-    "Binance Square"
+    "Federal Reserve calendar",
+    "Binance delisting news (CoinStats/Mitrade)"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Holiday-thin market; last recovered Dec 23; no shock news.",
+      "reason": "Weekend/holiday-closed market; last move a recovery on Dec 23; no shock news.",
       "source": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
     },
     "Silver": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Holiday-thin market; no specific news.",
+      "reason": "Weekend/holiday-closed market; no specific news.",
       "source": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
     },
     "BTC": {
       "status": "green",
       "bias": "up",
-      "reason": "Near $50K after ~$260M short liquidations and $282M Dec 24 ETF inflows; thin liquidity, F&G extreme fear (15).",
-      "source": "https://www.trendingtopics.eu/bitcoin-50000-dollars-christmas-rally/"
+      "reason": "Around $49.5K after holiday short squeeze; thin weekend liquidity, no verified shock news.",
+      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     "ETH": {
       "status": "green",
@@ -39,12 +38,12 @@
       "status": "green",
       "bias": "neutral",
       "reason": "No network issues or coin-specific news found.",
-      "source": ""
+      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No Binance incidents or withdrawal halts found.",
+      "reason": "No Binance incidents or withdrawal halts; December delistings do not involve tracked coins.",
       "source": ""
     },
     "DOGE": {
