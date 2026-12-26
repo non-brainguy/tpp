@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-26T08:15:00Z",
-  "valid_until": "2026-12-26T13:15:00Z",
-  "summary": "Quiet holiday Saturday: BTC near ~$50K in thin liquidity, metals closed until Monday after Christmas Eve gains; no verified shock news, only medium-impact data (Dallas Fed) in the next 72 hours, FOMC minutes due Wednesday Dec 30.",
+  "updated": "2026-12-26T10:15:00Z",
+  "valid_until": "2026-12-26T15:15:00Z",
+  "summary": "Thin holiday Saturday: BTC slipped ~2% to ~$48.9K, Coinbase confirmed a patched deposit-bug exploit of corporate funds (customer funds safe, ~$80M unconfirmed, attacker swapped into ~38K ETH), metals closed until Monday; no high-impact data in the next 72 hours, FOMC minutes Wed Dec 30.",
   "sources": [
     "Cointelegraph",
     "Kitco",
     "Trading Economics",
-    "Yahoo Finance (checked, 2025 story discarded)"
+    "CoinAlertNews",
+    "MarketAlleys"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed for the weekend; extended gains on Christmas Eve as the dollar eased; no shock news.",
+      "reason": "Market closed for the weekend; gained on Christmas Eve as the dollar eased; no shock news.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
     },
     "Silver": {
@@ -23,56 +24,56 @@
     },
     "BTC": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "Hovering near $50K in thin holiday liquidity after a rejection at $51.3K; small ETF outflows, no verified shock news.",
-      "source": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+      "bias": "down",
+      "reason": "Down ~2% to ~$48.9K in thin liquidity; Coinbase exploit hit only corporate funds and is patched, not a systemic shock.",
+      "source": "https://coinalertnews.com/news/2026/12/26/bitcoin-rally-fades-gold-slides"
     },
     "ETH": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Around $1,570; ETH ETF inflow streak ended, no ETH-specific shock news.",
-      "source": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
+      "status": "yellow",
+      "bias": "down",
+      "reason": "Coinbase exploiter reportedly swapped stolen funds into ~38K ETH (~$61M); possible selling overhang, exploit itself contained.",
+      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No network issues or coin-specific news found.",
-      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
       "reason": "No Binance incidents or withdrawal halts found.",
-      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "source": ""
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
       "source": ""
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
       "source": ""
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
       "source": ""
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
       "source": ""
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
       "source": ""
     }
   },
@@ -83,8 +84,7 @@
       "impact": "medium",
       "markets": [
         "Gold",
-        "Silver",
-        "CRYPTO"
+        "Silver"
       ]
     }
   ]
