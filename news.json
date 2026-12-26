@@ -1,39 +1,41 @@
 {
-  "updated": "2026-12-26T16:15:00Z",
-  "valid_until": "2026-12-26T21:15:00Z",
-  "summary": "Quiet holiday weekend: BTC ~$49K in extreme fear with no new shock, Coinbase Christmas exploit contained but exploiter's ETH remains an overhang, metals closed until Monday; no high-impact data in the next 72h (FOMC minutes Wed Dec 30).",
+  "updated": "2026-12-26T18:12:00Z",
+  "valid_until": "2026-12-26T23:12:00Z",
+  "summary": "Quiet holiday Saturday: BTC ~$49K in extreme fear (F&G 15) with no new shock; Coinbase exploit and Lido/Launchnodes validator exit remain ETH overhangs; US-Cuba tension is background risk; metals closed until Monday and no high-impact data in the next 72h.",
   "sources": [
-    "CryptoTicker",
-    "The Cryptonomist",
-    "Cointelegraph",
+    "Cointelegraph (via QUE.com)",
+    "CoinCodex",
+    "Koin Bulteni",
+    "News Today World",
     "Kitco",
     "Trading Economics",
-    "Tribune/Al Jazeera (Cuba)"
+    "US News/Yahoo (Cuba)",
+    "The Hacker News"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "Market closed for the weekend; Christmas Eve gains on softer dollar offset by high Treasury yields and Fed hike bets; US-Cuba tensions background risk only.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      "bias": "up",
+      "reason": "Market closed for the weekend; US-Cuba military tension (no strike confirmed) is a supportive safe-haven background; next drivers FOMC minutes and jobless claims midweek.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed for the weekend; outperformed gold on Christmas Eve; no negative shock news.",
+      "reason": "Market closed for the weekend; outperformed on Christmas Eve; no negative shock news.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "Holding ~$49K after failing to keep $50K; Fear & Greed 15; no new shock in the last hours.",
-      "source": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
+      "reason": "Range-bound ~$48.7K-$50.2K, Fear & Greed 15; small ETF inflows last week; no new shock in recent hours.",
+      "source": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase Christmas deposit-bug exploit (est. ~$80-86M, unconfirmed) contained per Coinbase, but exploiter's ETH holdings are a potential sell overhang.",
-      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      "reason": "Coinbase Christmas deposit-bug exploit (~$80M flagged, ~38K ETH held by exploiter, unconfirmed) plus Lido/Launchnodes security breach forcing ~185K ETH validator exit over ~20 days; no new escalation.",
+      "source": "https://que.com/bitcoin-taps-50000-in-christmas-rebound-as-etf-inflows-return-but-exchange-and-staking-breaches-cap-the-cheer/"
     },
     "SOL": {
       "status": "green",
@@ -44,7 +46,7 @@
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No Binance incidents or withdrawal halts found.",
+      "reason": "No Binance incidents or withdrawal halts; recent Binance delistings do not involve tracked coins.",
       "source": ""
     },
     "DOGE": {
