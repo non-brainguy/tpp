@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26T02:15:00Z",
-  "valid_until": "2026-12-26T07:15:00Z",
-  "summary": "Quiet weekend after Christmas: BTC near $49.5K, metals closed until Monday, no verified shock news and no high-impact data in the next 72 hours (FOMC minutes Dec 30).",
+  "updated": "2026-12-26T04:15:00Z",
+  "valid_until": "2026-12-26T09:15:00Z",
+  "summary": "Quiet post-Christmas weekend: BTC near $49.5K, metals closed until Monday, no verified shock news and no high-impact data in the next 72 hours (FOMC minutes Dec 30).",
   "sources": [
     "Cointelegraph",
     "Kitco",
+    "WhaleRadar",
     "Thrive in Markets calendar",
-    "Federal Reserve calendar",
     "Binance delisting news (CoinStats/Mitrade)"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Weekend/holiday-closed market; last move a recovery on Dec 23; no shock news.",
+      "reason": "Weekend/holiday-closed market; no shock news since Dec 23 recovery.",
       "source": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
     },
     "Silver": {
@@ -25,7 +25,7 @@
     "BTC": {
       "status": "green",
       "bias": "up",
-      "reason": "Around $49.5K after holiday short squeeze; thin weekend liquidity, no verified shock news.",
+      "reason": "Holding near $49.5K after holiday rebound; thin weekend liquidity, no verified shock news.",
       "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     "ETH": {
@@ -44,7 +44,7 @@
       "status": "green",
       "bias": "neutral",
       "reason": "No Binance incidents or withdrawal halts; December delistings do not involve tracked coins.",
-      "source": ""
+      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     "DOGE": {
       "status": "green",
