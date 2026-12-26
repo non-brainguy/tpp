@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-26T10:15:00Z",
-  "valid_until": "2026-12-26T15:15:00Z",
-  "summary": "Thin holiday Saturday: BTC slipped ~2% to ~$48.9K, Coinbase confirmed a patched deposit-bug exploit of corporate funds (customer funds safe, ~$80M unconfirmed, attacker swapped into ~38K ETH), metals closed until Monday; no high-impact data in the next 72 hours, FOMC minutes Wed Dec 30.",
+  "updated": "2026-12-26T12:15:00Z",
+  "valid_until": "2026-12-26T17:15:00Z",
+  "summary": "Quiet holiday Saturday: BTC holds ~$49K after Christmas climb above $50K faded, Fear & Greed at 15; Coinbase's patched Christmas exploit (corporate funds only, ~$80-86M unconfirmed, attacker holds ~38-42K ETH) remains the main story; metals closed until Monday, FOMC minutes Wed Dec 30.",
   "sources": [
-    "Cointelegraph",
-    "Kitco",
+    "CryptoTicker",
+    "CryptoSlate",
+    "FinanceFeeds",
     "Trading Economics",
-    "CoinAlertNews",
-    "MarketAlleys"
+    "Newsquawk",
+    "Kitco"
   ],
   "markets": {
     "Gold": {
@@ -25,19 +26,19 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "Down ~2% to ~$48.9K in thin liquidity; Coinbase exploit hit only corporate funds and is patched, not a systemic shock.",
-      "source": "https://coinalertnews.com/news/2026/12/26/bitcoin-rally-fades-gold-slides"
+      "reason": "Flat around $49.2K after failing to hold $50K; Coinbase exploit hit only corporate funds and is patched, not systemic.",
+      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase exploiter reportedly swapped stolen funds into ~38K ETH (~$61M); possible selling overhang, exploit itself contained.",
-      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "reason": "Coinbase exploiter swapped stolen funds into ~38-42K ETH (~$60M+); possible selling overhang, exploit itself contained.",
+      "source": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     },
     "BNB": {
@@ -49,31 +50,31 @@
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; trading in thin holiday liquidity.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
       "source": ""
     }
   },
