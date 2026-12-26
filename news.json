@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-26T04:15:00Z",
-  "valid_until": "2026-12-26T09:15:00Z",
-  "summary": "Quiet post-Christmas weekend: BTC near $49.5K, metals closed until Monday, no verified shock news and no high-impact data in the next 72 hours (FOMC minutes Dec 30).",
+  "updated": "2026-12-26T06:15:00Z",
+  "valid_until": "2026-12-26T11:15:00Z",
+  "summary": "Quiet post-Christmas weekend: BTC slipped back below $50K to ~$49.2K, metals closed until Monday after Christmas Eve gains, no verified shock news and no high-impact data in the next 72 hours.",
   "sources": [
     "Cointelegraph",
+    "The Crypto Basic",
     "Kitco",
-    "WhaleRadar",
     "Thrive in Markets calendar",
-    "Binance delisting news (CoinStats/Mitrade)"
+    "Trading Economics"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "Weekend/holiday-closed market; no shock news since Dec 23 recovery.",
-      "source": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+      "bias": "up",
+      "reason": "Market closed for the weekend; extended gains on Christmas Eve as the dollar eased; no shock news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
     },
     "Silver": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "Weekend/holiday-closed market; no specific news.",
-      "source": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+      "bias": "up",
+      "reason": "Market closed for the weekend; gained with gold on Christmas Eve; no specific negative news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
     },
     "BTC": {
       "status": "green",
-      "bias": "up",
-      "reason": "Holding near $49.5K after holiday rebound; thin weekend liquidity, no verified shock news.",
-      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "bias": "neutral",
+      "reason": "Rejected at $51.3K, back near $49.2K in thin holiday liquidity; small ETF outflows, no verified shock news.",
+      "source": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
     },
     "ETH": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Around $1,570, lagging BTC; no ETH-specific shock news.",
-      "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      "reason": "Around $1,570; ETH ETF inflow streak ended, no ETH-specific shock news.",
+      "source": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
     },
     "SOL": {
       "status": "green",
@@ -43,7 +43,7 @@
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No Binance incidents or withdrawal halts; December delistings do not involve tracked coins.",
+      "reason": "No Binance incidents or withdrawal halts found.",
       "source": "https://cointelegraph.com/news/what-happened-in-crypto-today"
     },
     "DOGE": {
