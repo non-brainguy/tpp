@@ -1,38 +1,39 @@
 {
-  "updated": "2026-12-26T12:15:00Z",
-  "valid_until": "2026-12-26T17:15:00Z",
-  "summary": "Quiet holiday Saturday: BTC holds ~$49K after Christmas climb above $50K faded, Fear & Greed at 15; Coinbase's patched Christmas exploit (corporate funds only, ~$80-86M unconfirmed, attacker holds ~38-42K ETH) remains the main story; metals closed until Monday, FOMC minutes Wed Dec 30.",
+  "updated": "2026-12-26T14:11:00Z",
+  "valid_until": "2026-12-26T19:11:00Z",
+  "summary": "No new shocks in the last hours: BTC flat near $49K, Coinbase Christmas exploit remains contained but its ETH stash is an overhang, metals closed until Monday, US-Cuba tensions elevated but no military action; FOMC minutes Wed Dec 30.",
   "sources": [
+    "Cointelegraph",
+    "Kitco",
     "CryptoTicker",
     "CryptoSlate",
-    "FinanceFeeds",
     "Trading Economics",
-    "Newsquawk",
-    "Kitco"
+    "KuCoin News",
+    "Al Jazeera"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "up",
-      "reason": "Market closed for the weekend; gained on Christmas Eve as the dollar eased; no shock news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+      "bias": "neutral",
+      "reason": "Market closed for the weekend; Christmas Eve gains on softer dollar offset by 5%+ 10Y yields and Fed hike bets; Cuba tensions a background risk only.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed for the weekend; gained with gold on Christmas Eve; no specific negative news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+      "reason": "Market closed for the weekend; outperformed gold on Christmas Eve; no negative shock news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "Flat around $49.2K after failing to hold $50K; Coinbase exploit hit only corporate funds and is patched, not systemic.",
+      "reason": "Holding ~$49K after failing to keep $50K; Glassnode warns ~$41K December low could be retested; no new shock.",
       "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase exploiter swapped stolen funds into ~38-42K ETH (~$60M+); possible selling overhang, exploit itself contained.",
+      "reason": "Coinbase Christmas exploiter holds ~38-42K ETH (sell overhang); unconfirmed report of a Lido operator (Launchnodes) breach forcing validator exits.",
       "source": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
     },
     "SOL": {
