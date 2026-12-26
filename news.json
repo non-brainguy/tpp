@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26T20:12:00Z",
-  "valid_until": "2026-12-27T01:12:00Z",
-  "summary": "Quiet holiday Saturday: BTC ~$49K in extreme fear (F&G 15) with no new shock; the Dec 25 Coinbase exploit (corporate funds only, patched) remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (Fed minutes Dec 30).",
+  "updated": "2026-12-26T22:11:00Z",
+  "valid_until": "2026-12-27T03:11:00Z",
+  "summary": "Quiet holiday Saturday evening: BTC ~$49.3K (-1%) in extreme fear (F&G 15) with no new hacks or exchange issues; Dec 25 Coinbase exploit (corporate funds, patched) remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (Fed minutes Dec 30).",
   "sources": [
+    "The Motley Fool",
+    "FinanceFeeds",
     "CoinDesk",
     "Kitco",
-    "Trading Economics",
     "CryptoTicker",
-    "MarketAlleys",
-    "CryptoDaily"
+    "Trading Economics"
   ],
   "markets": {
     "Gold": {
@@ -26,25 +26,25 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49K, down ~17% in December, Fear & Greed 15; no new shock in recent hours; ETF flows resume reporting Monday.",
-      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      "reason": "~$49.3K (-1% on day), Fear & Greed 15; Christmas push above $50K faded; no new shock; spot ETFs reopen Monday.",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase Dec 25 deposit-bug exploit (~$80-86M corporate funds, customers unaffected, patched); stolen funds swapped into ETH and could be sold; no new escalation.",
+      "reason": "~$1,576 (-0.8%); Dec 25 Coinbase deposit-bug exploit (~$80-86M corporate funds, customers unaffected, patched) - stolen ETH could be sold; no new escalation.",
       "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Down ~2-3% with the market but no coin-specific shock news found.",
+      "reason": "~$60 (-2%) with the market; no coin-specific shock news found.",
       "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No Binance incidents or withdrawal halts found.",
+      "reason": "~$466 (+0.3% 24h, +3% 7d); no Binance incidents or withdrawal halts found.",
       "source": ""
     },
     "DOGE": {
@@ -74,7 +74,7 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
+      "reason": "~$0.286, flat; no coin-specific shock news found.",
       "source": ""
     }
   },
