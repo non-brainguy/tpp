@@ -1,82 +1,80 @@
 {
-  "updated": "2026-12-26T18:12:00Z",
-  "valid_until": "2026-12-26T23:12:00Z",
-  "summary": "Quiet holiday Saturday: BTC ~$49K in extreme fear (F&G 15) with no new shock; Coinbase exploit and Lido/Launchnodes validator exit remain ETH overhangs; US-Cuba tension is background risk; metals closed until Monday and no high-impact data in the next 72h.",
+  "updated": "2026-12-26T20:12:00Z",
+  "valid_until": "2026-12-27T01:12:00Z",
+  "summary": "Quiet holiday Saturday: BTC ~$49K in extreme fear (F&G 15) with no new shock; the Dec 25 Coinbase exploit (corporate funds only, patched) remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (Fed minutes Dec 30).",
   "sources": [
-    "Cointelegraph (via QUE.com)",
-    "CoinCodex",
-    "Koin Bulteni",
-    "News Today World",
+    "CoinDesk",
     "Kitco",
     "Trading Economics",
-    "US News/Yahoo (Cuba)",
-    "The Hacker News"
+    "CryptoTicker",
+    "MarketAlleys",
+    "CryptoDaily"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "up",
-      "reason": "Market closed for the weekend; US-Cuba military tension (no strike confirmed) is a supportive safe-haven background; next drivers FOMC minutes and jobless claims midweek.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      "bias": "neutral",
+      "reason": "Market closed for the weekend; softer dollar and US-China truce extension support, but ~85% odds of a January Fed hike and 10y yield ~5% weigh.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed for the weekend; outperformed on Christmas Eve; no negative shock news.",
+      "reason": "Market closed for the weekend; outperformed gold on US-China trade truce extension; no negative shock news.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "Range-bound ~$48.7K-$50.2K, Fear & Greed 15; small ETF inflows last week; no new shock in recent hours.",
-      "source": "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026/"
+      "reason": "~$49K, down ~17% in December, Fear & Greed 15; no new shock in recent hours; ETF flows resume reporting Monday.",
+      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Coinbase Christmas deposit-bug exploit (~$80M flagged, ~38K ETH held by exploiter, unconfirmed) plus Lido/Launchnodes security breach forcing ~185K ETH validator exit over ~20 days; no new escalation.",
-      "source": "https://que.com/bitcoin-taps-50000-in-christmas-rebound-as-etf-inflows-return-but-exchange-and-staking-breaches-cap-the-cheer/"
+      "reason": "Coinbase Dec 25 deposit-bug exploit (~$80-86M corporate funds, customers unaffected, patched); stolen funds swapped into ETH and could be sold; no new escalation.",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "Down ~2-3% with the market but no coin-specific shock news found.",
       "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No Binance incidents or withdrawal halts; recent Binance delistings do not involve tracked coins.",
+      "reason": "No Binance incidents or withdrawal halts found.",
       "source": ""
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; quiet holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     }
   },
@@ -84,6 +82,15 @@
     {
       "time": "2026-12-28T15:30:00Z",
       "name": "US Dallas Fed Manufacturing Index (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-29T13:30:00Z",
+      "name": "US Advance Goods Trade Balance (Nov)",
       "impact": "medium",
       "markets": [
         "Gold",
