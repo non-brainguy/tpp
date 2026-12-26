@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-26T06:15:00Z",
-  "valid_until": "2026-12-26T11:15:00Z",
-  "summary": "Quiet post-Christmas weekend: BTC slipped back below $50K to ~$49.2K, metals closed until Monday after Christmas Eve gains, no verified shock news and no high-impact data in the next 72 hours.",
+  "updated": "2026-12-26T08:15:00Z",
+  "valid_until": "2026-12-26T13:15:00Z",
+  "summary": "Quiet holiday Saturday: BTC near ~$50K in thin liquidity, metals closed until Monday after Christmas Eve gains; no verified shock news, only medium-impact data (Dallas Fed) in the next 72 hours, FOMC minutes due Wednesday Dec 30.",
   "sources": [
     "Cointelegraph",
-    "The Crypto Basic",
     "Kitco",
-    "Thrive in Markets calendar",
-    "Trading Economics"
+    "Trading Economics",
+    "Yahoo Finance (checked, 2025 story discarded)"
   ],
   "markets": {
     "Gold": {
@@ -25,8 +24,8 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Rejected at $51.3K, back near $49.2K in thin holiday liquidity; small ETF outflows, no verified shock news.",
-      "source": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
+      "reason": "Hovering near $50K in thin holiday liquidity after a rejection at $51.3K; small ETF outflows, no verified shock news.",
+      "source": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
     },
     "ETH": {
       "status": "green",
@@ -77,5 +76,16 @@
       "source": ""
     }
   },
-  "events": []
+  "events": [
+    {
+      "time": "2026-12-28T15:30:00Z",
+      "name": "US Dallas Fed Manufacturing Index (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    }
+  ]
 }
