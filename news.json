@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-27T02:11:00Z",
-  "valid_until": "2026-12-27T07:11:00Z",
-  "summary": "Quiet holiday weekend: BTC ~$49.4K in extreme fear, no new major hacks or exchange halts overnight; Coinbase Dec 25 exploit and small Antarctic Wallet hack (~1,565 ETH est.) keep a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC).",
+  "updated": "2026-12-27T04:11:00Z",
+  "valid_until": "2026-12-27T09:11:00Z",
+  "summary": "Quiet Sunday Asia session: BTC ~$49.2K and ETH ~$1,578 in extreme fear, no new hacks, exchange halts or delistings; Coinbase Dec 25 exploit and Antarctic Wallet hack keep a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC, just outside).",
   "sources": [
+    "Investing.com",
+    "FinanceFeeds",
     "KuCoin News",
     "TokenPost",
-    "CryptoTicker",
     "Kitco",
     "Newsquawk",
-    "Trading Economics",
-    "PeckShield (via CryptoNews)"
+    "CryptoNews (via crypto briefing)"
   ],
   "markets": {
     "Gold": {
@@ -27,13 +27,13 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49.4K, flat in extreme fear (F&G 15); no new shock overnight; spot ETFs reopen Monday after $281.7M inflow on Dec 24.",
-      "source": "https://www.tokenpost.com/news/investing/82498"
+      "reason": "~$49.2K, +0.4% in Asia, extreme fear (F&G 15); ~$100M liquidations Saturday (mostly longs); January Fed-hike pricing weighs; no new shock.",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,580; Dec 25 Coinbase exploit (~$80-86M corporate funds, patched) plus Antarctic Wallet hack (~1,565 ETH est.) - possible stolen-ETH selling; no escalation.",
+      "reason": "~$1,578 (+1%); Dec 25 Coinbase exploit (~$80-86M corporate funds, patched) and Antarctic Wallet hack (~1,565 ETH est.) - possible stolen-ETH selling; no escalation.",
       "source": "https://www.kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000"
     },
     "SOL": {
@@ -51,7 +51,7 @@
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
+      "reason": "Down ~2.5% in Asia with weak market; no coin-specific shock news.",
       "source": ""
     },
     "AVAX": {
