@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-27T10:12:00Z",
-  "valid_until": "2026-12-27T15:12:00Z",
-  "summary": "Quiet Sunday: BTC ~$49.2K, ETH ~$1,580, crypto in extreme fear (F&G ~15); no new hacks, exchange halts, delistings or geopolitical shocks in recent hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
+  "updated": "2026-12-27T12:15:00Z",
+  "valid_until": "2026-12-27T17:15:00Z",
+  "summary": "Quiet Sunday: BTC ~$49.7K (+1.8% 24h) testing $50K, ETH ~$1,590, sentiment still extreme fear (F&G ~13); no new hacks, exchange halts, delistings or geopolitical shocks in recent hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
   "sources": [
-    "Yahoo Finance/Investing.com",
-    "Cryptoticker",
-    "Kitco",
-    "PrimeXBT news",
+    "crypto.news",
+    "Archyde",
+    "Cointelegraph",
+    "USAGold",
     "Trading Economics",
-    "Cointelegraph"
+    "Cryptoticker"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed until Monday; ~$3,640 after holiday rebound; January Fed-hike pricing supports dollar; no shock news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      "reason": "Market closed until Monday; ~$3,650 after holiday rebound; January Fed-hike pricing supports dollar; no shock news.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed until Monday; rebounded above $42.50 in thin holiday trade; no negative shock news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      "reason": "Market closed until Monday; climbed ~2% in thin Christmas trade; no negative shock news.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
     },
     "BTC": {
       "status": "green",
-      "bias": "down",
-      "reason": "~$49.2K, -17% in December, extreme fear (F&G 15); Fed-hike pricing and long liquidations weigh; no new shock.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
+      "bias": "neutral",
+      "reason": "~$49.7K, +1.8% 24h and ~+7% week but -17% in December; extreme fear (F&G 13); no new shock.",
+      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Dec 25 Coinbase exploit (~$80-86M corporate funds, customer funds safe, bug fixed) - possible stolen-funds selling overhang; no escalation.",
-      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
+      "reason": "~$1,590 (+2%); Dec 25 Coinbase exploit (~$85M corporate funds, customer funds safe) - hacker still moving funds, mild selling overhang; no escalation.",
+      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
     },
     "SOL": {
       "status": "green",
-      "bias": "down",
-      "reason": "No shock; SOL Strategies selling ~35% of its SOL holdings to service loans is a mild weight (-0.8% week).",
-      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
+      "bias": "neutral",
+      "reason": "~$60.3 (+1%); SOL Strategies treasury sale is a mild weight; no hack/outage news.",
+      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
     },
     "BNB": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "bias": "up",
+      "reason": "~$469 (+1.3%); no coin-specific shock news found.",
+      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
     },
     "DOGE": {
       "status": "green",
