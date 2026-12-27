@@ -1,122 +1,22 @@
 {
-  "updated": "2026-12-27T20:10:00Z",
-  "valid_until": "2026-12-28T01:10:00Z",
-  "summary": "Quiet Sunday evening: BTC hovering around $49.8K–$50K after brief pops above $50K, modest liquidations (~$110–150M/24h, balanced); no new hacks, exchange halts, delistings or geopolitical shocks; Fear & Greed extreme fear (15–16); mild ETH overhang from Lido/Launchnodes exit; metals closed until Monday; FOMC minutes Dec 30 19:00 UTC now inside 72h window.",
-  "sources": [
-    "KuCoin News",
-    "MarketIntelLabs",
-    "The Company Chronicle",
-    "Cointelegraph",
-    "TokenPost",
-    "CryptoSlate",
-    "USAGOLD",
-    "Kitco",
-    "Trading Economics",
-    "Newsquawk"
-  ],
+  "updated": "2026-12-27T22:15:00Z",
+  "valid_until": "2026-12-28T03:15:00Z",
+  "summary": "Quiet holiday-weekend trade: no new verified shocks in the last 6 hours; BTC holds near $50K, metals pressured by Fed hike bets and ~5% 10Y yields; FOMC minutes due Wednesday.",
+  "sources": ["Motley Fool (Dec 27 crypto market)", "The Company Chronicle", "CryptoDaily", "Cointelegraph", "USAGOLD", "Newsquawk", "Trading Economics"],
   "markets": {
-    "Gold": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Market closed until Monday; ~$3,640 near weekly lows on Fed-hike fears; no shock news; FOMC minutes Wed.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
-    },
-    "Silver": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Market closed until Monday; no negative shock news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
-    },
-    "BTC": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$49.8K–$50K, brief pops above $50K faded; liquidations balanced, no shock news; hawkish Fed/high yields are background.",
-      "source": "https://www.kucoin.com/news/flash/bitcoin-briefly-surpasses-50-000-fed-minutes-and-jobs-data-to-watch-in-new-year-s-first-week"
-    },
-    "ETH": {
-      "status": "yellow",
-      "bias": "down",
-      "reason": "~$1,593 (+1%); Lido/Launchnodes validator exit (~$290M, no slashing per Lido) and Dec 25 exploit keep a mild overhang; no escalation.",
-      "source": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
-    },
-    "SOL": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$60.5 (+0.6%); no hack/outage news.",
-      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
-    },
-    "BNB": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$469 (+0.6%); Binance staff-PC intrusion report (no customer losses per Binance) is background; no new shock.",
-      "source": "https://crypto.news/binance-employees-north-korea-facestealer-crypto-hack"
-    },
-    "DOGE": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$0.0485 (-1.7%); no coin-specific shock news.",
-      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
-    },
-    "AVAX": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$5.79 (+1%); no coin-specific shock news.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
-    },
-    "NEAR": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Weak week with no identified catalyst; no hack/outage news found.",
-      "source": ""
-    },
-    "LINK": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "~$7.89 (+0.7%); no coin-specific shock news.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
-    },
-    "TRX": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found.",
-      "source": ""
-    }
+    "Gold":   {"status":"green", "bias":"down", "reason":"Thin holiday trade near $3,650; core PCE 3.4% and January hike bets with 10Y near 5% are a headwind, but no shock.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"},
+    "Silver": {"status":"green", "bias":"neutral", "reason":"Silver firmer in thin trade (~$43); same hawkish-Fed headwind as gold, no shock news.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"},
+    "BTC":    {"status":"green", "bias":"neutral", "reason":"Holding near $49.8K (+7% w/w); ETF flows mixed (Dec outflows ~$1.7B, Christmas Eve inflow); Coinbase Dec 25 exploit hit corporate funds only.", "source":"https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"Lido operator Launchnodes breach (Dec 23-25): ~183K staked ETH went offline, no funds reported stolen, validators exiting through Jan 12; ETH showed no sharp reaction.", "source":"https://cryptodaily.co.uk/2026/12/182-897-staked-eth-went-offline-in-launchnodes-shutdown-lido-says"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; ~$60, SOL ETFs among 2026 inflow leaders.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; Binance delistings this month do not involve BNB.", "source":""},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news; memecoin sector weak.", "source":""},
+    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""}
   },
   "events": [
-    {
-      "time": "2026-12-28T13:30:00Z",
-      "name": "US Advance Goods Trade Balance & Inventories (Nov)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-28T15:30:00Z",
-      "name": "US Dallas Fed Manufacturing Index (Dec)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-29T14:00:00Z",
-      "name": "US S&P/Case-Shiller & FHFA House Price Index (Oct)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver"
-      ]
-    },
-    {
-      "time": "2026-12-30T19:00:00Z",
-      "name": "FOMC Meeting Minutes (Dec)",
-      "impact": "high",
-      "markets": [
-        "ALL"
-      ]
-    }
+    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"medium", "markets":["ALL"]}
   ]
 }
