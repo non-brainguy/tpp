@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-27T00:12:00Z",
-  "valid_until": "2026-12-27T05:12:00Z",
-  "summary": "Quiet holiday weekend night: BTC ~$49.3K in extreme fear with no new hacks or exchange issues; Dec 25 Coinbase exploit remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (FOMC minutes Dec 30 19:00 UTC).",
+  "updated": "2026-12-27T02:11:00Z",
+  "valid_until": "2026-12-27T07:11:00Z",
+  "summary": "Quiet holiday weekend: BTC ~$49.4K in extreme fear, no new major hacks or exchange halts overnight; Coinbase Dec 25 exploit and small Antarctic Wallet hack (~1,565 ETH est.) keep a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC).",
   "sources": [
-    "The Crypto Desk",
+    "KuCoin News",
+    "TokenPost",
     "CryptoTicker",
     "Kitco",
     "Newsquawk",
     "Trading Economics",
-    "CryptoNews (PeckShield)"
+    "PeckShield (via CryptoNews)"
   ],
   "markets": {
     "Gold": {
@@ -26,25 +27,25 @@
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49.3K in extreme fear (F&G 15), weak December; no new shock overnight; spot ETFs reopen Monday.",
-      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      "reason": "~$49.4K, flat in extreme fear (F&G 15); no new shock overnight; spot ETFs reopen Monday after $281.7M inflow on Dec 24.",
+      "source": "https://www.tokenpost.com/news/investing/82498"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,575; Dec 25 Coinbase deposit-bug exploit (~$80-86M corporate funds, patched, customers unaffected) - stolen ETH could be sold; no new escalation found.",
-      "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december"
+      "reason": "~$1,580; Dec 25 Coinbase exploit (~$80-86M corporate funds, patched) plus Antarctic Wallet hack (~1,565 ETH est.) - possible stolen-ETH selling; no escalation.",
+      "source": "https://www.kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$60 drifting with the market; Japanese firm enish closing small SOL treasury (minor); no network or security issues.",
-      "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december"
+      "reason": "~$60, slightly weaker with the market; no network or security issues.",
+      "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$466; no Binance incidents or withdrawal halts found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     },
     "DOGE": {
@@ -74,7 +75,7 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Flat; no coin-specific shock news found.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
       "source": ""
     }
   },
