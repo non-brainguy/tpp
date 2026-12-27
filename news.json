@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-27T14:11:00Z",
-  "valid_until": "2026-12-27T19:11:00Z",
-  "summary": "Quiet Sunday afternoon: BTC ~$49.8K holding near $50K, ETH ~$1,594; no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Binance-staff North Korea intrusion report (no customer losses per Binance) and Lido/Launchnodes validator exits are non-shock background; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
+  "updated": "2026-12-27T16:15:00Z",
+  "valid_until": "2026-12-27T21:15:00Z",
+  "summary": "Quiet Sunday: BTC ~$49.8K (+0.9% 24h) just under $50K, ETH ~$1,593; no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; ETFs heading for first annual net outflow (background); Lido/Launchnodes exit keeps mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
   "sources": [
+    "News Today World (CoinGecko data)",
     "The Company Chronicle",
-    "crypto.news",
     "Cointelegraph",
     "Kitco",
-    "Newsquawk",
-    "BusinessToday"
+    "Trading Economics",
+    "Newsquawk"
   ],
   "markets": {
     "Gold": {
@@ -26,32 +26,32 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$49.8K (+0.8% 24h, ~+7% week); ETFs small net weekly inflow; no new shock.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+      "reason": "~$49.8K (+0.9% 24h, range 49.0-50.1K); ETFs on track for first annual net outflow (background, not shock); no new shock.",
+      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,594 (+1%); Dec 25 Coinbase exploit and Lido/Launchnodes breach (~$290M stake exiting over ~20 days, no keys/slashing per Lido) keep a mild overhang; no escalation.",
+      "reason": "~$1,593 (+1%); Lido/Launchnodes validator exit (~$290M, no slashing per Lido) and Dec 25 exploit keep a mild overhang; no escalation.",
       "source": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$60.5 (+0.5%); no hack/outage news.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+      "reason": "~$60.5 (+0.6%); no hack/outage news.",
+      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$467; WSJ: North Korean hackers compromised Binance staff PCs earlier - Binance says no customer/company losses; not a shock.",
+      "reason": "~$469 (+0.6%); Binance staff-PC intrusion report (no customer losses per Binance) is background; no new shock.",
       "source": "https://crypto.news/binance-employees-north-korea-facestealer-crypto-hack"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$0.049 (-1%); no coin-specific shock news.",
-      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+      "reason": "~$0.0485 (-1.7%); no coin-specific shock news.",
+      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
     },
     "AVAX": {
       "status": "green",
