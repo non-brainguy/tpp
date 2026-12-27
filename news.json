@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-26T22:11:00Z",
-  "valid_until": "2026-12-27T03:11:00Z",
-  "summary": "Quiet holiday Saturday evening: BTC ~$49.3K (-1%) in extreme fear (F&G 15) with no new hacks or exchange issues; Dec 25 Coinbase exploit (corporate funds, patched) remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (Fed minutes Dec 30).",
+  "updated": "2026-12-27T00:12:00Z",
+  "valid_until": "2026-12-27T05:12:00Z",
+  "summary": "Quiet holiday weekend night: BTC ~$49.3K in extreme fear with no new hacks or exchange issues; Dec 25 Coinbase exploit remains a minor ETH overhang; metals closed until Monday; no high-impact data in the next 72h (FOMC minutes Dec 30 19:00 UTC).",
   "sources": [
-    "The Motley Fool",
-    "FinanceFeeds",
-    "CoinDesk",
-    "Kitco",
+    "The Crypto Desk",
     "CryptoTicker",
-    "Trading Economics"
+    "Kitco",
+    "Newsquawk",
+    "Trading Economics",
+    "CryptoNews (PeckShield)"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed for the weekend; softer dollar and US-China truce extension support, but ~85% odds of a January Fed hike and 10y yield ~5% weigh.",
+      "reason": "Market closed until Monday; softer dollar and US-China truce extension support, but high January Fed-hike odds and ~5% 10y yields weigh.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed for the weekend; outperformed gold on US-China trade truce extension; no negative shock news.",
+      "reason": "Market closed until Monday; outperformed gold on US-China trade truce extension; no negative shock news.",
       "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49.3K (-1% on day), Fear & Greed 15; Christmas push above $50K faded; no new shock; spot ETFs reopen Monday.",
-      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+      "reason": "~$49.3K in extreme fear (F&G 15), weak December; no new shock overnight; spot ETFs reopen Monday.",
+      "source": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,576 (-0.8%); Dec 25 Coinbase deposit-bug exploit (~$80-86M corporate funds, customers unaffected, patched) - stolen ETH could be sold; no new escalation.",
-      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+      "reason": "~$1,575; Dec 25 Coinbase deposit-bug exploit (~$80-86M corporate funds, patched, customers unaffected) - stolen ETH could be sold; no new escalation found.",
+      "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$60 (-2%) with the market; no coin-specific shock news found.",
-      "source": ""
+      "reason": "~$60 drifting with the market; Japanese firm enish closing small SOL treasury (minor); no network or security issues.",
+      "source": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-26-december"
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$466 (+0.3% 24h, +3% 7d); no Binance incidents or withdrawal halts found.",
+      "reason": "~$466; no Binance incidents or withdrawal halts found.",
       "source": ""
     },
     "DOGE": {
@@ -74,7 +74,7 @@
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$0.286, flat; no coin-specific shock news found.",
+      "reason": "Flat; no coin-specific shock news found.",
       "source": ""
     }
   },
