@@ -1,11 +1,13 @@
 {
-  "updated": "2026-12-27T16:15:00Z",
-  "valid_until": "2026-12-27T21:15:00Z",
-  "summary": "Quiet Sunday: BTC ~$49.8K (+0.9% 24h) just under $50K, ETH ~$1,593; no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; ETFs heading for first annual net outflow (background); Lido/Launchnodes exit keeps mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
+  "updated": "2026-12-27T18:15:00Z",
+  "valid_until": "2026-12-27T23:15:00Z",
+  "summary": "Quiet Sunday evening: BTC ~$49.8K testing $50K after a mining-difficulty cut, ETH ~$1,593; no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Fear & Greed in extreme fear (16); Lido/Launchnodes exit keeps mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
   "sources": [
     "News Today World (CoinGecko data)",
     "The Company Chronicle",
     "Cointelegraph",
+    "QUE.com",
+    "USAGOLD",
     "Kitco",
     "Trading Economics",
     "Newsquawk"
@@ -26,8 +28,8 @@
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$49.8K (+0.9% 24h, range 49.0-50.1K); ETFs on track for first annual net outflow (background, not shock); no new shock.",
-      "source": "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/"
+      "reason": "~$49.8K, testing $50K after mining-difficulty cut; ETFs on track for first annual net outflow (background); no new shock.",
+      "source": "https://que.com/bitcoin-knocks-on-50000-again-after-mining-difficulty-cut-but-fear-still-rules-crypto"
     },
     "ETH": {
       "status": "yellow",
