@@ -1,46 +1,45 @@
 {
-  "updated": "2026-12-27T08:11:00Z",
-  "valid_until": "2026-12-27T13:11:00Z",
-  "summary": "Quiet Sunday morning: BTC ~$49.3K (+0.7% 24h) and crypto still in extreme fear (F&G 16); no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC, just outside).",
+  "updated": "2026-12-27T10:12:00Z",
+  "valid_until": "2026-12-27T15:12:00Z",
+  "summary": "Quiet Sunday: BTC ~$49.2K, ETH ~$1,580, crypto in extreme fear (F&G ~15); no new hacks, exchange halts, delistings or geopolitical shocks in recent hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
   "sources": [
+    "Yahoo Finance/Investing.com",
     "Cryptoticker",
-    "Altcoinbuzz",
-    "Cointelegraph",
-    "CryptoSlate",
-    "USAGOLD",
+    "Kitco",
+    "PrimeXBT news",
     "Trading Economics",
-    "PBS/AP"
+    "Cointelegraph"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed until Monday; held ~$3,650 in thin holiday trade; Fed-hike bets weigh while softer dollar supports; no shock news.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+      "reason": "Market closed until Monday; ~$3,640 after holiday rebound; January Fed-hike pricing supports dollar; no shock news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed until Monday; climbed ~2% in thin Christmas trade, outperforming gold; no negative shock news.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+      "reason": "Market closed until Monday; rebounded above $42.50 in thin holiday trade; no negative shock news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49.3K (+0.7% 24h), extreme fear (F&G 16); Jan 1 options skewed to puts, max pain ~$47K; January Fed-hike pricing weighs; no new shock.",
-      "source": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/"
+      "reason": "~$49.2K, -17% in December, extreme fear (F&G 15); Fed-hike pricing and long liquidations weigh; no new shock.",
+      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "Dec 25 Coinbase exploit (~$80-85M corporate funds, customer funds safe) - possible stolen-ETH selling overhang; no escalation in last hours.",
-      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "reason": "Dec 25 Coinbase exploit (~$80-86M corporate funds, customer funds safe, bug fixed) - possible stolen-funds selling overhang; no escalation.",
+      "source": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
     },
     "SOL": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "bias": "down",
+      "reason": "No shock; SOL Strategies selling ~35% of its SOL holdings to service loans is a mild weight (-0.8% week).",
+      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
     },
     "BNB": {
       "status": "green",
@@ -51,8 +50,8 @@
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "reason": "No shock; 21Shares closing tiny 2x DOGE fund (Jan 4) - negligible; weakest top-10 coin this week.",
+      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
     },
     "AVAX": {
       "status": "green",
@@ -62,9 +61,9 @@
     },
     "NEAR": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "bias": "down",
+      "reason": "-7.6% week (weakest of top 30) with no identified catalyst; no hack/outage news found.",
+      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
     },
     "LINK": {
       "status": "green",
@@ -81,8 +80,8 @@
   },
   "events": [
     {
-      "time": "2026-12-28T15:30:00Z",
-      "name": "US Dallas Fed Manufacturing Index (Dec)",
+      "time": "2026-12-28T13:30:00Z",
+      "name": "US Advance Goods Trade Balance & Inventories (Nov)",
       "impact": "medium",
       "markets": [
         "Gold",
@@ -90,8 +89,8 @@
       ]
     },
     {
-      "time": "2026-12-29T13:30:00Z",
-      "name": "US Advance Goods Trade Balance (Nov)",
+      "time": "2026-12-28T15:30:00Z",
+      "name": "US Dallas Fed Manufacturing Index (Dec)",
       "impact": "medium",
       "markets": [
         "Gold",
