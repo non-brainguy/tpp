@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-27T06:12:00Z",
-  "valid_until": "2026-12-27T11:12:00Z",
-  "summary": "Quiet Sunday: BTC ~$49.2K and ETH ~$1,578 in extreme fear (F&G 15), no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC, just outside).",
+  "updated": "2026-12-27T08:11:00Z",
+  "valid_until": "2026-12-27T13:11:00Z",
+  "summary": "Quiet Sunday morning: BTC ~$49.3K (+0.7% 24h) and crypto still in extreme fear (F&G 16); no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC, just outside).",
   "sources": [
-    "Investing.com",
-    "BigGo Finance",
-    "Nasdaq",
-    "Kitco",
-    "Newsquawk",
-    "Cryptobriefing",
-    "Yahoo Finance"
+    "Cryptoticker",
+    "Altcoinbuzz",
+    "Cointelegraph",
+    "CryptoSlate",
+    "USAGOLD",
+    "Trading Economics",
+    "PBS/AP"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed until Monday; softer dollar and US-China truce extension support, but high January Fed-hike odds and ~5% 10y yields weigh.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      "reason": "Market closed until Monday; held ~$3,650 in thin holiday trade; Fed-hike bets weigh while softer dollar supports; no shock news.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
     },
     "Silver": {
       "status": "green",
       "bias": "up",
-      "reason": "Market closed until Monday; outperformed gold on US-China trade truce extension; no negative shock news.",
-      "source": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      "reason": "Market closed until Monday; climbed ~2% in thin Christmas trade, outperforming gold; no negative shock news.",
+      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
     },
     "BTC": {
       "status": "green",
       "bias": "down",
-      "reason": "~$49.2K (+0.4%), extreme fear (F&G 15); ~$100M liquidations mostly longs; January Fed-hike pricing and strong dollar weigh; no new shock.",
-      "source": "https://finance.biggo.com/news/55f64607-2108-4d52-9a13-2e73062840f1"
+      "reason": "~$49.3K (+0.7% 24h), extreme fear (F&G 16); Jan 1 options skewed to puts, max pain ~$47K; January Fed-hike pricing weighs; no new shock.",
+      "source": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,578 (+1%); Dec 25 Coinbase exploit (~$80-86M corporate funds, patched, customer funds unaffected) - possible stolen-ETH selling; no escalation.",
-      "source": "https://finance.biggo.com/news/55f64607-2108-4d52-9a13-2e73062840f1"
+      "reason": "Dec 25 Coinbase exploit (~$80-85M corporate funds, customer funds safe) - possible stolen-ETH selling overhang; no escalation in last hours.",
+      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
     },
     "SOL": {
       "status": "green",
