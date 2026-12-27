@@ -1,80 +1,80 @@
 {
-  "updated": "2026-12-27T12:15:00Z",
-  "valid_until": "2026-12-27T17:15:00Z",
-  "summary": "Quiet Sunday: BTC ~$49.7K (+1.8% 24h) testing $50K, ETH ~$1,590, sentiment still extreme fear (F&G ~13); no new hacks, exchange halts, delistings or geopolitical shocks in recent hours; Coinbase Dec 25 exploit keeps a mild ETH overhang; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
+  "updated": "2026-12-27T14:11:00Z",
+  "valid_until": "2026-12-27T19:11:00Z",
+  "summary": "Quiet Sunday afternoon: BTC ~$49.8K holding near $50K, ETH ~$1,594; no new hacks, exchange halts, delistings or geopolitical shocks in the last hours; Binance-staff North Korea intrusion report (no customer losses per Binance) and Lido/Launchnodes validator exits are non-shock background; metals closed until Monday; no high-impact data in next 72h (FOMC minutes Dec 30 19:00 UTC just outside).",
   "sources": [
+    "The Company Chronicle",
     "crypto.news",
-    "Archyde",
     "Cointelegraph",
-    "USAGold",
-    "Trading Economics",
-    "Cryptoticker"
+    "Kitco",
+    "Newsquawk",
+    "BusinessToday"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "neutral",
-      "reason": "Market closed until Monday; ~$3,650 after holiday rebound; January Fed-hike pricing supports dollar; no shock news.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+      "reason": "Market closed until Monday; ~$3,640 near weekly lows on Fed-hike fears; no shock news; FOMC minutes Wed.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
     },
     "Silver": {
       "status": "green",
-      "bias": "up",
-      "reason": "Market closed until Monday; climbed ~2% in thin Christmas trade; no negative shock news.",
-      "source": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+      "bias": "neutral",
+      "reason": "Market closed until Monday; no negative shock news.",
+      "source": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
     },
     "BTC": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$49.7K, +1.8% 24h and ~+7% week but -17% in December; extreme fear (F&G 13); no new shock.",
-      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+      "reason": "~$49.8K (+0.8% 24h, ~+7% week); ETFs small net weekly inflow; no new shock.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$1,590 (+2%); Dec 25 Coinbase exploit (~$85M corporate funds, customer funds safe) - hacker still moving funds, mild selling overhang; no escalation.",
-      "source": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "reason": "~$1,594 (+1%); Dec 25 Coinbase exploit and Lido/Launchnodes breach (~$290M stake exiting over ~20 days, no keys/slashing per Lido) keep a mild overhang; no escalation.",
+      "source": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "~$60.3 (+1%); SOL Strategies treasury sale is a mild weight; no hack/outage news.",
-      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+      "reason": "~$60.5 (+0.5%); no hack/outage news.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
     },
     "BNB": {
       "status": "green",
-      "bias": "up",
-      "reason": "~$469 (+1.3%); no coin-specific shock news found.",
-      "source": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+      "bias": "neutral",
+      "reason": "~$467; WSJ: North Korean hackers compromised Binance staff PCs earlier - Binance says no customer/company losses; not a shock.",
+      "source": "https://crypto.news/binance-employees-north-korea-facestealer-crypto-hack"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No shock; 21Shares closing tiny 2x DOGE fund (Jan 4) - negligible; weakest top-10 coin this week.",
-      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
+      "reason": "~$0.049 (-1%); no coin-specific shock news.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "reason": "~$5.79 (+1%); no coin-specific shock news.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
     },
     "NEAR": {
       "status": "green",
       "bias": "down",
-      "reason": "-7.6% week (weakest of top 30) with no identified catalyst; no hack/outage news found.",
-      "source": "https://cryptoticker.io/en/crypto-market-week-52-2026"
+      "reason": "Weak week with no identified catalyst; no hack/outage news found.",
+      "source": ""
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
-      "source": ""
+      "reason": "~$7.89 (+0.7%); no coin-specific shock news.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific shock news (outages, hacks, delistings) found; thin holiday-weekend trading.",
+      "reason": "No coin-specific shock news (outages, hacks, delistings) found.",
       "source": ""
     }
   },
@@ -99,7 +99,7 @@
     },
     {
       "time": "2026-12-29T14:00:00Z",
-      "name": "US S&P/Case-Shiller Home Price Index (Oct)",
+      "name": "US S&P/Case-Shiller & FHFA House Price Index (Oct)",
       "impact": "medium",
       "markets": [
         "Gold",
