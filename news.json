@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-28T08:20:00Z",
-  "valid_until": "2026-12-28T13:20:00Z",
-  "summary": "No verified shocks: BTC ~$48.4K after failing at $50K (F&G 12, ~$100-200M liquidations, mostly longs) as US chip curbs on China hit risk assets and Mt. Gox moved 34,358 BTC to unknown wallets; gold slips toward $3,600 on ~5% 10y yields and January hike bets; FOMC minutes Wednesday 19:00 UTC.",
-  "sources": ["FXStreet", "CryptoTimes", "TheMoonShow", "gCaptain/Reuters", "TradingEconomics", "HokaNews"],
+  "updated": "2026-12-28T10:20:00Z",
+  "valid_until": "2026-12-28T15:20:00Z",
+  "summary": "No verified new shocks: BTC ~$48.3K (-3%) and ETH ~$1,540 (-4%) as Trump clears US chip curbs on China and risk assets slip; Mt. Gox moved ~34K BTC to unknown wallets; gold ~$3,600 (-1%) and silver ~$41.6 (-2%) on 85% January Fed-hike odds and firm USD; FOMC minutes Wednesday 19:00 UTC.",
+  "sources": ["Investing.com", "CoinDesk", "MarketSpeaker", "FXStreet", "Kitco", "Newsquawk", "CryptoTimes", "Altcoin Buzz"],
   "markets": {
-    "Gold":   {"status":"green", "bias":"down", "reason":"Trading just above $3,600 in a bearish channel; 10y yield >5%, ~85% odds of a January Fed hike and firm USD weigh; Iran-claimed Hormuz tanker incidents (US denies) offer only mild support.", "source":"https://www.fxstreet.com/news/gold-weakens-amid-fed-hike-bets-elevated-us-bond-yields-and-bullish-usd-202612280604"},
-    "Silver": {"status":"green", "bias":"down", "reason":"No silver-specific shock; same high-yield/strong-dollar headwind as gold.", "source":"https://www.fxstreet.com/news/gold-weakens-amid-fed-hike-bets-elevated-us-bond-yields-and-bullish-usd-202612280604"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"Mt. Gox moved 34,358 BTC (~$1.66B) to unidentified wallets today (not exchanges, repayment deadline Oct 2027) - supply-overhang risk; BTC ~$48.4K after rejecting $50K, US chip-curb risk-off.", "source":"https://www.cryptotimes.io/2026/12/28/mt-gox-linked-wallets-move-1-66b-worth-of-bitcoin-in-two-transfers/"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"Follows BTC lower in thin holiday trade; Lido operator Launchnodes breach (staked ETH exited, no theft reported) still in background.", "source":"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No new shock; WSJ-reported North Korean breach of Binance staff PCs is an older disclosure; Binance monitoring-tag list does not include BNB.", "source":"https://financefeeds.com/binance-hit-by-previously-undisclosed-north-korean-hacks-targeting-five-employees/"},
+    "Gold":   {"status":"green", "bias":"down", "reason":"Around $3,600 (-1%), down >16% YTD; 85% odds of a January Fed hike, >5% yields and firmer USD weigh. No shock.", "source":"https://marketspeaker.com/gold-below-3600-january-fed-hike-silver-december-28/"},
+    "Silver": {"status":"green", "bias":"down", "reason":"About $41.6 (-2%) on the same yield/dollar headwind; no silver-specific shock.", "source":"https://marketspeaker.com/gold-below-3600-january-fed-hike-silver-december-28/"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"~$48.3K (-3%, low $47.7K) as US chip export curbs on China hit risk assets; Mt. Gox moved 34,358 BTC to unidentified (non-exchange) wallets - supply-overhang risk; Coinbase Dec 25 deposit-bug exploit (corporate funds only).", "source":"https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"~$1,536 (-4%), underperforming BTC in risk-off holiday trade; Lido operator Launchnodes breach (no theft reported) in background.", "source":"https://investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254"},
+    "SOL":    {"status":"green", "bias":"down", "reason":"No coin-specific negative news; falling with the broad market.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No new coin-specific shock found.", "source":""},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
@@ -18,8 +18,10 @@
   },
   "events": [
     {"time":"2026-12-28T13:30:00Z", "name":"US Advance Goods Trade Balance (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-29T14:00:00Z", "name":"US House Price Index (Oct)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-29T23:50:00Z", "name":"BoJ Summary of Opinions (Dec meeting)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]}
+    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver"]}
   ]
 }
