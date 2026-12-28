@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-28T18:15:00Z",
-  "valid_until": "2026-12-28T23:15:00Z",
-  "summary": "No new shock since the US strike on Cuba: Havana says it wants no escalation and no retaliation is reported, while Trump warns of a 'crippling' response if attacked; risk-off persists (BTC ~$48K, gold ~$3,590, DXY ~106.4, 10y ~5%); FOMC minutes Wednesday.",
+  "updated": "2026-12-28T20:15:00Z",
+  "valid_until": "2026-12-29T01:15:00Z",
+  "summary": "No new shock in the last hours: no Cuban retaliation reported after the US strikes on Havana, but Trump warns of further action; risk-off persists (BTC ~$48K, gold ~$3,590, strong dollar, high yields); FOMC minutes Wednesday.",
   "sources": [
+    "CoinDesk",
+    "Al Jazeera",
     "Kitco",
-    "ABC News",
-    "Cointelegraph",
     "KuCoin News",
-    "piQ Markets",
+    "Fortune",
     "Trading Economics"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$3,586 (-1.4%): no safe-haven bid after Cuba strike as dollar (DXY ~106.4) and 10y ~5.0% weigh, ~85% odds of Jan Fed hike; escalation risk if Cuba retaliates, thin holiday trade.",
-      "source": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following"
+      "reason": "~$3,590 (-1%): no safe-haven bid after Cuba strike as strong dollar and ~5% 10y yields weigh; escalation risk if Cuba retaliates (Trump threatens more action), thin holiday trade.",
+      "source": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
     },
     "Silver": {
       "status": "yellow",
@@ -26,8 +26,8 @@
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "~$48K (-3%), low $47,646 after Cuba strike; Extreme Fear (13); Mt. Gox moved 34,358 BTC (not a confirmed sale). No new shock in last hours.",
-      "source": "https://piqmarkets.com/story/bitcoin-falls-to-47-646-low-as-us-strike-on-cuba-and-china-chip-curbs-weigh"
+      "reason": "~$48K (-3%) after Cuba strike; Extreme Fear; Mt. Gox wallet moves (not confirmed sales). No new shock in last hours.",
+      "source": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
     },
     "ETH": {
       "status": "yellow",
