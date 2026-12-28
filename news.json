@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T12:10:00Z",
-  "valid_until": "2026-12-28T17:10:00Z",
-  "summary": "US 'precision strike' on Cuba (~08:00 UTC) is the main new risk: markets reacted calmly so far (BTC ~$48.2K -3%, ETH ~$1,530 -4%, gold ~$3,594 -1%, USD firmer, oil +1%); no Cuban retaliation and US says no further strikes planned unless Havana responds; FOMC minutes Wednesday.",
-  "sources": ["CoinDesk", "Finbold", "Bluewin/Keystone-SDA", "Outlook India", "TechBullion/DefiLlama", "Fox News", "NBC News", "CNBC", "Newsquawk"],
+  "updated": "2026-12-28T14:10:00Z",
+  "valid_until": "2026-12-28T19:10:00Z",
+  "summary": "No new shock since the US strike on Cuba: no Cuban retaliation reported, markets stable in risk-off mode (BTC ~$48K, ETH ~$1,535, gold ~$3,600, DXY ~106.3 near 21-month high, US 10y >5%); Lido's Launchnodes operator breach shows no loss of funds; FOMC minutes Wednesday.",
+  "sources": ["CoinDesk", "The National", "DailyCoin", "The Company Chronicle", "KuCoin News", "CryptoSlate", "Newsquawk"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"US strike on Cuba did not trigger a safe-haven bid: gold ~$3,594 (-1%) as the dollar firmed; Fed-hike odds still weigh. Escalation risk in thin holiday liquidity.", "source":"https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Same dollar/yield headwind as gold after the Cuba strike; volatile thin trade, no silver-specific shock.", "source":"https://www.bluewin.ch/en/news/financial-markets-react-calmly-to-u.s.-attack-on-cuba-li.3730162"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"~$48.2K (-3%, low $47.7K) after US strike on Cuba plus China chip curbs; Mt. Gox moved ~34.4K BTC to unknown wallets. Reaction contained, no retaliation so far.", "source":"https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"~$1,530 (-4%), underperforming BTC in geopolitical risk-off; no ETH-specific shock.", "source":"https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"},
-    "SOL":    {"status":"green", "bias":"down", "reason":"Falling with the market; only a minor Umbra v1 exploit (~$82K) Dec 25, not systemic.", "source":"https://techbullion.com/crypto-markets-today-christmas-crypto-hacks-28-december-2026/"},
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Cuba strike brought no safe-haven bid: spot ~$3,601 (-1.1%) as the dollar (DXY ~106.4) and 10y yields >5% weigh; escalation risk in thin holiday trade.", "source":"https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Same strong-dollar/high-yield headwind as gold; no silver-specific shock, volatile thin trade.", "source":"https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"~$48K (-3%, low $47.7K) after Cuba strike and China chip curbs; $316M liquidations, Mt. Gox moved ~34.4K BTC (not a sale), Extreme Fear. No new shock in last hours.", "source":"https://dailycoin.com/bitcoin-drops-trump-cuba-strike-etf-flows-soft"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"~$1,535 (-3%); Lido moving 260K ETH away from breached operator Launchnodes, no funds lost (keys not accessed) - precautionary, not systemic.", "source":"https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"},
+    "SOL":    {"status":"green", "bias":"down", "reason":"~$58.8 (-2%) with the market; no network or major protocol issue.", "source":"https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"},
     "BNB":    {"status":"green", "bias":"down", "reason":"No coin-specific negative news; broad risk-off.", "source":""},
     "DOGE":   {"status":"green", "bias":"down", "reason":"No coin-specific news; broad risk-off.", "source":""},
     "AVAX":   {"status":"green", "bias":"down", "reason":"No coin-specific news; broad risk-off.", "source":""},
@@ -17,7 +17,6 @@
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""}
   },
   "events": [
-    {"time":"2026-12-28T13:30:00Z", "name":"US Advance Goods Trade Balance (Nov)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-29T14:00:00Z", "name":"US House Price Index (Oct)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-29T23:50:00Z", "name":"BoJ Summary of Opinions (Dec meeting)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"medium", "markets":["ALL"]},
