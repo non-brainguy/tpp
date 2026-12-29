@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-29T20:15:00Z",
-  "valid_until": "2026-12-30T01:15:00Z",
-  "summary": "No new verified shock in the last few hours: gold slipped below $3,600 (~$3,555, -1%) as the dollar index hit a fresh 2026 high and yields stay above 5% ahead of Wednesday's FOMC minutes, while BTC holds ~$48.5-49k under $50k resistance with weak spot demand and the Mt. Gox transfer overhang.",
-  "sources": ["FXStreet", "Kitco", "Investing.com", "Crypto Briefing", "Crypto Times", "CryptoTicker"],
+  "updated": "2026-12-29T22:12:00Z",
+  "valid_until": "2026-12-30T03:12:00Z",
+  "summary": "No new verified shock in the last few hours: gold gave back early gains to ~$3,546 with 10Y yields near 5.10% and a firm dollar ahead of Wednesday's FOMC minutes (19:00 UTC), while BTC (~$48k) and ETH (~$1,540) drifted lower with only moderate liquidations after Monday's US strikes on Cuba were largely absorbed.",
+  "sources": ["Kitco", "TLDR Daily News", "ad-hoc-news", "Federal Reserve", "TokenPost", "The Crypto Basic", "CryptoTicker", "QUE.com"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Gold fell >1% to ~$3,555 as DXY hit a 2026 high (~106.7) and Jan hike odds rose to ~85%; FOMC minutes Wed 19:00 UTC.", "source":"https://fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Morning bargain-hunting bounce faded with gold as the dollar strengthened and yields stayed above 5%; FOMC minutes Wednesday.", "source":"http://www.kitco.com/news/off-the-wire/2026-12-29/gold-steady-market-waits-fed-minutes"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$48.5-49k, capped near $49.4k realized price/$50k; weak spot demand, slightly negative Coinbase premium and 34k BTC Mt. Gox transfer keep risk elevated.", "source":"https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,560 tracking BTC in extreme fear; no ETH-specific shock.", "source":"https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"SOL ~$60, no coin-specific negative news; moves with the broader market.", "source":"https://cryptoticker.io/en/crypto-market-december-29-2026/"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"BNB ~$462, no coin-specific negative news.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Gold faded to ~$3,546 as 10Y yields hit ~5.10% and Jan hike odds stay ~83%; no safe-haven bid after Cuba strikes; FOMC minutes Wed 19:00 UTC.", "source":"https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/gold-s-early-advance-evaporates-as-5-10-prozent-treasury-yields-and-a-fed-minutes-countdown-cap-the/70709769"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Silver fell harder than gold after Monday's dollar spike and weak chip stocks; same yield/dollar pressure ahead of FOMC minutes.", "source":"https://tldrdailynews.com/news/business/markets/gold-holds-near-dollar3590-amid-dollar-strength-and-cuba-strikes-8v9h7petwb"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$48k (-1.4%), below $50k; ETF inflows resumed ($449M over 3 sessions) but Mt. Gox 34k BTC transfer overhang and FOMC minutes within 24h.", "source":"https://www.tokenpost.com/news/investing/83762"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,540 tracking BTC lower; no ETH-specific shock; FOMC minutes within 24h.", "source":"https://www.tokenpost.com/news/investing/83762"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"SOL ~$59, no coin-specific negative news.", "source":"https://www.tokenpost.com/news/investing/83762"},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"BNB ~$458; Binance restricting 13 tokenized ETF products from Dec 30 is not BNB-specific risk.", "source":"https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026/"},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"DOGE ~$0.046, no coin-specific negative news.", "source":"https://www.tokenpost.com/news/investing/83762"},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""}
   },
   "events": [
-    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"high", "markets":["ALL"]},
+    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec 8-9 meeting)", "impact":"high", "markets":["ALL"]},
     {"time":"2026-12-31T01:30:00Z", "name":"China NBS Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
