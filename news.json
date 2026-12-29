@@ -1,28 +1,24 @@
 {
-  "updated": "2026-12-29T12:15:00Z",
-  "valid_until": "2026-12-29T17:15:00Z",
-  "summary": "No new shock: BTC holds ~$49K after Monday's Cuba-strike dip with Mt. Gox wallet moves unexplained, gold steady near $3,600 as the dollar (DXY ~106.4) and ~82% Jan Fed hike odds cap upside; UN Security Council meets on Cuba today and FOMC minutes are Wednesday 19:00 UTC.",
-  "sources": ["Investing.com", "ABC News", "FX Leaders", "The Currency Analytics", "CoinTurk", "Crypto Times"],
+  "updated": "2026-12-29T14:12:00Z",
+  "valid_until": "2026-12-29T19:12:00Z",
+  "summary": "Risk-off after US strikes on Cuba and a 34,358 BTC Mt. Gox transfer, with crypto in extreme fear and gold capped by 5%+ Treasury yields ahead of Wednesday's Fed minutes; no fresh verified shock in the last 6 hours.",
+  "sources": ["KuCoin Daily Report", "Yahoo Finance", "Invezz", "Mitrade", "NBC News", "AP via ABC News", "Trading Economics", "crypto.news", "CoinGabbar", "GTokenTool digest"],
   "markets": {
-    "Gold":   {"status":"yellow","bias":"neutral","reason":"~$3,600 steady; Cuba/Hormuz risk supports havens but the dollar takes the bid and ~82% Jan Fed hike odds cap gains; UNSC meeting on Cuba today 15:00 UTC.","source":"https://www.investing.com/analysis/asian-stocks-advance-despite-us-strike-on-cuba-as-gold-steadies-near-3600-200694379"},
-    "Silver": {"status":"yellow","bias":"neutral","reason":"Tracking gold; strong dollar and hike expectations remain headwinds.","source":"https://www.fxleaders.com/news/2026/12/29/gold-price-forecast-xau-usd-holds-3597-as-dollar-wins-the-cuba-haven-trade/"},
-    "BTC":    {"status":"yellow","bias":"neutral","reason":"~$49K after recovering Monday's Cuba-strike dip to $48.4K; Mt. Gox 34,358 BTC moved to new wallets (no sale confirmed), weak holiday ETF demand, Extreme Fear.","source":"https://thecurrencyanalytics.com/bitcoin/bitcoin-sub-49000-crypto-selloff-december-2026-317101"},
-    "ETH":    {"status":"yellow","bias":"neutral","reason":"~$1,550-1,580; followed market dip and rebound, no ETH-specific shock.","source":"https://thecurrencyanalytics.com/bitcoin/bitcoin-sub-49000-crypto-selloff-december-2026-317101"},
-    "SOL":    {"status":"green","bias":"neutral","reason":"~$59-60; no network or protocol issue found.","source":""},
-    "BNB":    {"status":"green","bias":"neutral","reason":"No new Binance exchange issue found.","source":""},
-    "DOGE":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
-    "AVAX":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
-    "NEAR":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
-    "LINK":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
-    "TRX":    {"status":"green","bias":"neutral","reason":"No coin-specific negative news found.","source":""}
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Gold near $3,600-3,630; US 10y yield above 5% and hawkish Fed (Jan hike priced) weigh; Cuba strikes sent havens to USD, not gold. Fed minutes Wed 19:00 UTC.", "source":"https://invezz.com/news/2026/12/29/gold-price-today-rebounds-ahead-of-fed-minutes/"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Follows gold under pressure from high yields and strong dollar; Fed minutes Wednesday.", "source":"https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC ~$49k after Cuba-strike risk-off; Mt. Gox moved 34,358 BTC (~$1.66B) to new wallets Dec 28 (no exchange link yet); ETF inflows $449M over 3 days partly offset.", "source":"https://finance.yahoo.com/markets/crypto/articles/mt-gox-estate-moves-34-081129449.html"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"ETH ~$1,575 moving with BTC in extreme fear; Coinbase Dec 25 exploit (~$87M, customer funds unaffected) adds caution.", "source":"https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; moves with broader market.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""}
   },
   "events": [
-    {"time":"2026-12-29T14:00:00Z","name":"US House Price Index (Oct)","impact":"medium","markets":["Gold","Silver"]},
-    {"time":"2026-12-29T15:00:00Z","name":"UN Security Council meeting on US strikes on Cuba","impact":"medium","markets":["ALL"]},
-    {"time":"2026-12-29T15:30:00Z","name":"Dallas Fed Services Index (Dec)","impact":"medium","markets":["Gold","Silver"]},
-    {"time":"2026-12-29T23:50:00Z","name":"BoJ Summary of Opinions (Dec meeting)","impact":"medium","markets":["Gold","Silver"]},
-    {"time":"2026-12-30T19:00:00Z","name":"FOMC Minutes (Dec 8-9 meeting)","impact":"medium","markets":["ALL"]},
-    {"time":"2026-12-31T01:30:00Z","name":"China NBS PMIs (Dec)","impact":"medium","markets":["Gold","Silver"]},
-    {"time":"2026-12-31T13:30:00Z","name":"US Initial Jobless Claims","impact":"medium","markets":["Gold","Silver"]}
+    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec 8-9 meeting)", "impact":"high", "markets":["ALL"]},
+    {"time":"2026-12-31T01:30:00Z", "name":"China NBS Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
