@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-29T08:12:00Z",
-  "valid_until": "2026-12-29T13:12:00Z",
-  "summary": "No new shock: Asia shrugs off Monday's US strikes on Havana (no Cuban retaliation), gold rebounds ~0.7% to ~$3,616 on bargain-hunting, Brent ~$91 on Hormuz tanker risk, BTC ~$48.6K in Extreme Fear; FOMC minutes Wednesday 19:00 UTC.",
-  "sources": ["Reuters (via BusinessDay)", "Al Jazeera", "Edaily", "The Block", "CoinDesk", "Cryptowisser", "Newsquawk calendar"],
+  "updated": "2026-12-29T10:11:00Z",
+  "valid_until": "2026-12-29T15:11:00Z",
+  "summary": "No new shock: BTC reclaims ~$49K with three days of spot ETF inflows despite Extreme Fear, gold steady near $3,600 as the dollar takes the Cuba haven bid and Jan Fed hike odds stay ~83%; FOMC minutes Wednesday 19:00 UTC.",
+  "sources": ["Crypto Times", "KuCoin News", "FX Leaders", "Reuters (via BusinessDay)", "Federal Reserve", "Newsquawk calendar"],
   "markets": {
-    "Gold":   {"status":"yellow","bias":"neutral","reason":"~$3,616 (+0.7%) on bargain-hunting after Monday's 1% drop; Cuba/Hormuz risk supportive vs 82% Jan Fed hike odds and strong dollar.","source":"https://www.businessday.co.za/markets/2026-12-29-gold-rises-on-bargain-hunting-fed-minutes-in-focus/"},
-    "Silver": {"status":"yellow","bias":"neutral","reason":"~$42.5 (+1.5%) tracking gold rebound; high rates and dollar remain headwinds.","source":"https://www.businessday.co.za/markets/2026-12-29-gold-rises-on-bargain-hunting-fed-minutes-in-focus/"},
-    "BTC":    {"status":"yellow","bias":"neutral","reason":"~$48.6K after Cuba-strike dip; Extreme Fear, ETF outflows; Mt. Gox moved 34,358 BTC Monday to new (non-exchange) wallets, no sale confirmed.","source":"https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"},
-    "ETH":    {"status":"yellow","bias":"neutral","reason":"~$1,558; Lido exiting Launchnodes validators after operator breach, no user funds lost; no systemic issue.","source":"https://www.cryptowisser.com/news/lido-pulls-400m-from-breached-validator-operator-launchnodes/"},
-    "SOL":    {"status":"green","bias":"neutral","reason":"No network or major protocol issue found.","source":""},
-    "BNB":    {"status":"green","bias":"neutral","reason":"No new Binance exchange issue.","source":""},
+    "Gold":   {"status":"yellow","bias":"neutral","reason":"~$3,600-3,615, small rebound after Monday's 1.3% drop; Cuba risk flows go to the dollar (near 21-month high) and ~83% Jan Fed hike odds cap upside.","source":"https://www.fxleaders.com/news/2026/12/29/gold-price-forecast-xau-usd-holds-3597-as-dollar-wins-the-cuba-haven-trade/"},
+    "Silver": {"status":"yellow","bias":"neutral","reason":"~$42 tracking gold; strong dollar and hike expectations remain headwinds.","source":"https://www.businessday.co.za/markets/2026-12-29-gold-rises-on-bargain-hunting-fed-minutes-in-focus/"},
+    "BTC":    {"status":"yellow","bias":"neutral","reason":"~$49.2K (+1.2%), spot ETF inflows 3rd day ($148M Dec 28) vs Extreme Fear (F&G 12-18) and Mt. Gox 34,358 BTC moved to new wallets (no sale confirmed).","source":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"},
+    "ETH":    {"status":"yellow","bias":"neutral","reason":"~$1,580 (+1%); small ETH ETF outflow (-$9.7M, ETHE); Lido/Launchnodes breach contained, no systemic issue.","source":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"},
+    "SOL":    {"status":"green","bias":"neutral","reason":"~$60 (+1.8%); no network or protocol issue found.","source":""},
+    "BNB":    {"status":"green","bias":"neutral","reason":"~$463; no new Binance exchange issue.","source":""},
     "DOGE":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
     "AVAX":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
     "NEAR":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
     "LINK":   {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""},
-    "TRX":    {"status":"green","bias":"neutral","reason":"No coin-specific news.","source":""}
+    "TRX":    {"status":"green","bias":"neutral","reason":"Slightly red on the day, no specific negative news found.","source":""}
   },
   "events": [
     {"time":"2026-12-29T14:00:00Z","name":"US House Price Index (Oct)","impact":"medium","markets":["Gold","Silver"]},
     {"time":"2026-12-29T15:30:00Z","name":"Dallas Fed Services Index (Dec)","impact":"medium","markets":["Gold","Silver"]},
     {"time":"2026-12-29T23:50:00Z","name":"BoJ Summary of Opinions (Dec meeting)","impact":"medium","markets":["Gold","Silver"]},
-    {"time":"2026-12-30T19:00:00Z","name":"FOMC Minutes (Dec meeting)","impact":"medium","markets":["ALL"]},
+    {"time":"2026-12-30T19:00:00Z","name":"FOMC Minutes (Dec 8-9 meeting)","impact":"medium","markets":["ALL"]},
     {"time":"2026-12-31T01:30:00Z","name":"China NBS PMIs (Dec)","impact":"medium","markets":["Gold","Silver"]},
     {"time":"2026-12-31T13:30:00Z","name":"US Initial Jobless Claims","impact":"medium","markets":["Gold","Silver"]}
   ]
