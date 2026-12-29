@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-29T14:12:00Z",
-  "valid_until": "2026-12-29T19:12:00Z",
-  "summary": "Risk-off after US strikes on Cuba and a 34,358 BTC Mt. Gox transfer, with crypto in extreme fear and gold capped by 5%+ Treasury yields ahead of Wednesday's Fed minutes; no fresh verified shock in the last 6 hours.",
-  "sources": ["KuCoin Daily Report", "Yahoo Finance", "Invezz", "Mitrade", "NBC News", "AP via ABC News", "Trading Economics", "crypto.news", "CoinGabbar", "GTokenTool digest"],
+  "updated": "2026-12-29T16:15:00Z",
+  "valid_until": "2026-12-29T21:15:00Z",
+  "summary": "Markets steadied as Cuba did not retaliate to US strikes; BTC back near $49k with three days of ETF inflows but Mt. Gox supply overhang and extreme fear persist, while gold is capped by a 5.1% US 10y yield ahead of Wednesday's FOMC minutes; no new verified shock in the last 6 hours.",
+  "sources": ["Kitco", "Federal Reserve", "Reuters via Investing.com", "Crypto Times", "Crypto Briefing", "CoinStats"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Gold near $3,600-3,630; US 10y yield above 5% and hawkish Fed (Jan hike priced) weigh; Cuba strikes sent havens to USD, not gold. Fed minutes Wed 19:00 UTC.", "source":"https://invezz.com/news/2026/12/29/gold-price-today-rebounds-ahead-of-fed-minutes/"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Follows gold under pressure from high yields and strong dollar; Fed minutes Wednesday.", "source":"https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC ~$49k after Cuba-strike risk-off; Mt. Gox moved 34,358 BTC (~$1.66B) to new wallets Dec 28 (no exchange link yet); ETF inflows $449M over 3 days partly offset.", "source":"https://finance.yahoo.com/markets/crypto/articles/mt-gox-estate-moves-34-081129449.html"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"ETH ~$1,575 moving with BTC in extreme fear; Coinbase Dec 25 exploit (~$87M, customer funds unaffected) adds caution.", "source":"https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; moves with broader market.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Gold ~$3,598, small bounce capped by US 10y yield ~5.1% (4-week high), DXY ~106 and ~83% odds of a January Fed hike; FOMC minutes Wed 19:00 UTC.", "source":"https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield"},
+    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Silver ~$42.2 (+0.9%) on bargain hunting, but high yields and firm dollar limit the rebound; FOMC minutes Wednesday.", "source":"https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC reclaimed ~$49k as Cuba did not retaliate and spot ETFs saw a 3rd day of inflows ($148M Dec 28); Mt. Gox 34,358 BTC moved to new wallets remains a sell-pressure risk.", "source":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,580 tracking BTC in extreme fear (F&G 18); small ETH ETF outflow ($9.7M) and post-Coinbase-exploit caution.", "source":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; moves with the broader market.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; not affected by Binance's latest delisting review.", "source":""},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
     "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""}
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; slightly weaker than peers.", "source":""}
   },
   "events": [
     {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec 8-9 meeting)", "impact":"high", "markets":["ALL"]},
