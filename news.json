@@ -1,30 +1,31 @@
 {
-  "updated": "2026-12-29T04:15:00Z",
-  "valid_until": "2026-12-29T09:15:00Z",
-  "summary": "Quiet Asian session with no new shock: Asian stocks up as Cuba strike fears ease (though Trump says US 'may go all the way'), BTC ~$49K, gold ~$3,600, Brent ~$91; hawkish Fed and 10y ~5% remain headwinds; FOMC minutes Wednesday 19:00 UTC.",
+  "updated": "2026-12-29T06:11:00Z",
+  "valid_until": "2026-12-29T11:11:00Z",
+  "summary": "No new shock since the last update: Asian shares edge higher as Cuba has not retaliated after Monday's US strikes on Havana; gold ~$3,600, Brent ~$90, DXY ~106.4, 10y ~5.03%; crypto in Extreme Fear with BTC near $49K; FOMC minutes Wednesday 19:00 UTC.",
   "sources": [
+    "Reuters (via Business Recorder)",
     "Bloomberg (via swissinfo)",
-    "Al Jazeera",
-    "Newsquawk calendar",
-    "CoinDesk"
+    "CoinDesk",
+    "The Block",
+    "Newsquawk calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Holding just above $3,600 (+0.3%); Cuba escalation rhetoric and oil ~$91 supportive vs hawkish Fed and 5% 10y yields.",
-      "source": "https://www.swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
+      "reason": "~$3,602 (+0.3%); Cuba/Hormuz tanker risk supportive vs hawkish Fed, DXY 106 and 10y ~5%; mixed flow.",
+      "source": "https://www.brecorder.com/news/40455781/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Following gold; no silver-specific news; high yields and strong dollar still a headwind.",
-      "source": ""
+      "reason": "Tracking gold; no silver-specific shock; strong dollar and high yields remain headwinds.",
+      "source": "https://www.brecorder.com/news/40455781/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief"
     },
     "BTC": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Steady near $49K after Monday's 2.1% Cuba-strike dip; Extreme Fear and ETF outflows persist; no new shock.",
+      "reason": "Near $49K after Monday's Cuba-strike dip; Extreme Fear and ETF outflows persist; no new shock.",
       "source": "https://www.swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
     },
     "ETH": {
