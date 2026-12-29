@@ -1,27 +1,134 @@
 {
-  "updated": "2026-12-29T02:15:00Z",
-  "valid_until": "2026-12-29T07:15:00Z",
-  "summary": "Quiet Asian session: Cuba concerns fading (no Cuban retaliation, talks to continue briefly), BTC rebounds ~0.8% to ~$49K, gold +0.3% to ~$3,604 as dollar eases slightly; hawkish Fed and 10y ~5% remain headwinds; FOMC minutes Wednesday 19:00 UTC.",
-  "sources": ["Bloomberg (via swissinfo)", "Reuters (via Free Malaysia Today)", "Decrypt", "Newsquawk calendar"],
+  "updated": "2026-12-29T04:15:00Z",
+  "valid_until": "2026-12-29T09:15:00Z",
+  "summary": "Quiet Asian session with no new shock: Asian stocks up as Cuba strike fears ease (though Trump says US 'may go all the way'), BTC ~$49K, gold ~$3,600, Brent ~$91; hawkish Fed and 10y ~5% remain headwinds; FOMC minutes Wednesday 19:00 UTC.",
+  "sources": [
+    "Bloomberg (via swissinfo)",
+    "Al Jazeera",
+    "Newsquawk calendar",
+    "CoinDesk"
+  ],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"neutral", "reason":"Up 0.3% to ~$3,604 as dollar eases; geopolitics (Cuba, Hormuz tanker strikes) supportive vs hawkish Fed and 5% 10y yields.", "source":"https://swissinfo.ch/eng/asian-equities-advance-on-tech,-dollar-weakens:-markets-wrap/92608019"},
-    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Following gold; no silver-specific news; high yields and strong dollar still a headwind.", "source":""},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Rebounded 0.8% to ~$49K after Monday's Cuba-strike dip; Extreme Fear and ETF outflows persist; no new shock.", "source":"https://swissinfo.ch/eng/asian-equities-advance-on-tech,-dollar-weakens:-markets-wrap/92608019"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"Up 1.3% to ~$1,574 in quiet trade; no new exploit or systemic issue.", "source":"https://swissinfo.ch/eng/asian-equities-advance-on-tech,-dollar-weakens:-markets-wrap/92608019"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No network or major protocol issue found.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No new Binance exchange issue; only routine small-cap delistings.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""}
+    "Gold": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Holding just above $3,600 (+0.3%); Cuba escalation rhetoric and oil ~$91 supportive vs hawkish Fed and 5% 10y yields.",
+      "source": "https://www.swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
+    },
+    "Silver": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Following gold; no silver-specific news; high yields and strong dollar still a headwind.",
+      "source": ""
+    },
+    "BTC": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Steady near $49K after Monday's 2.1% Cuba-strike dip; Extreme Fear and ETF outflows persist; no new shock.",
+      "source": "https://www.swissinfo.ch/eng/asian-stocks-advance-as-concerns-about-cuba-ease:-markets-wrap/92608019"
+    },
+    "ETH": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Quiet trade near ~$1,570; no new exploit or systemic issue found.",
+      "source": ""
+    },
+    "SOL": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No network or major protocol issue found.",
+      "source": ""
+    },
+    "BNB": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No new Binance exchange issue; only routine small-cap delistings.",
+      "source": ""
+    },
+    "DOGE": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific news.",
+      "source": ""
+    },
+    "AVAX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific news.",
+      "source": ""
+    },
+    "NEAR": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific news.",
+      "source": ""
+    },
+    "LINK": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific news.",
+      "source": ""
+    },
+    "TRX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific news.",
+      "source": ""
+    }
   },
   "events": [
-    {"time":"2026-12-29T14:00:00Z", "name":"US House Price Index (Oct)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-29T15:30:00Z", "name":"Dallas Fed Services Index (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-29T23:50:00Z", "name":"BoJ Summary of Opinions (Dec meeting)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver"]}
+    {
+      "time": "2026-12-29T14:00:00Z",
+      "name": "US House Price Index (Oct)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-29T15:30:00Z",
+      "name": "Dallas Fed Services Index (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-29T23:50:00Z",
+      "name": "BoJ Summary of Opinions (Dec meeting)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-30T19:00:00Z",
+      "name": "FOMC Minutes (Dec meeting)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2026-12-31T01:30:00Z",
+      "name": "China NBS PMIs (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "time": "2026-12-31T13:30:00Z",
+      "name": "US Initial Jobless Claims",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver"
+      ]
+    }
   ]
 }
