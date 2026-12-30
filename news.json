@@ -1,24 +1,23 @@
 {
-  "updated": "2026-12-30T18:20:00Z",
-  "valid_until": "2026-12-30T23:20:00Z",
-  "summary": "No new verified shock in the last hours; FOMC minutes due 19:00 UTC with ~85% odds of a January hike, while a strong dollar and 10y yields above 5% keep pressure on gold, silver and crypto in thin year-end trade.",
-  "sources": ["CoinDesk", "Yahoo Finance", "Newsquawk", "Boston Globe/AP", "Borsatek", "BleepingComputer"],
+  "updated": "2026-12-30T20:15:00Z",
+  "valid_until": "2026-12-31T01:15:00Z",
+  "summary": "FOMC minutes (19:00 UTC) said inflation progress has stalled, keeping January hike bets and a strong dollar/high yields in place; no new verified shock, while Mt. Gox-linked BTC moves and thin year-end liquidity keep crypto fragile.",
+  "sources": ["FXStreet", "Cointelegraph", "Particle News", "CryptoSlate", "Bitcoin Magazine"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; dollar near 2026 high and yields above 5% after Cuba strike pushed gold below $3,600.", "source":"https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; same strong-dollar and high-yield headwinds as gold.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; BTC under $48k on rising yields, ETF outflows and thin holiday liquidity; no new shock.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; ETH down 1-2% with broad market, no ETH-specific shock.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
-    "SOL":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; down 1-2% with market. Coinbase Solana deposit-bug exploit (Dec 25) hit corporate funds only, already priced.", "source":"https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"},
-    "BNB":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; down 1-2% with market, no coin-specific news.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
-    "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
-    "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
-    "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
-    "LINK":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
-    "TRX":    {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; TRX slightly up, holding better than market.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"}
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Hawkish FOMC minutes (inflation progress stalled), DXY near 107 and 10y ~5.1%; gold at fresh monthly low ~$3,521. No shock, but news flow leans against BUY.", "source":"https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Same hawkish-minutes, strong-dollar and high-yield headwinds as gold.", "source":"https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"Hawkish minutes and ~5.1% yields; Mt. Gox-linked wallets moved ~34k BTC (~$1.66B) and leverage is high (OI ~539k BTC) in thin holiday trade. BTC ~$48-49k.", "source":"https://particle.news/story/bitcoin-fails-to-hold-50000-as-leverage-etf-flows-and-large-wallet-moves-destabilize-market"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"Trades with BTC under the same hawkish macro backdrop (~$1,580); no ETH-specific shock.", "source":"https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No new coin-specific negative news; moves with the market. Coinbase Solana deposit exploit (Dec 25) already priced.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; no new Binance delisting/withdrawal issue found.", "source":""},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; held up better than market today.", "source":""}
   },
   "events": [
-    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"high", "markets":["ALL"]},
-    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]}
+    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
