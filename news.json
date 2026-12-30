@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-30T06:20:00Z",
-  "valid_until": "2026-12-30T11:20:00Z",
-  "summary": "No new verified shock overnight: gold holds near $3,550 and silver near $41.3 under a dollar near 22-month highs and ~84% January hike odds, BTC trades around $48k and ETH near $1,540 with no crypto-specific shock, and today's FOMC minutes (19:00 UTC) remain the main scheduled risk.",
-  "sources": ["Business Recorder (Reuters gold report)", "Kitco", "Newsquawk", "BBN Times", "Al Jazeera", "Investing.com"],
+  "updated": "2026-12-30T08:20:00Z",
+  "valid_until": "2026-12-30T13:20:00Z",
+  "summary": "No new verified shock: gold holds near $3,540-3,550 under a firm dollar, 10y yields above 5% and ~84% January hike odds, BTC trades around $48.5k with no crypto-specific shock, and today's FOMC minutes (19:00 UTC) remain the main scheduled risk.",
+  "sources": ["FXStreet", "TokenPost", "crypto.news", "Business Recorder (Reuters gold report)", "Economy Middle East"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Spot ~$3,554 near a one-month low; dollar near 22-month high and ~84% Jan hike odds weigh; FOMC minutes at 19:00 UTC may move it sharply.", "source":"https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Silver ~$41.3, slightly firmer but under the same dollar/rate pressure; FOMC minutes within 24h.", "source":"https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$48k; Mt. Gox wallet move (Dec 28) shows no sale so far, ETF flows mixed; no new crypto shock; FOMC minutes within 24h.", "source":"https://www.bbntimes.com/financial/bitcoin-price-today-btc-falls-to-48-000-as-us-strikes-cuba-and-mt-gox-moves-1-66-billion"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,540 tracking macro; no verified ETH-specific shock; FOMC minutes within 24h.", "source":"https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found; roughly flat near $59.", "source":""},
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Spot ~$3,540-3,550 near a one-month low; strong dollar, 10y yield ~5.06% and ~84% Jan hike odds weigh; FOMC minutes at 19:00 UTC may move it sharply.", "source":"https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Same dollar/yield pressure as gold; FOMC minutes within 24h.", "source":"https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC ~$48.5k in a $47.7k-49k range; Mt. Gox wallet move (Dec 28) shows no sale so far; no new crypto shock; FOMC minutes within 24h.", "source":"https://www.tokenpost.com/news/investing/83948"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH tracking macro with continued ETF outflows; no verified ETH-specific shock; FOMC minutes within 24h.", "source":"https://crypto.news/bitcoin-price-key-events-crypto-market-week-ahead/"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
     "BNB":    {"status":"green", "bias":"neutral", "reason":"No BNB-specific negative news; no new Binance withdrawal halts or relevant delistings found.", "source":""},
     "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
     "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
@@ -17,6 +17,7 @@
     "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""}
   },
   "events": [
+    {"time":"2026-12-30T14:45:00Z", "name":"US Chicago PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec 8-9 meeting)", "impact":"high", "markets":["ALL"]},
     {"time":"2026-12-31T01:30:00Z", "name":"China NBS Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
     {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
