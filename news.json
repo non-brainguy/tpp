@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-30T20:15:00Z",
-  "valid_until": "2026-12-31T01:15:00Z",
-  "summary": "FOMC minutes (19:00 UTC) said inflation progress has stalled, keeping January hike bets and a strong dollar/high yields in place; no new verified shock, while Mt. Gox-linked BTC moves and thin year-end liquidity keep crypto fragile.",
-  "sources": ["FXStreet", "Cointelegraph", "Particle News", "CryptoSlate", "Bitcoin Magazine"],
+  "updated": "2026-12-30T22:12:00Z",
+  "valid_until": "2026-12-31T03:12:00Z",
+  "summary": "Hawkish FOMC minutes and 10y yields above 5% weigh on metals; crypto flat near $48K BTC while Trump weighs resuming Iran strikes (no decision yet); no exchange hacks or coin-specific shocks confirmed.",
+  "sources": ["investingLive", "Axios", "Newsquawk", "Kitco (via Newscord)", "CryptoTimes", "Cryptonews.net"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Hawkish FOMC minutes (inflation progress stalled), DXY near 107 and 10y ~5.1%; gold at fresh monthly low ~$3,521. No shock, but news flow leans against BUY.", "source":"https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Same hawkish-minutes, strong-dollar and high-yield headwinds as gold.", "source":"https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"Hawkish minutes and ~5.1% yields; Mt. Gox-linked wallets moved ~34k BTC (~$1.66B) and leverage is high (OI ~539k BTC) in thin holiday trade. BTC ~$48-49k.", "source":"https://particle.news/story/bitcoin-fails-to-hold-50000-as-leverage-etf-flows-and-large-wallet-moves-destabilize-market"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"Trades with BTC under the same hawkish macro backdrop (~$1,580); no ETH-specific shock.", "source":"https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No new coin-specific negative news; moves with the market. Coinbase Solana deposit exploit (Dec 25) already priced.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; no new Binance delisting/withdrawal issue found.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; held up better than market today.", "source":""}
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Hawkish FOMC minutes, strong dollar and 10y yield ~5.06% pressure gold; possible renewed US-Iran strikes are an upside risk.", "source":"https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Silver -1.75% after hawkish Fed minutes and firm dollar; Iran headlines could swing metals sharply.", "source":"https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC flat ~$48.2K; hawkish Fed, yearly ETF outflows, Mt. Gox wallet movements and pending Iran strike decision add risk-off pressure.", "source":"https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"No ETH-specific shock; macro risk-off (hawkish Fed, Iran strike risk) weighs on crypto.", "source":"https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"},
+    "SOL":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk from possible US strikes on Iran.", "source":""},
+    "BNB":    {"status":"yellow", "bias":"neutral", "reason":"Binance moving funds from previously breached hot wallets (routine, no new suspension); market-wide Iran risk.", "source":"https://cryptonews.net/news/market/33967644/"},
+    "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
+    "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
+    "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
+    "LINK":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
+    "TRX":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""}
   },
   "events": [
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
     {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
