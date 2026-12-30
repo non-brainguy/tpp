@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-30T16:12:00Z",
-  "valid_until": "2026-12-30T21:12:00Z",
-  "summary": "No verified shock news in the last hours; FOMC minutes due today 19:00 UTC amid January hike bets, crypto quiet in thin year-end trade with ETH ETF outflows.",
-  "sources": ["CoinDesk", "Bloomberg", "Kitco", "USAGOLD", "Boston Globe/AP", "Cointelegraph"],
+  "updated": "2026-12-30T18:20:00Z",
+  "valid_until": "2026-12-30T23:20:00Z",
+  "summary": "No new verified shock in the last hours; FOMC minutes due 19:00 UTC with ~85% odds of a January hike, while a strong dollar and 10y yields above 5% keep pressure on gold, silver and crypto in thin year-end trade.",
+  "sources": ["CoinDesk", "Yahoo Finance", "Newsquawk", "Boston Globe/AP", "Borsatek", "BleepingComputer"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"FOMC minutes due 19:00 UTC; January Fed hike bets and ~5% 10Y yield weigh on gold.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"FOMC minutes due 19:00 UTC; firm dollar and hike bets, thin holiday liquidity.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Flat near $48-49k in thin year-end trade; FOMC minutes today may add volatility.", "source":"https://fortune.com/article/price-of-bitcoin-12-30-2026/"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"Ether ETFs saw outflows; FOMC minutes today may add volatility.", "source":"https://www.tokenpost.com/news/investing/84176"},
-    "SOL":    {"status":"yellow", "bias":"neutral", "reason":"21Shares closing small SOL staking ETF (~minor); FOMC minutes today.", "source":"https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"},
-    "BNB":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
-    "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"21Shares closing small DOGE ETF (weak demand, minor); FOMC minutes today.", "source":"https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"},
-    "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
-    "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
-    "LINK":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
-    "TRX":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""}
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; dollar near 2026 high and yields above 5% after Cuba strike pushed gold below $3,600.", "source":"https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-30-2026-gold-prices-dip-below-3600-on-strong-dollar-fed-expectations-144026133.html"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; same strong-dollar and high-yield headwinds as gold.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; BTC under $48k on rising yields, ETF outflows and thin holiday liquidity; no new shock.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; ETH down 1-2% with broad market, no ETH-specific shock.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
+    "SOL":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; down 1-2% with market. Coinbase Solana deposit-bug exploit (Dec 25) hit corporate funds only, already priced.", "source":"https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"},
+    "BNB":    {"status":"yellow", "bias":"down", "reason":"FOMC minutes within hours; down 1-2% with market, no coin-specific news.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"},
+    "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
+    "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
+    "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
+    "LINK":   {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; no coin-specific news.", "source":""},
+    "TRX":    {"status":"yellow", "bias":"neutral", "reason":"FOMC minutes within hours; TRX slightly up, holding better than market.", "source":"https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"}
   },
   "events": [
-    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Meeting Minutes (Dec)", "impact":"high", "markets":["ALL"]},
-    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
+    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec meeting)", "impact":"high", "markets":["ALL"]},
+    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
+    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver"]}
   ]
 }
