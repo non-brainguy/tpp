@@ -1,25 +1,23 @@
 {
-  "updated": "2026-12-30T14:11:00Z",
-  "valid_until": "2026-12-30T19:11:00Z",
-  "summary": "No new verified shock: strong dollar (DXY ~106.8) and ~$225M crypto liquidations keep BTC near $48-49k and ETH near $1,540 under pressure while gold stays weak; FOMC minutes at 19:00 UTC are the main risk.",
-  "sources": ["CryptoDaily", "CryptoTimes", "Kitco", "Newsquawk", "USAGOLD", "PeckShield via Cryptonews"],
+  "updated": "2026-12-30T16:12:00Z",
+  "valid_until": "2026-12-30T21:12:00Z",
+  "summary": "No verified shock news in the last hours; FOMC minutes due today 19:00 UTC amid January hike bets, crypto quiet in thin year-end trade with ETH ETF outflows.",
+  "sources": ["CoinDesk", "Bloomberg", "Kitco", "USAGOLD", "Boston Globe/AP", "Cointelegraph"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Strong dollar (DXY ~106.8) and January Fed hike bets keep gold near monthly lows; FOMC minutes at 19:00 UTC may move it sharply.", "source":"https://www.kitco.com/news/off-the-wire/2026-12-28/firm-dollar-and-fed-rate-hike-bets-pressure-gold"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Same strong-dollar and hawkish-Fed pressure as gold; FOMC minutes within 24h.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC ~$48-49k after ~$225M liquidations (mostly longs) on a strong dollar; small ETF outflows; no hack or exchange shock; FOMC minutes within 24h.", "source":"https://cryptodaily.co.uk/2026/12/bitcoin-dips-as-225m-in-crypto-positions-are-liquidated-ahead-of-fed-minutes"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"ETH ~$1,537, down ~2.5% with ETF outflows; no protocol shock; FOMC minutes within 24h.", "source":"https://cryptodaily.co.uk/2026/12/bitcoin-dips-as-225m-in-crypto-positions-are-liquidated-ahead-of-fed-minutes"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No new Solana-specific negative news; Coinbase's Dec 25 deposit bug was its own system and is fixed.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No BNB-specific negative news; no new Binance withdrawal halts or relevant delistings found.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""}
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"FOMC minutes due 19:00 UTC; January Fed hike bets and ~5% 10Y yield weigh on gold.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"FOMC minutes due 19:00 UTC; firm dollar and hike bets, thin holiday liquidity.", "source":"https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Flat near $48-49k in thin year-end trade; FOMC minutes today may add volatility.", "source":"https://fortune.com/article/price-of-bitcoin-12-30-2026/"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"Ether ETFs saw outflows; FOMC minutes today may add volatility.", "source":"https://www.tokenpost.com/news/investing/84176"},
+    "SOL":    {"status":"yellow", "bias":"neutral", "reason":"21Shares closing small SOL staking ETF (~minor); FOMC minutes today.", "source":"https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"},
+    "BNB":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
+    "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"21Shares closing small DOGE ETF (weak demand, minor); FOMC minutes today.", "source":"https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"},
+    "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
+    "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
+    "LINK":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""},
+    "TRX":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; FOMC minutes today.", "source":""}
   },
   "events": [
-    {"time":"2026-12-30T14:45:00Z", "name":"US Chicago PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
-    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Minutes (Dec 8-9 meeting)", "impact":"high", "markets":["ALL"]},
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver"]},
+    {"time":"2026-12-30T19:00:00Z", "name":"FOMC Meeting Minutes (Dec)", "impact":"high", "markets":["ALL"]},
     {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
