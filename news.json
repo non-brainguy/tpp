@@ -1,23 +1,22 @@
 {
-  "updated": "2026-12-31T08:15:00Z",
-  "valid_until": "2026-12-31T13:15:00Z",
-  "summary": "No verified shock news; hawkish FOMC minutes, a dollar near a 22-month high and 10y yields above 5% weigh on gold and silver, while crypto rebounded ~4-5% in thin year-end trade with only US jobless claims on the calendar before the New Year holiday.",
-  "sources": ["Kitco", "CoinDesk", "TechBullion (CoinGecko data)", "Caleb & Brown weekly rollup", "TD Economics calendar", "USAGOLD"],
+  "updated": "2026-12-31T10:15:00Z",
+  "valid_until": "2026-12-31T15:15:00Z",
+  "summary": "Quiet New Year's Eve: no verified shock news; hawkish Fed minutes, a firm dollar and 5% yields weigh on metals, while crypto drifts near $48k BTC with the Mt. Gox transfer as an overhang and thin holiday liquidity.",
+  "sources": ["CoinMarketCap Academy", "Bloomberg", "USAGOLD", "Caleb & Brown", "Fortune", "Newsquawk", "Cryptonomist"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Hawkish Dec FOMC minutes (more 2027 hikes), DXY ~107 and 10y yield >5% pushed gold near a 5-week low (~$3,522); thin holiday liquidity.", "source":"https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Fell ~1.8% toward $40 support after hawkish Fed minutes and strong dollar; thin year-end trade can amplify moves.", "source":"https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude"},
-    "BTC":    {"status":"green", "bias":"up", "reason":"Rebounded ~4.7% to ~$51k with small spot ETF inflows; no new verified shock. Mt. Gox wallet movement (34k BTC) last week remains a background supply risk.", "source":"https://techbullion.com/crypto-markets-today-stock-perpetuals-stay-31-december-2026/"},
-    "ETH":    {"status":"green", "bias":"up", "reason":"Up ~4.7% to ~$1,640 alongside BTC; Lido operator incident reported no key compromise.", "source":"https://techbullion.com/crypto-markets-today-stock-perpetuals-stay-31-december-2026/"},
-    "SOL":    {"status":"green", "bias":"up", "reason":"Climbing with majors (~$61); no network or token-specific negative news found.", "source":"https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""}
+    "Gold":   {"status":"green",  "bias":"down",    "reason":"Fed minutes (Dec 30) signal further hikes, ~85% odds of a January hike; DXY near 106 and 10Y above 5% cap gold. US-Cuba strikes had little market impact.", "source":"https://coinmarketcap.com/academy/article/fed-minutes-more-rate-hikes-bitcoin-december-2026"},
+    "Silver": {"status":"green",  "bias":"neutral", "reason":"Silver bounced in thin year-end trade but faces the same hawkish Fed / strong dollar headwind as gold.", "source":"https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"No shock news; BTC little moved on Fed minutes (~$48.4k). Mt. Gox wallets moved 34,358 BTC on Dec 27 (possible supply overhang) and holiday liquidity is thin.", "source":"https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/"},
+    "ETH":    {"status":"green",  "bias":"neutral", "reason":"No new negative ETH-specific news; Lido says Launchnodes incident did not expose validator keys.", "source":"https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"},
+    "SOL":    {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "BNB":    {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "DOGE":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "AVAX":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "NEAR":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "LINK":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
+    "TRX":    {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""}
   },
   "events": [
-    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
-    {"time":"2027-01-01T00:00:00Z", "name":"New Year holiday - US/EU markets closed, thin liquidity", "impact":"medium", "markets":["ALL"]}
+    {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims (w/e Dec 26)", "impact":"medium", "markets":["Gold","Silver"]}
   ]
 }
