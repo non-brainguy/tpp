@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T00:11:00Z",
-  "valid_until": "2026-12-31T05:11:00Z",
-  "summary": "Quiet year-end session: hawkish FOMC minutes and high yields weigh on metals and crypto (BTC ~$48.3K, stablecoins on peg), while Trump's decision on renewed Iran strikes is still pending; no exchange hacks, delistings or coin-specific shocks confirmed.",
-  "sources": ["The Motley Fool", "investingLive", "Axios", "CryptoTimes", "Invezz"],
+  "updated": "2026-12-31T02:20:00Z",
+  "valid_until": "2026-12-31T07:20:00Z",
+  "summary": "Bitcoin squeezed above $51K (+6.7%, ~97% of BTC liquidations were shorts) and ETH rose to ~$1,644 with no confirmed news trigger, while gold sits near a five-week low on hawkish FOMC minutes and a 22-month-high dollar; Trump's decision on renewed Iran strikes is still pending and no hacks, delistings or stablecoin issues were confirmed.",
+  "sources": ["CryptoTicker", "FXStreet", "USAGold", "Axios", "investingLive", "TD Economics", "Kitco"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"down", "reason":"Hawkish FOMC minutes (Barclays sees Jan/Mar hikes) and high yields pressure gold; a US decision to renew Iran strikes would be an upside shock.", "source":"https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"},
-    "Silver": {"status":"yellow", "bias":"down", "reason":"Hawkish Fed and firm dollar weigh on silver; thin holiday liquidity and Iran headlines can cause sharp swings.", "source":"https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"BTC ~$48.3K, capped near $50K; hawkish Fed and pending Iran strike decision keep risk-off pressure, ETF flows mixed.", "source":"https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH ~$1,558 (+1.4%); no ETH-specific shock, macro risk-off (Fed, Iran) dominates.", "source":"https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/"},
-    "SOL":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk from possible US strikes on Iran.", "source":""},
-    "BNB":    {"status":"yellow", "bias":"neutral", "reason":"No new Binance suspension or delisting found; market-wide Iran risk.", "source":""},
+    "Gold":   {"status":"yellow", "bias":"down", "reason":"Near a five-week low after hawkish FOMC minutes hinting at 2027 hikes and a 22-month-high dollar; a US decision to renew Iran strikes would be an upside shock.", "source":"https://fxstreet.com/news/gold-falls-to-more-than-one-month-low-below-3-550-on-hawkish-fed-minutes-202612302315"},
+    "Silver": {"status":"yellow", "bias":"down", "reason":"Hawkish Fed and strong dollar weigh on silver near $40; thin year-end liquidity and Iran headlines can cause sharp swings.", "source":"https://thecompanychronicle.com/story/gold-five-week-low-silver-40-55-fed-minutes-december-30-2026"},
+    "BTC":    {"status":"yellow", "bias":"up", "reason":"Short squeeze lifted BTC to ~$51.4K (+6.7%) with no confirmed trigger; squeezes often partly reverse and pending Iran strike decision keeps headline risk high.", "source":"https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"},
+    "ETH":    {"status":"yellow", "bias":"up", "reason":"ETH up ~6.8% to ~$1,644 alongside BTC squeeze and Buterin's quantum-resistance proposal; macro/Iran risk remains.", "source":"https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"},
+    "SOL":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide squeeze rally but geopolitical risk from possible US strikes on Iran.", "source":""},
+    "BNB":    {"status":"yellow", "bias":"neutral", "reason":"No new Binance suspension or delisting affecting BNB found; market-wide Iran risk.", "source":""},
     "DOGE":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
     "AVAX":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
     "NEAR":   {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""},
@@ -17,7 +17,6 @@
     "TRX":    {"status":"yellow", "bias":"neutral", "reason":"No coin-specific news; market-wide geopolitical risk.", "source":""}
   },
   "events": [
-    {"time":"2026-12-31T01:30:00Z", "name":"China NBS PMIs (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
     {"time":"2026-12-31T13:30:00Z", "name":"US Initial Jobless Claims", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
