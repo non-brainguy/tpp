@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31T18:25:00Z",
-  "valid_until": "2026-12-31T23:25:00Z",
-  "summary": "No verified shock news for tracked markets: BTC gave back its New Year's Eve short-squeeze gains and slipped back below $50k, gold and silver rallied on reports that Trump is weighing new Iran strikes (no decision yet) despite 5.18% 10Y yields, the Bittensor (TAO) hack does not affect tracked coins, and no high-impact scheduled data falls in the next 72 hours.",
-  "sources": ["TokenPost", "CryptoTicker", "FX Leaders", "Eurasia Business News (Kitco data)", "Bloomberg (via swissinfo)", "Earnings Whispers calendar"],
+  "updated": "2026-12-31T20:11:00Z",
+  "valid_until": "2027-01-01T01:11:00Z",
+  "summary": "No verified shock news for tracked markets: BTC has given back most of its New Year's Eve squeeze and hovers near $50k with no clear trigger, gold and silver stay supported as Trump says no decision yet on new Iran strikes, no coin-specific hacks or outages found, and no high-impact scheduled data in the next 72 hours (Jan 1 holiday, then weekend).",
+  "sources": ["CryptoSlate", "Axios", "CNN", "Yahoo Finance", "Earnings Whispers calendar"],
   "markets": {
-    "Gold":   {"status":"green",  "bias":"up",      "reason":"Gold up ~1.6% near $3,580 on Iran strike-threat reports and an oil jump; rising yields (10Y 5.18%) cap gains. No shock against BUY.", "source":"https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"},
-    "Silver": {"status":"green",  "bias":"up",      "reason":"Silver up ~4.8% near $42.3 with the metals rally in thin year-end trade; no silver-specific negative news.", "source":"https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Short-squeeze high of $51.7k faded; BTC back near $49.2k with no clear trigger. Squeeze-driven move, hawkish Fed expectations, Iran risk and thin holiday liquidity keep it mixed.", "source":"https://www.tokenpost.com/news/investing/84845"},
-    "ETH":    {"status":"green",  "bias":"neutral", "reason":"ETH ~$1,640 after the overnight rally, likely fading with BTC; no negative ETH-specific news.", "source":"https://cryptoticker.io/en/crypto-market-december-31-2026/"},
-    "SOL":    {"status":"green",  "bias":"neutral", "reason":"SOL ~$61 after a 3.5% gain; no coin-specific negative news.", "source":"https://cryptoticker.io/en/crypto-market-december-31-2026/"},
-    "BNB":    {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "DOGE":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "AVAX":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "NEAR":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "LINK":   {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""},
-    "TRX":    {"status":"green",  "bias":"neutral", "reason":"No significant coin-specific news found.", "source":""}
+    "Gold":   {"status":"green",  "bias":"up",      "reason":"Safe-haven support as Trump weighs new Iran strikes (no decision yet); high yields cap gains. No shock against BUY.", "source":"https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
+    "Silver": {"status":"green",  "bias":"up",      "reason":"Follows gold's geopolitical bid in thin year-end trade; no silver-specific negative news.", "source":"https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC erased ~74% of its New Year's Eve rally, barely holding $50k with no clear trigger; Iran risk and thin holiday liquidity keep it mixed.", "source":"https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"},
+    "ETH":    {"status":"green",  "bias":"neutral", "reason":"Fading with BTC after the overnight rally; no negative ETH-specific news.", "source":""},
+    "SOL":    {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "BNB":    {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "DOGE":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "AVAX":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "NEAR":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "LINK":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
+    "TRX":    {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""}
   },
   "events": []
 }
