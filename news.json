@@ -1,80 +1,81 @@
 {
-  "updated": "2027-01-01T08:15:00Z",
-  "valid_until": "2027-01-01T13:15:00Z",
-  "summary": "Quiet New Year's Day with thin liquidity: no new verified shock news since last run; no high-impact US data in the next 72h.",
+  "updated": "2027-01-01T10:20:00Z",
+  "valid_until": "2027-01-01T15:20:00Z",
+  "summary": "Quiet holiday session: BTC slipped below $50k (-4%) and ETH ~$1,590 (-3%) on a long-liquidation flush (~$100M), no verified shock news; gold/silver markets closed; no high-impact data in the next 72h.",
   "sources": [
+    "Global View (market desk)",
+    "Motley Fool",
+    "CryptoTimes",
     "Kitco",
-    "Cryptonomist",
-    "The Block",
     "Earnings Whispers calendar",
     "Newsquawk calendar",
-    "Whale Alert"
+    "The Block"
   ],
   "markets": {
     "Gold": {
       "status": "green",
-      "bias": "up",
-      "reason": "Precious metals closed 2026 with a rally; markets shut for New Year holiday, no new shock.",
-      "source": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+      "bias": "neutral",
+      "reason": "Major trading centres closed for New Year; no new shock. US 10y yield ended 2026 near 5.21% (headwind), metals closed 2026 with a rally.",
+      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
     },
     "Silver": {
       "status": "green",
-      "bias": "up",
-      "reason": "Rallied with gold on Dec 31 close; holiday-thin liquidity.",
-      "source": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+      "bias": "neutral",
+      "reason": "Markets closed for holiday; no new shock after Dec 31 rally.",
+      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
     },
     "BTC": {
       "status": "green",
-      "bias": "up",
-      "reason": "No new verified shock; BTC holding near $49-51k after Dec 31 quantum-fix agreement; holiday-thin liquidity.",
-      "source": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
+      "bias": "down",
+      "reason": "Slipped below $50k (~-4%) on ~$90M long liquidations in thin holiday liquidity; no hack/regulatory shock, trading near realized price (~$49.4k).",
+      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
     },
     "ETH": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No shock; Lido validator migration after Launchnodes incident ongoing (no key compromise reported); precautionary client change planned Jan 7.",
-      "source": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"
+      "bias": "down",
+      "reason": "~-3% to ~$1,590 with ~$35M liquidations; no shock. Lido validator migration ongoing, precautionary client change Jan 7.",
+      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
     },
     "SOL": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     },
     "BNB": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No negative Binance news; recent delistings/monitoring tags do not involve BNB or tracked coins.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
     },
     "DOGE": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     },
     "AVAX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     },
     "NEAR": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     },
     "LINK": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     },
     "TRX": {
       "status": "green",
       "bias": "neutral",
-      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
       "source": ""
     }
   },
