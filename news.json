@@ -1,94 +1,22 @@
 {
-  "updated": "2027-01-01T12:20:00Z",
-  "valid_until": "2027-01-01T17:20:00Z",
-  "summary": "Reports that Trump is weighing renewed Iran strikes lifted oil ~7% and weighed on crypto (BTC below $50k, long liquidations); no verified hack or exchange shock, metals markets closed for New Year, no high-impact data in the next 72h.",
-  "sources": [
-    "crypto.news",
-    "Global View (market desk)",
-    "Liqwall",
-    "The Company Chronicle (citing Reuters/BBC)",
-    "Euronext news",
-    "Earnings Whispers calendar",
-    "FinanceCalendar"
-  ],
+  "updated": "2027-01-01T14:20:00Z",
+  "valid_until": "2027-01-01T19:20:00Z",
+  "summary": "Crypto stays weak below $50k BTC with ~$182M long liquidations and Iran-strike/Fed-hike worries; a $10.9M Relay bridge exploit (funds swapped to ETH) is contained, metals closed for New Year with geopolitical gap risk, no high-impact data in the next 72h.",
+  "sources": ["Cointelegraph", "BeInCrypto", "Caleb & Brown weekly rollup", "Kitco", "Earnings Whispers calendar", "Rio Times"],
   "markets": {
-    "Gold": {
-      "status": "yellow",
-      "bias": "up",
-      "reason": "Geopolitical risk: Trump reportedly weighing renewed Iran strikes (says 'nothing imminent'); Brent +7% to ~$90. Markets closed for holiday, gap risk at Sunday/Monday open.",
-      "source": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
-    },
-    "Silver": {
-      "status": "yellow",
-      "bias": "up",
-      "reason": "Same Iran/oil geopolitical risk as gold; markets closed, gap risk at reopen. High US yields (~5.2%) remain a headwind.",
-      "source": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
-    },
-    "BTC": {
-      "status": "yellow",
-      "bias": "down",
-      "reason": "Below $50k (~$49.1-49.4k) after ~$90M long liquidations and Iran-strike/oil headlines; no hack or exchange shock. Thin holiday liquidity.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "ETH": {
-      "status": "yellow",
-      "bias": "down",
-      "reason": "~$1,590-1,610, down with BTC on Iran headlines and ~$35M liquidations; no ETH-specific shock.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "SOL": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "BNB": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "DOGE": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "AVAX": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "NEAR": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "LINK": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    },
-    "TRX": {
-      "status": "green",
-      "bias": "down",
-      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
-      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
-    }
+    "Gold":   {"status":"yellow", "bias":"up", "reason":"Iran-strike reports and US-Cuba tensions support safe havens; metals rallied on the last 2026 session. Markets closed for holiday, gap risk at reopen; Fed hike expectations remain a headwind.", "source":"https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"},
+    "Silver": {"status":"yellow", "bias":"up", "reason":"Same geopolitical risk as gold; closed for holiday, gap risk at reopen. Fed hike expectations are a headwind.", "source":"https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"Below $50k after failing to hold support; ~$182M long liquidations, Iran-strike reports, Fed minutes pointing to more hikes; Mt. Gox wallets moved 34k BTC on Dec 27. Thin holiday liquidity.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"Weak with BTC; Relay bridge exploit (~$10.9M, EVM chains) swapped into ~6,660 ETH that could be sold. Contained incident, not a major exchange hack.", "source":"https://beincrypto.com/binance-wallet-relay-hack-revoke-approvals/"},
+    "SOL":    {"status":"green", "bias":"down", "reason":"Broad crypto weakness; no coin-specific negative news.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"},
+    "BNB":    {"status":"green", "bias":"down", "reason":"Broad crypto weakness; Binance Wallet blocked Relay approvals as a precaution, no impact on Binance itself.", "source":"https://beincrypto.com/binance-wallet-relay-hack-revoke-approvals/"},
+    "DOGE":   {"status":"green", "bias":"down", "reason":"Broad crypto weakness; 21Shares Dogecoin ETF has its last trading day Jan 4 (minor).", "source":"https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"},
+    "AVAX":   {"status":"green", "bias":"down", "reason":"Broad crypto weakness; no coin-specific negative news.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"},
+    "NEAR":   {"status":"green", "bias":"down", "reason":"Broad crypto weakness; no new coin-specific negative news.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"},
+    "LINK":   {"status":"green", "bias":"down", "reason":"Broad crypto weakness; no coin-specific negative news.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"},
+    "TRX":    {"status":"green", "bias":"down", "reason":"Broad crypto weakness; no coin-specific negative news.", "source":"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"}
   },
   "events": [
-    {
-      "time": "2027-01-04T01:45:00Z",
-      "name": "China RatingDog Manufacturing PMI (Dec)",
-      "impact": "medium",
-      "markets": [
-        "Gold",
-        "Silver",
-        "CRYPTO"
-      ]
-    }
+    {"time":"2027-01-04T01:45:00Z", "name":"China RatingDog Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
   ]
 }
