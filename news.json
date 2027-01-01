@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31T22:11:00Z",
-  "valid_until": "2027-01-01T03:11:00Z",
-  "summary": "No verified shock news for tracked markets: Trump still says no decision on new Iran strikes while Tehran says it is 'locked and loaded', keeping gold and silver supported; BTC has faded most of its New Year's Eve rally and hovers near $50k with no clear trigger; no coin-specific hacks, outages or delistings found; no high-impact scheduled data in the next 72 hours (Jan 1 holiday, then weekend).",
-  "sources": ["Axios", "The National", "Yahoo Finance", "NexVani Media", "Earnings Whispers calendar"],
+  "updated": "2027-01-01T00:20:00Z",
+  "valid_until": "2027-01-01T05:20:00Z",
+  "summary": "Quiet New Year holiday session: crypto rebounded on a short squeeze and modest ETF inflows, gold is capped by 5% yields and January Fed hike bets, and no major scheduled data falls in the next 72 hours.",
+  "sources": ["The Crypto Basic", "The Crypto Times", "USAGOLD", "The Block", "Cointelegraph", "Newsquawk"],
   "markets": {
-    "Gold":   {"status":"green",  "bias":"up",      "reason":"Safe-haven bid as Trump weighs new Iran strikes and Iran says forces are ready; oil up ~4%. 5% yields cap gains. No shock against BUY.", "source":"https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"},
-    "Silver": {"status":"green",  "bias":"up",      "reason":"Follows gold's geopolitical bid in thin year-end trade; no silver-specific negative news.", "source":"https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"BTC gave back ~74% of its New Year's Eve rally, near $50k; Iran escalation risk and thin holiday liquidity keep flow mixed.", "source":"https://nexvanimedia.com/news/bitcoin-price-slips-new-years-eve"},
-    "ETH":    {"status":"green",  "bias":"neutral", "reason":"Moving with BTC; no negative ETH-specific news.", "source":""},
-    "SOL":    {"status":"green",  "bias":"neutral", "reason":"Only minor small-protocol DeFi exploits (~$0.4M); no network issue.", "source":""},
-    "BNB":    {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "DOGE":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "AVAX":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "NEAR":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "LINK":   {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""},
-    "TRX":    {"status":"green",  "bias":"neutral", "reason":"No coin-specific negative news found.", "source":""}
+    "Gold":   {"status": "yellow", "bias": "down", "reason": "10Y yield above 5%, DXY near 106 and markets pricing a possible January Fed hike weigh on gold; no shock, holiday liquidity thin.", "source": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/"},
+    "Silver": {"status": "green",  "bias": "neutral", "reason": "Silver firmed into year-end despite strong dollar; same rate headwinds as gold but no negative shock.", "source": "https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/"},
+    "BTC":    {"status": "green",  "bias": "up", "reason": "Rebounded ~4% on Dec 31 driven by short liquidations and small spot ETF inflows; Coinbase Christmas exploit is a week old and contained.", "source": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"},
+    "ETH":    {"status": "green",  "bias": "up", "reason": "Rose ~4% with net ETH ETF inflows, though BlackRock staked-ETH fund saw record outflow; no shock news.", "source": "https://thecryptobasic.com/2026/12/31/tcb-daily-edition-what-happened-in-crypto-on-december-31-2026/"},
+    "SOL":    {"status": "yellow", "bias": "down", "reason": "Reports of wallets linked to investor Kyle Samani moving ~$100M SOL to trading firms since November suggest supply overhang (single-source, not fully verified).", "source": "https://thecryptobasic.com/2026/12/31/tcb-daily-edition-what-happened-in-crypto-on-december-31-2026/"},
+    "BNB":    {"status": "green",  "bias": "neutral", "reason": "No significant BNB-specific news.", "source": ""},
+    "DOGE":   {"status": "green",  "bias": "neutral", "reason": "No significant DOGE-specific news.", "source": ""},
+    "AVAX":   {"status": "green",  "bias": "neutral", "reason": "No significant AVAX-specific news.", "source": ""},
+    "NEAR":   {"status": "green",  "bias": "neutral", "reason": "No significant NEAR-specific news.", "source": ""},
+    "LINK":   {"status": "green",  "bias": "neutral", "reason": "No significant LINK-specific news.", "source": ""},
+    "TRX":    {"status": "green",  "bias": "neutral", "reason": "No significant TRX-specific news.", "source": ""}
   },
   "events": []
 }
