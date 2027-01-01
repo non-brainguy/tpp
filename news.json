@@ -1,82 +1,82 @@
 {
-  "updated": "2027-01-01T10:20:00Z",
-  "valid_until": "2027-01-01T15:20:00Z",
-  "summary": "Quiet holiday session: BTC slipped below $50k (-4%) and ETH ~$1,590 (-3%) on a long-liquidation flush (~$100M), no verified shock news; gold/silver markets closed; no high-impact data in the next 72h.",
+  "updated": "2027-01-01T12:20:00Z",
+  "valid_until": "2027-01-01T17:20:00Z",
+  "summary": "Reports that Trump is weighing renewed Iran strikes lifted oil ~7% and weighed on crypto (BTC below $50k, long liquidations); no verified hack or exchange shock, metals markets closed for New Year, no high-impact data in the next 72h.",
   "sources": [
+    "crypto.news",
     "Global View (market desk)",
-    "Motley Fool",
-    "CryptoTimes",
-    "Kitco",
+    "Liqwall",
+    "The Company Chronicle (citing Reuters/BBC)",
+    "Euronext news",
     "Earnings Whispers calendar",
-    "Newsquawk calendar",
-    "The Block"
+    "FinanceCalendar"
   ],
   "markets": {
     "Gold": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Major trading centres closed for New Year; no new shock. US 10y yield ended 2026 near 5.21% (headwind), metals closed 2026 with a rally.",
-      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
+      "status": "yellow",
+      "bias": "up",
+      "reason": "Geopolitical risk: Trump reportedly weighing renewed Iran strikes (says 'nothing imminent'); Brent +7% to ~$90. Markets closed for holiday, gap risk at Sunday/Monday open.",
+      "source": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
     },
     "Silver": {
-      "status": "green",
-      "bias": "neutral",
-      "reason": "Markets closed for holiday; no new shock after Dec 31 rally.",
-      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
+      "status": "yellow",
+      "bias": "up",
+      "reason": "Same Iran/oil geopolitical risk as gold; markets closed, gap risk at reopen. High US yields (~5.2%) remain a headwind.",
+      "source": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
     },
     "BTC": {
-      "status": "green",
+      "status": "yellow",
       "bias": "down",
-      "reason": "Slipped below $50k (~-4%) on ~$90M long liquidations in thin holiday liquidity; no hack/regulatory shock, trading near realized price (~$49.4k).",
-      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
+      "reason": "Below $50k (~$49.1-49.4k) after ~$90M long liquidations and Iran-strike/oil headlines; no hack or exchange shock. Thin holiday liquidity.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "ETH": {
-      "status": "green",
+      "status": "yellow",
       "bias": "down",
-      "reason": "~-3% to ~$1,590 with ~$35M liquidations; no shock. Lido validator migration ongoing, precautionary client change Jan 7.",
-      "source": "https://global-view.com/market-desk/overnight-new-year-bitcoin-slide/"
+      "reason": "~$1,590-1,610, down with BTC on Iran headlines and ~$35M liquidations; no ETH-specific shock.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "SOL": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "BNB": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "DOGE": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "AVAX": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "NEAR": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "LINK": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     "TRX": {
       "status": "green",
-      "bias": "neutral",
-      "reason": "No coin-specific negative news; follows broader crypto dip in thin holiday liquidity.",
-      "source": ""
+      "bias": "down",
+      "reason": "Broad crypto weakness on Iran strike headlines and long liquidations; no coin-specific negative news.",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     }
   },
   "events": [
