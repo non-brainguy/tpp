@@ -1,20 +1,20 @@
 {
-  "updated": "2027-01-01T06:12:00Z",
-  "valid_until": "2027-01-01T11:12:00Z",
-  "summary": "Quiet New Year's Day: no verified shock news; precious metals closed 2026 with a rally, BTC holding ~$49-51k after quantum-fix agreement; no high-impact US data in the next 72h.",
+  "updated": "2027-01-01T08:15:00Z",
+  "valid_until": "2027-01-01T13:15:00Z",
+  "summary": "Quiet New Year's Day with thin liquidity: no new verified shock news since last run; no high-impact US data in the next 72h.",
   "sources": [
     "Kitco",
-    "GlobalEye24",
-    "Caleb & Brown weekly rollup",
-    "TD Economics calendar",
+    "Cryptonomist",
+    "The Block",
+    "Earnings Whispers calendar",
     "Newsquawk calendar",
-    "Cryptonomist"
+    "Whale Alert"
   ],
   "markets": {
     "Gold": {
       "status": "green",
       "bias": "up",
-      "reason": "Precious metals rallied on the final trading day of 2026 amid copper tariffs and geopolitical tensions; markets closed for holiday.",
+      "reason": "Precious metals closed 2026 with a rally; markets shut for New Year holiday, no new shock.",
       "source": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
     },
     "Silver": {
@@ -26,7 +26,7 @@
     "BTC": {
       "status": "green",
       "bias": "up",
-      "reason": "BTC rose above $51k on Dec 31 after developers agreed a quantum-related fix; opened 2027 near $49.1k. No verified shock.",
+      "reason": "No new verified shock; BTC holding near $49-51k after Dec 31 quantum-fix agreement; holiday-thin liquidity.",
       "source": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
     },
     "ETH": {
