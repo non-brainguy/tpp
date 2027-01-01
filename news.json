@@ -1,20 +1,20 @@
 {
-  "updated": "2027-01-01T02:11:00Z",
-  "valid_until": "2027-01-01T07:11:00Z",
-  "summary": "Quiet New Year's Day holiday session: BTC slipped back below about 50k in thin liquidity with extreme fear sentiment, gold stays pressured by 5%+ Treasury yields and January Fed hike bets, no verified shock news and no major scheduled data in the next 72 hours.",
-  "sources": ["Archynewsy (CoinMarketCap/Farside data)", "Khaleej Times (Reuters)", "USAGOLD", "Kitco", "Newsquawk", "The Crypto Basic"],
+  "updated": "2027-01-01T04:15:00Z",
+  "valid_until": "2027-01-01T09:15:00Z",
+  "summary": "Thin New Year's Day holiday trading: BTC hovers just below 50k after a quantum-upgrade rally faded, hawkish Fed minutes plus 5%+ yields and a strong dollar weigh on gold and crypto, Trump says nothing imminent on renewed Iran strikes, no verified shock news and no major scheduled data in the next 72 hours.",
+  "sources": ["CoinDesk", "Bloomberg (via Swissinfo)", "Japan Times", "Times of Israel", "Business Standard", "Earnings Whispers calendar", "Newsquawk calendar"],
   "markets": {
-    "Gold":   {"status": "yellow", "bias": "down", "reason": "10Y yield around 5.2% and ~87% odds of a January Fed hike weigh on gold; unverified Iran headlines could add safe-haven bids; holiday liquidity thin.", "source": "https://www.khaleejtimes.com/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"},
-    "Silver": {"status": "green",  "bias": "neutral", "reason": "Same rate headwinds as gold but no negative shock news; holiday trade thin.", "source": "https://www.usagold.com/daily-precious-metals-market-report-december-22-2026/"},
-    "BTC":    {"status": "green",  "bias": "neutral", "reason": "Slipped ~1% to just under 50k on Jan 1 after Dec 31 rebound; modest spot ETF inflows, extreme fear sentiment, no shock news.", "source": "https://www.archynewsy.com/bitcoin-slips-below-50-000-jan-1-despite-quantum/"},
-    "ETH":    {"status": "green",  "bias": "neutral", "reason": "Flat over 24h with no shock news.", "source": "https://www.archynewsy.com/bitcoin-slips-below-50-000-jan-1-despite-quantum/"},
-    "SOL":    {"status": "yellow", "bias": "down", "reason": "Reports of ~100M USD of SOL from investor-linked wallets moving to trading firms suggest supply overhang (single-source, not fully verified); slightly down 24h.", "source": "https://thecryptobasic.com/2026/12/31/tcb-daily-edition-what-happened-in-crypto-on-december-31-2026/"},
-    "BNB":    {"status": "green",  "bias": "neutral", "reason": "No significant BNB-specific news.", "source": ""},
-    "DOGE":   {"status": "green",  "bias": "neutral", "reason": "No significant DOGE-specific news.", "source": ""},
-    "AVAX":   {"status": "green",  "bias": "neutral", "reason": "No significant AVAX-specific news.", "source": ""},
-    "NEAR":   {"status": "green",  "bias": "neutral", "reason": "No significant NEAR-specific news.", "source": ""},
-    "LINK":   {"status": "green",  "bias": "neutral", "reason": "No significant LINK-specific news.", "source": ""},
-    "TRX":    {"status": "green",  "bias": "neutral", "reason": "No significant TRX-specific news.", "source": ""}
+    "Gold":   {"status":"yellow", "bias":"neutral", "reason":"Mixed: hawkish Fed minutes, DXY above 107 and 10y yield above 5% weigh, while unresolved US-Iran strike risk (Trump: nothing imminent) supports safe havens.", "source":"https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/"},
+    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Same mixed macro as gold: rate-hike bets and strong dollar versus geopolitical risk; holiday liquidity is thin.", "source":"https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html"},
+    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Quantum-safety upgrade progress lifted BTC above 51k, but the rally faded below 50k; hawkish Fed and Iran/oil risk remain headwinds.", "source":"https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"},
+    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH near 1,600 after modest gains; same macro headwinds (Fed hikes, high yields, Iran risk) in thin holiday trading.", "source":"https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"},
+    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; general macro headwinds only.", "source":""},
+    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news or Binance incident found.", "source":""},
+    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
+    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""}
   },
   "events": []
 }
