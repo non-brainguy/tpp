@@ -1,20 +1,93 @@
 {
-  "updated": "2027-01-01T04:15:00Z",
-  "valid_until": "2027-01-01T09:15:00Z",
-  "summary": "Thin New Year's Day holiday trading: BTC hovers just below 50k after a quantum-upgrade rally faded, hawkish Fed minutes plus 5%+ yields and a strong dollar weigh on gold and crypto, Trump says nothing imminent on renewed Iran strikes, no verified shock news and no major scheduled data in the next 72 hours.",
-  "sources": ["CoinDesk", "Bloomberg (via Swissinfo)", "Japan Times", "Times of Israel", "Business Standard", "Earnings Whispers calendar", "Newsquawk calendar"],
+  "updated": "2027-01-01T06:12:00Z",
+  "valid_until": "2027-01-01T11:12:00Z",
+  "summary": "Quiet New Year's Day: no verified shock news; precious metals closed 2026 with a rally, BTC holding ~$49-51k after quantum-fix agreement; no high-impact US data in the next 72h.",
+  "sources": [
+    "Kitco",
+    "GlobalEye24",
+    "Caleb & Brown weekly rollup",
+    "TD Economics calendar",
+    "Newsquawk calendar",
+    "Cryptonomist"
+  ],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"neutral", "reason":"Mixed: hawkish Fed minutes, DXY above 107 and 10y yield above 5% weigh, while unresolved US-Iran strike risk (Trump: nothing imminent) supports safe havens.", "source":"https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/"},
-    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Same mixed macro as gold: rate-hike bets and strong dollar versus geopolitical risk; holiday liquidity is thin.", "source":"https://www.business-standard.com/markets/commodities/gold-heads-for-worst-annual-loss-since-2013-as-rate-hike-fears-weigh-126123100952_1.html"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Quantum-safety upgrade progress lifted BTC above 51k, but the rally faded below 50k; hawkish Fed and Iran/oil risk remain headwinds.", "source":"https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"ETH near 1,600 after modest gains; same macro headwinds (Fed hikes, high yields, Iran risk) in thin holiday trading.", "source":"https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; general macro headwinds only.", "source":""},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news or Binance incident found.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news.", "source":""}
+    "Gold": {
+      "status": "green",
+      "bias": "up",
+      "reason": "Precious metals rallied on the final trading day of 2026 amid copper tariffs and geopolitical tensions; markets closed for holiday.",
+      "source": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+    },
+    "Silver": {
+      "status": "green",
+      "bias": "up",
+      "reason": "Rallied with gold on Dec 31 close; holiday-thin liquidity.",
+      "source": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+    },
+    "BTC": {
+      "status": "green",
+      "bias": "up",
+      "reason": "BTC rose above $51k on Dec 31 after developers agreed a quantum-related fix; opened 2027 near $49.1k. No verified shock.",
+      "source": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
+    },
+    "ETH": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No shock; Lido validator migration after Launchnodes incident ongoing (no key compromise reported); precautionary client change planned Jan 7.",
+      "source": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"
+    },
+    "SOL": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    },
+    "BNB": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No negative Binance news; recent delistings/monitoring tags do not involve BNB or tracked coins.",
+      "source": "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
+    },
+    "DOGE": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    },
+    "AVAX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    },
+    "NEAR": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    },
+    "LINK": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    },
+    "TRX": {
+      "status": "green",
+      "bias": "neutral",
+      "reason": "No coin-specific negative news found; thin New Year holiday liquidity.",
+      "source": ""
+    }
   },
-  "events": []
+  "events": [
+    {
+      "time": "2027-01-04T01:45:00Z",
+      "name": "China RatingDog Manufacturing PMI (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    }
+  ]
 }
