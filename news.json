@@ -1,24 +1,110 @@
 {
-  "updated": "2027-01-02T02:15:00Z",
-  "valid_until": "2027-01-02T07:15:00Z",
-  "summary": "Verified geopolitical shock: the US and Israel launched major new strikes on Iran on Jan 1 and Iran fired ballistic missiles at Israel; BTC fell ~4-5% toward $47k with ~$305M of mostly long liquidations; gold/silver markets are closed until the Sunday reopen (gap risk); no high-impact scheduled data in the next 72h.",
-  "sources": ["Axios", "NPR", "Al Jazeera", "ABC News (AU)", "BeInCrypto", "Bitcoin Magazine", "Investing.com", "Cointelegraph", "Earnings Whispers calendar", "Newsquawk calendar"],
+  "updated": "2027-01-02T04:20:00Z",
+  "valid_until": "2027-01-02T09:20:00Z",
+  "summary": "US-Israel war with Iran is escalating (MOAB strike on an IRGC island in the Strait of Hormuz, Iranian missile barrages, Trump says 50-70% chance Supreme Leader Khamenei was killed); BTC ~ $47k after ~$465M of mostly long liquidations; metals closed until Sunday reopen with gap risk; no high-impact scheduled data in the next 72h.",
+  "sources": [
+    "Ynet News",
+    "Euronews",
+    "Times of Israel",
+    "Bitcoin.com News",
+    "Yahoo Finance",
+    "Earnings Whispers calendar",
+    "Newsquawk calendar"
+  ],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"up", "reason":"US-Israeli strikes on Iran and Iranian missile retaliation add safe-haven demand, but metals are closed until Sunday evening so a large gap is likely; hawkish Fed and oil-driven rate-hike fears are headwinds.", "source":"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"},
-    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Follows gold's geopolitical bid but more exposed to risk-off and hawkish-Fed pressure; gap risk at Sunday reopen.", "source":"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"},
-    "BTC":    {"status":"yellow", "bias":"down", "reason":"Fresh US-Israel war with Iran pushed BTC ~4-5% lower toward $47k with ~$305M mostly long liquidations; BUY signals are risky now, and chasing the move short has historically not paid off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "ETH":    {"status":"yellow", "bias":"down", "reason":"Down ~3% to ~$1,550 on the Iran strikes risk-off move; escalation ongoing over the thin weekend.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "SOL":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock (US-Israeli strikes on Iran, Iranian missile retaliation) against BUY direction; SOL slipped below $59 in broad risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "BNB":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off with long liquidations.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "DOGE":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; high-beta coin in broad risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "AVAX":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "NEAR":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "LINK":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
-    "TRX":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"}
+    "Gold": {
+      "status": "yellow",
+      "bias": "up",
+      "reason": "Escalating Iran war (Hormuz strikes, possible killing of Khamenei) supports safe-haven demand, but metals are closed until Sunday evening, so a large gap is likely.",
+      "source": "https://www.ynetnews.com/article/by7pikiz7x"
+    },
+    "Silver": {
+      "status": "yellow",
+      "bias": "neutral",
+      "reason": "Follows gold's geopolitical bid but more exposed to risk-off; gap risk at Sunday reopen.",
+      "source": "https://www.ynetnews.com/article/by7pikiz7x"
+    },
+    "BTC": {
+      "status": "yellow",
+      "bias": "down",
+      "reason": "BTC ~ $47k (-4%) after war escalation and ~$465M liquidations; BUYs risky, but shorting after the shock has historically not paid off.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "ETH": {
+      "status": "yellow",
+      "bias": "down",
+      "reason": "ETH ~ $1,540 (-3%) in war-driven risk-off; escalation continuing over thin weekend liquidity.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "SOL": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "BNB": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "DOGE": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "AVAX": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "NEAR": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "LINK": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    "TRX": {
+      "status": "red",
+      "bias": "down",
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    }
   },
   "events": [
-    {"time":"2027-01-04T01:45:00Z", "name":"China RatingDog Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
-    {"time":"2027-01-05T15:00:00Z", "name":"US ISM Manufacturing PMI (Dec)", "impact":"medium", "markets":["ALL"]},
-    {"time":"2027-01-05T15:00:00Z", "name":"US JOLTS Job Openings (Nov)", "impact":"medium", "markets":["ALL"]}
+    {
+      "time": "2027-01-04T01:45:00Z",
+      "name": "China RatingDog Manufacturing PMI (Dec)",
+      "impact": "medium",
+      "markets": [
+        "Gold",
+        "Silver",
+        "CRYPTO"
+      ]
+    },
+    {
+      "time": "2027-01-05T15:00:00Z",
+      "name": "US ISM Manufacturing PMI (Dec)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2027-01-05T15:00:00Z",
+      "name": "US JOLTS Job Openings (Nov)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    }
   ]
 }
