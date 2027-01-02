@@ -1,90 +1,107 @@
 {
-  "updated": "2027-01-02T08:11:00Z",
-  "valid_until": "2027-01-02T13:11:00Z",
-  "summary": "US-Israel war with Iran keeps escalating (IRGC bans tankers at Gulf oil terminals from 13:30 UTC, Hormuz closed, missiles at Israel and Gulf states); BTC ~ $46.9k after heavy long liquidations; metals and oil closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
+  "updated": "2027-01-02T10:12:00Z",
+  "valid_until": "2027-01-02T15:12:00Z",
+  "summary": "US-Israel war with Iran escalating (Khamenei targeted, Iranian strikes on Gulf states and US embassies); BTC ~ $47k and alts lower in weekend risk-off; metals and oil closed until Sunday with gap risk; Trump press conference 14:00 UTC; no high-impact scheduled data in the next 72h.",
   "sources": [
-    "Al Jazeera",
-    "TokenPost",
-    "Euronews",
-    "Earnings Whispers calendar"
+    "Reuters (via Business Recorder)",
+    "CoinDesk",
+    "CBS News",
+    "The National",
+    "Kitco",
+    "Schaeffer's/Finviz calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Iran war escalating (IRGC tanker ban at Gulf terminals, Hormuz closed) supports safe-haven demand, but metals are closed until Sunday evening; expect a large gap and whipsaw at reopen.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "War escalation and oil spike support safe-haven demand, but oil-driven Fed hike expectations cap it; metals closed until Sunday evening, expect a gap and whipsaw at reopen.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Follows gold's geopolitical bid but more exposed to risk-off; gap risk at Sunday reopen.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Follows gold's geopolitical bid but more exposed to risk-off and Fed-hike fears; gap risk at Sunday reopen.",
+      "source": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
     },
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "BTC ~ $46.9k (-4.5% 24h) after $229M long liquidations in war-driven risk-off over thin weekend liquidity; chasing shorts after the shock has historically not paid off.",
-      "source": "https://www.tokenpost.com/news/investing/85307"
+      "reason": "BTC ~ $47k (-4-5% 24h) on Iran strikes, acting as risk-off proxy over thin weekend liquidity; chasing shorts after a shock has historically not paid off.",
+      "source": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "ETH fell with BTC (~$70M long liquidations) amid Iran war escalation; weekend liquidity thin.",
-      "source": "https://www.tokenpost.com/news/investing/85307"
+      "reason": "ETH ~ $1.52k (-6% 24h), falling harder than BTC in war-driven risk-off; weekend liquidity thin.",
+      "source": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     },
     "SOL": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "BNB": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "DOGE": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "AVAX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "NEAR": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "LINK": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     },
     "TRX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: new US-Israel strikes across Iran (Fordow hit, Jalili reported killed), Iranian missiles at Israel and Gulf states, IRGC bans tankers at Gulf terminals from 13:30 UTC today; broad crypto risk-off after ~$300M long liquidations.",
-      "source": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes across Iran (Khamenei targeted, status unclear), Iranian missiles/drones at Gulf states and US embassies in Riyadh/Baghdad; crypto trading as risk-off proxy with TradFi closed. Trump press conference 14:00 UTC.",
+      "source": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
     }
   },
   "events": [
     {
-      "time": "2027-01-04T01:45:00Z",
-      "name": "China RatingDog Manufacturing PMI (Dec)",
+      "time": "2027-01-02T14:00:00Z",
+      "name": "Trump press conference on Iran strikes",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2027-01-04T14:45:00Z",
+      "name": "US S&P Global Manufacturing PMI final (Dec)",
+      "impact": "medium",
+      "markets": [
+        "ALL"
+      ]
+    },
+    {
+      "time": "2027-01-04T15:00:00Z",
+      "name": "US Construction Spending",
       "impact": "medium",
       "markets": [
         "Gold",
-        "Silver",
-        "CRYPTO"
+        "Silver"
       ]
     },
     {
