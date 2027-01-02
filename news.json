@@ -1,22 +1,24 @@
 {
-  "updated": "2027-01-02T00:20:00Z",
-  "valid_until": "2027-01-02T05:20:00Z",
-  "summary": "Quiet weekend holiday session: BTC near $48-50k after a short-squeeze spike failed above $51.5k, hawkish Fed (10y ~5.2%, strong dollar) and Iran/Hormuz tension headlines keep risk mixed; no verified new crypto shock, Relay ~$11M exploit is being restored; no high-impact data in the next 72h (ISM/JOLTS Jan 5, NFP Jan 8).",
-  "sources": ["FX Leaders", "USAGOLD", "TYMtrades daily summary", "Yahoo Finance/CoinDesk (Relay)", "GazeWire/Decrypt (Coinbase)", "Earnings Whispers calendar"],
+  "updated": "2027-01-02T02:15:00Z",
+  "valid_until": "2027-01-02T07:15:00Z",
+  "summary": "Verified geopolitical shock: the US and Israel launched major new strikes on Iran on Jan 1 and Iran fired ballistic missiles at Israel; BTC fell ~4-5% toward $47k with ~$305M of mostly long liquidations; gold/silver markets are closed until the Sunday reopen (gap risk); no high-impact scheduled data in the next 72h.",
+  "sources": ["Axios", "NPR", "Al Jazeera", "ABC News (AU)", "BeInCrypto", "Bitcoin Magazine", "Investing.com", "Cointelegraph", "Earnings Whispers calendar", "Newsquawk calendar"],
   "markets": {
-    "Gold":   {"status":"yellow", "bias":"up", "reason":"Year-end rebound plus Iran/oil geopolitical premium; unverified Hormuz tanker reports mean gap risk at Monday reopen; hawkish Fed and strong dollar are headwinds.", "source":"https://www.usagold.com/daily-precious-metals-market-report-january-1-2027/"},
-    "Silver": {"status":"yellow", "bias":"up", "reason":"Rebounded ~5% into year-end with gold; thin holiday liquidity and geopolitical gap risk at reopen.", "source":"https://www.usagold.com/daily-precious-metals-market-report-january-1-2027/"},
-    "BTC":    {"status":"yellow", "bias":"neutral", "reason":"Short-squeeze spike above $51.5k faded back below $50k; hawkish Fed, 5%+ yields and record ETF outflow year weigh; no verified shock.", "source":"https://www.fxleaders.com/news/2026/12/31/bitcoin-price-prediction-2027-btc-quantum-upgrade/"},
-    "ETH":    {"status":"yellow", "bias":"neutral", "reason":"Weak trend near one-year-low open interest; Relay bridge ~$11M exploit (Ethereum route still restoring) is contained, not a protocol issue.", "source":"https://finance.yahoo.com/markets/crypto/articles/relay-starts-restoring-cross-chain-173100761.html"},
-    "SOL":    {"status":"green", "bias":"neutral", "reason":"Coinbase's $87.5M Christmas exploit was its own deposit software, patched, no network/SOL impact reported.", "source":"https://gazewire.com/economy/fintech-and-crypto/coinbase-confirms-87-5-million-loss-from-christmas-day-solana-exploit"},
-    "BNB":    {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; Binance Wallet only paused its Relay route.", "source":""},
-    "DOGE":   {"status":"green", "bias":"neutral", "reason":"No new negative news; 21Shares DOGE ETF closure (last trading day Jan 4) is minor.", "source":""},
-    "AVAX":   {"status":"green", "bias":"neutral", "reason":"No coin-specific negative news; follows broad market.", "source":""},
-    "NEAR":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news; follows broad market.", "source":""},
-    "LINK":   {"status":"green", "bias":"neutral", "reason":"No coin-specific news; follows broad market.", "source":""},
-    "TRX":    {"status":"green", "bias":"neutral", "reason":"No coin-specific news; follows broad market.", "source":""}
+    "Gold":   {"status":"yellow", "bias":"up", "reason":"US-Israeli strikes on Iran and Iranian missile retaliation add safe-haven demand, but metals are closed until Sunday evening so a large gap is likely; hawkish Fed and oil-driven rate-hike fears are headwinds.", "source":"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"},
+    "Silver": {"status":"yellow", "bias":"neutral", "reason":"Follows gold's geopolitical bid but more exposed to risk-off and hawkish-Fed pressure; gap risk at Sunday reopen.", "source":"https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"},
+    "BTC":    {"status":"yellow", "bias":"down", "reason":"Fresh US-Israel war with Iran pushed BTC ~4-5% lower toward $47k with ~$305M mostly long liquidations; BUY signals are risky now, and chasing the move short has historically not paid off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "ETH":    {"status":"yellow", "bias":"down", "reason":"Down ~3% to ~$1,550 on the Iran strikes risk-off move; escalation ongoing over the thin weekend.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "SOL":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock (US-Israeli strikes on Iran, Iranian missile retaliation) against BUY direction; SOL slipped below $59 in broad risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "BNB":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off with long liquidations.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "DOGE":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; high-beta coin in broad risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "AVAX":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "NEAR":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "LINK":   {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"},
+    "TRX":    {"status":"red", "bias":"down", "reason":"Verified unscheduled war shock against BUY direction; broad crypto risk-off.", "source":"https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"}
   },
   "events": [
-    {"time":"2027-01-04T01:45:00Z", "name":"China RatingDog Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]}
+    {"time":"2027-01-04T01:45:00Z", "name":"China RatingDog Manufacturing PMI (Dec)", "impact":"medium", "markets":["Gold","Silver","CRYPTO"]},
+    {"time":"2027-01-05T15:00:00Z", "name":"US ISM Manufacturing PMI (Dec)", "impact":"medium", "markets":["ALL"]},
+    {"time":"2027-01-05T15:00:00Z", "name":"US JOLTS Job Openings (Nov)", "impact":"medium", "markets":["ALL"]}
   ]
 }
