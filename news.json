@@ -1,82 +1,80 @@
 {
-  "updated": "2027-01-02T04:20:00Z",
-  "valid_until": "2027-01-02T09:20:00Z",
-  "summary": "US-Israel war with Iran is escalating (MOAB strike on an IRGC island in the Strait of Hormuz, Iranian missile barrages, Trump says 50-70% chance Supreme Leader Khamenei was killed); BTC ~ $47k after ~$465M of mostly long liquidations; metals closed until Sunday reopen with gap risk; no high-impact scheduled data in the next 72h.",
+  "updated": "2027-01-02T06:11:00Z",
+  "valid_until": "2027-01-02T11:11:00Z",
+  "summary": "US-Israel war with Iran keeps escalating (Fordow struck, Jalili reported killed, Khamenei's status unknown, Iranian missiles at Israel and Gulf states); BTC ~ $46.9k and alts -4-5% after heavy long liquidations; metals closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
   "sources": [
-    "Ynet News",
-    "Euronews",
+    "Khaleej Times",
     "Times of Israel",
-    "Bitcoin.com News",
+    "CoinDesk",
     "Yahoo Finance",
-    "Earnings Whispers calendar",
-    "Newsquawk calendar"
+    "Earnings Whispers calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Escalating Iran war (Hormuz strikes, possible killing of Khamenei) supports safe-haven demand, but metals are closed until Sunday evening, so a large gap is likely.",
-      "source": "https://www.ynetnews.com/article/by7pikiz7x"
+      "reason": "Iran war widening to Gulf states supports safe-haven demand, but metals are closed until Sunday evening; expect a large gap and whipsaw at reopen.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
       "reason": "Follows gold's geopolitical bid but more exposed to risk-off; gap risk at Sunday reopen.",
-      "source": "https://www.ynetnews.com/article/by7pikiz7x"
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "BTC ~ $47k (-4%) after war escalation and ~$465M liquidations; BUYs risky, but shorting after the shock has historically not paid off.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "BTC ~ $46.9k (-5%) in war-driven risk-off over thin weekend liquidity; BUYs risky, but chasing shorts after the shock has historically not paid off.",
+      "source": "https://www.coindesk.com/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "ETH ~ $1,540 (-3%) in war-driven risk-off; escalation continuing over thin weekend liquidity.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "ETH ~ $1,530 (-4.5%) amid war escalation and long liquidations; weekend liquidity thin.",
+      "source": "https://www.coindesk.com/"
     },
     "SOL": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations. SOL ~ $57.5 (-4.5%).",
+      "source": "https://www.coindesk.com/"
     },
     "BNB": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "DOGE": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "AVAX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "NEAR": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "LINK": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     },
     "TRX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (MOAB used on a Hormuz island, Iranian missile barrages at Israel); broad crypto risk-off with ~$465M liquidations, mostly longs.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Fordow hit, senior adviser Jalili reported killed) and Iran is firing missiles at Israel and Gulf states (Saudi, Qatar, UAE, Bahrain, Kuwait); broad crypto risk-off with heavy long liquidations.",
+      "source": "https://www.khaleejtimes.com/world/mena/timeline-us-israel-fresh-attacks-iran-january-2-2027"
     }
   },
   "events": [
