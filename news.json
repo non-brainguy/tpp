@@ -1,24 +1,23 @@
 {
-  "updated": "2027-01-02T12:14:00Z",
-  "valid_until": "2027-01-02T17:14:00Z",
-  "summary": "US-Israel war on Iran escalating for a second day (nuclear sites hit, Iranian strikes on Gulf states, Gulf ports halted); BTC ~$47k and alts lower in weekend risk-off; metals and oil futures closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
+  "updated": "2027-01-02T14:11:00Z",
+  "valid_until": "2027-01-02T19:11:00Z",
+  "summary": "US-Israel war on Iran continues into a second day with no ceasefire (Natanz struck, Iranian drones hit US embassies in Riyadh and Doha); BTC ~$46.8k (-4.5% 24h) with ~$515M liquidations, mostly longs; metals closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
   "sources": [
-    "ABC News (Reuters/AP feeds)",
-    "Al Jazeera",
-    "SCMP",
-    "Bitcoin.com News",
-    "Cryptoticker",
+    "Yahoo Finance / Canadian Press (AP)",
+    "NPR",
+    "The War Zone",
+    "Crypto Times",
+    "Koin Bulteni",
+    "CoinCodex",
     "Kitco",
-    "Korea Times",
-    "U.Today",
     "Finviz calendar"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Iran war escalation and oil surge (WTI ~+8% in weekend trading) support safe-haven demand, but oil-driven Fed hike expectations and strong dollar/yields cap it; metals closed until Sunday evening, expect gap and whipsaw.",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Ongoing Iran war (no ceasefire, strikes on Natanz and US embassies) supports safe-haven demand, but oil-driven Fed-hike fears and strong dollar cap it; market closed until Sunday evening, expect gap and whipsaw.",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "Silver": {
       "status": "yellow",
@@ -29,56 +28,56 @@
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "BTC ~$47k (-4-5% 24h, low $46.5k) on renewed Iran strikes over thin weekend liquidity; chasing shorts after a shock has historically not paid off, BUYs face ongoing war headline risk.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "BTC ~$46.8k (-4.5% 24h, low ~$46.4k) in war-driven weekend risk-off; ~$515M liquidations mostly longs. Chasing shorts after a shock has historically not paid off; BUYs face ongoing war headline risk.",
+      "source": "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "ETH ~$1.53k (-5% 24h), falling harder than BTC in war-driven risk-off; weekend liquidity thin.",
-      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+      "reason": "ETH ~$1.53k (-4% 24h), under pressure with BTC in war-driven risk-off; weekend liquidity thin.",
+      "source": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-january-2-2027-297490.html"
     },
     "SOL": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "BNB": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "DOGE": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "AVAX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "NEAR": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "LINK": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs). Binance also removed some LINK margin/FDUSD pairs (minor, spot unaffected).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     },
     "TRX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, ongoing war shock against BUY direction: US-Israel 'major combat operations' on Iran (Fordow/Natanz hit per IAEA/IDF), Iranian missiles/drones on Gulf states, US embassy in Riyadh hit, Gulf ports halted; crypto sold off as risk-off proxy (~$465M liquidations, mostly longs).",
-      "source": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+      "reason": "Verified, ongoing war shock against BUY direction: US-Israel strikes on Iran continue (Natanz hit), Iranian drones struck US embassies in Riyadh and Doha, IRGC vows to keep fighting, no ceasefire; alts sold off ~4-5% with ~$515M crypto liquidations (87% longs).",
+      "source": "https://ca.finance.yahoo.com/news/latest-iran-war-reignited-strikes-112111167.html"
     }
   },
   "events": [
