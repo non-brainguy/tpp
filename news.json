@@ -1,83 +1,83 @@
 {
-  "updated": "2027-01-02T16:12:00Z",
-  "valid_until": "2027-01-02T21:12:00Z",
-  "summary": "Iran conflict escalating: Iranian retaliation across the Gulf halted Hormuz shipping and oil perps jumped ~10%; BTC ~$47k (-4.6% 24h) with heavy long liquidations; metals closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
+  "updated": "2027-01-02T18:11:00Z",
+  "valid_until": "2027-01-02T23:11:00Z",
+  "summary": "Iran war escalation continues: IRGC claims strikes on 8 tankers/gas carriers and Tehran declares Hormuz closed; BTC ~$47k (-5% 24h), Fear & Greed 12; metals closed until Sunday with gap risk; no high-impact scheduled data in the next 72h.",
   "sources": [
+    "The Defense Post",
     "Bloomberg",
-    "Fortune",
-    "NBC News",
-    "BeInCrypto",
-    "CoinDesk BTC index (via political.org)",
-    "CoinCodex",
-    "Kitco",
-    "Finviz calendar"
+    "Japan Times",
+    "The Company Chronicle (Coinbase prices)",
+    "Bitcoin.com News",
+    "The Defiant",
+    "Rootdata (Binance notices)",
+    "Kitco"
   ],
   "markets": {
     "Gold": {
       "status": "yellow",
       "bias": "up",
-      "reason": "Iran escalation and Hormuz halt support safe-haven demand, but oil spike (Brent perp ~$100) fuels Fed-hike fears and high yields; market closed until Sunday evening, expect gap and whipsaw.",
-      "source": "https://fortune.com/2027/01/02/oil-prices-iran-war-retaliation-tanker-traffic-us-military-guidance-ships-strait-of-hormuz/"
+      "reason": "Escalating Iran war (Hormuz declared closed, tankers hit) supports safe-haven demand, but oil spike fuels inflation/Fed-hike fears; market closed until Sunday evening, expect gap and whipsaw.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "Silver": {
       "status": "yellow",
       "bias": "neutral",
-      "reason": "Follows gold's geopolitical bid but more exposed to risk-off and Fed-hike fears; gap risk at Sunday reopen.",
-      "source": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+      "reason": "Follows gold's geopolitical bid but more exposed to risk-off and rate-hike fears; gap risk at Sunday reopen.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "BTC": {
       "status": "yellow",
       "bias": "down",
-      "reason": "BTC ~$47k (-4.6% 24h) in war-driven weekend risk-off with ~$465M+ liquidations mostly longs; chasing shorts after the shock has shown no edge, keep stops tight.",
-      "source": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027"
+      "reason": "BTC ~$47k (-5% 24h) in war-driven weekend risk-off, Fear & Greed 12; chasing shorts after the shock has shown no edge, keep stops tight.",
+      "source": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
     },
     "ETH": {
       "status": "yellow",
       "bias": "down",
-      "reason": "ETH ~$1.53k (-4% 24h), under pressure with BTC in war-driven risk-off; weekend liquidity thin.",
-      "source": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+      "reason": "ETH ~$1.53k (-5.8% 24h), pressured with BTC in war-driven risk-off; thin weekend liquidity.",
+      "source": "https://thecompanychronicle.com/story/crypto-prices-today-january-2-2027"
     },
     "SOL": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "BNB": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "DOGE": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "AVAX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "NEAR": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "LINK": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     },
     "TRX": {
       "status": "red",
       "bias": "down",
-      "reason": "Verified, escalating war shock against BUY direction: Iran retaliating across the Gulf, tanker hit, Hormuz shipping halted and US paused escort (Jan 2); broad crypto risk-off, only ~11 of top 100 coins green.",
-      "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
+      "reason": "Verified, still-escalating war shock against BUY direction: IRGC claims strikes on 8 tankers, Tehran says Hormuz closed, US paused escorts (Jan 2); broad crypto risk-off, alts -6 to -7% 24h.",
+      "source": "https://thedefensepost.com/2027/01/02/iran-claims-strikes-on-eight-tankers-as-tehran-says-hormuz-is-closed/"
     }
   },
   "events": [
